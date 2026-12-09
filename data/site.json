@@ -995,20 +995,20 @@
               "contactLabel": "Contact Us",
               "contactHref": "/contact",
               "ariaLabel": "Mobile navigation",
-              "phoneLabel": "+1 (555) 234-8910",
-              "phoneHref": "tel:+15552348910",
-              "emailLabel": "concierge@sparelax.com",
-              "emailHref": "mailto:concierge@sparelax.com"
+              "phoneLabel": "+1 00000000000",
+              "phoneHref": "tel:+100000000000",
+              "emailLabel": "info@XYZ.com",
+              "emailHref": "mailto:info@XYZ.com"
             },
             "addressLines": [
               "452 Serenity Boulevard, Suite 200",
               "Beverly Hills, CA 90210"
             ],
             "emails": [
-              "concierge@sparelax.com"
+              "info@XYZ.com"
             ],
             "phones": [
-              "+1 (555) 234-8910"
+              "+1 00000000000"
             ],
             "callLabel": "Call Us Directly",
             "bannerImage": "/images/spa-hero.webp",
@@ -2174,14 +2174,14 @@
                 "icon": "Phone",
                 "symbol": "☎",
                 "title": "Call Us Directly",
-                "href": "tel:+15552348910",
+                "href": "tel:+100000000000",
                 "field": "phones"
               },
               {
                 "icon": "Mail",
                 "symbol": "✉",
                 "title": "Email Concierge",
-                "href": "mailto:concierge@sparelax.com",
+                "href": "mailto:info@XYZ.com",
                 "field": "emails"
               },
               {
@@ -2217,9 +2217,9 @@
               "mobileEyebrow": "Get In Touch",
               "requiredMarker": "*",
               "emailLabel": "Email Concierge",
-              "emailValue": "concierge@sparelax.com",
+              "emailValue": "info@XYZ.com",
               "phoneLabel": "Call Us Directly",
-              "phoneValue": "+1 (555) 234-8910",
+              "phoneValue": "+1 00000000000",
               "backgroundImage": "/images/appointment-bg.webp",
               "backgroundImageAlt": "",
               "fields": {
@@ -2510,15 +2510,15 @@
             "contactDetails": [
               {
                 "title": "Call Us Directly",
-                "value": "+1 (555) 234-8910",
-                "href": "tel:+15552348910",
+                "value": "+1 00000000000",
+                "href": "tel:+100000000000",
                 "icon": "Phone",
                 "symbol": "☎"
               },
               {
                 "title": "Email Concierge",
-                "value": "concierge@sparelax.com",
-                "href": "mailto:concierge@sparelax.com",
+                "value": "info@XYZ.com",
+                "href": "mailto:info@XYZ.com",
                 "icon": "Mail",
                 "symbol": "✉"
               },
@@ -2548,7 +2548,8 @@
                 "field": "hoursShort"
               }
             ],
-            "copyright": "© 2026 LUMIÈRE Beauty & Wellness. All Rights Reserved.",
+            "copyright": "Copyright © 2026. All Rights Reserved. Powered By ",
+            "designedBy": "Lestow.",
             "tagline": "Designed with ♥ for Beauty"
           }
         }
@@ -2724,18 +2725,18 @@
       ],
       "contactTitle": "Get In Touch",
       "locationTitle": "Our Location",
-      "addressLines": ["Your Spa Address,", "Your City, Your Country"],
+      "addressLines": ["742 Evergreen Terrace (or 123 Main St),", "Springfield, IL (Illinois), 62704, United States"],
       "phoneTitle": "Phone Number",
-      "phone": "+91 12345 67890",
-      "phoneHref": "tel:+911234567890",
+      "phone": "+1 00000000000",
+      "phoneHref": "tel:+1 00000000000",
       "emailTitle": "Email Address",
-      "email": "info@lumiere.com",
-      "emailHref": "mailto:info@lumiere.com",
+      "email": "info@XYZ.com",
+      "emailHref": "mailto:info@XYZ.com",
       "hoursTitle": "Opening Hours",
       "hoursLines": ["Mon - Sat: 9:00 AM - 8:00 PM", "Sunday: 10:00 AM - 6:00 PM"],
-      "copyrightPrefix": "© 2026",
-      "copyrightName": "LUMIÈRE Beauty & Wellness",
-      "copyrightSuffix": ". All Rights Reserved.",
+      "copyrightName": "Copyright © 2026. All Rights Reserved. Powered By ",
+      "copyrightSuffix": "Lestow.",
+      "copyrightHref": "https://lestow.com/",
       "privacyLabel": "Privacy Policy",
       "privacyHref": "/privacy-policy",
       "termsLabel": "Terms & Conditions",
@@ -3160,8 +3161,8 @@
       "supportBadge": "Concierge Support",
       "supportTitle": "Still Have Questions?",
       "supportDescription": "Our spa concierge is happy to help you choose the ideal ritual, customize a package, or arrange a private group visit.",
-      "phone": "+1 (555) 234-8910",
-      "email": "concierge@sparelax.com",
+      "phone": "+1 00000000000",
+      "email": "info@XYZ.com",
       "hours": "Tue – Sun: 9:00 AM – 8:00 PM",
       "contactLabel": "Contact Concierge",
       "contactHref": "/contact",
@@ -3206,9 +3207,9 @@
       "title": "We'd Love to Hear From You",
       "description": "Have a question about our treatments, private events, or gift cards? Reach out to our concierge team and we will respond promptly.",
       "details": [
-        { "icon": "MapPin", "title": "Visit Our Sanctuary", "line1": "452 Serenity Boulevard, Suite 200", "line2": "Beverly Hills, CA 90210" },
-        { "icon": "Phone", "title": "Call Us Directly", "line1": "+1 (555) 234-8910", "line2": "+1 (555) 987-6543" },
-        { "icon": "Mail", "title": "Email Concierge", "line1": "concierge@sparelax.com", "line2": "bookings@sparelax.com" },
+        { "icon": "MapPin", "title": "Visit Our Sanctuary", "line1": "742 Evergreen Terrace (or 123 Main St),", "line2": "Springfield, IL (Illinois), 62704, United States" },
+        { "icon": "Phone", "title": "Call Us Directly", "line1": "+1 00000000000", "line2": "" },
+        { "icon": "Mail", "title": "Email Concierge", "line1": "info@XYZ.com", "line2": "" },
         { "icon": "Clock", "title": "Opening Hours", "line1": "Tue – Sat: 9:00 AM – 8:00 PM", "line2": "Sunday: 10:00 AM – 6:00 PM" }
       ],
       "formEyebrow": "Send a Message",

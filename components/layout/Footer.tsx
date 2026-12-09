@@ -265,11 +265,10 @@ export default function Footer() {
 
         <div className="flex flex-col items-center justify-between gap-5 border-t border-white/15 py-6 text-center sm:flex-row sm:text-left">
           <p className="text-[11px] leading-6 text-black/50">
-            {content.copyrightPrefix}
-            <span className="font-semibold text-[#d0aa76]">
               {content.copyrightName}
-            </span>
+            <a href={content.copyrightHref} className="font-semibold text-[#d0aa76]">
             {content.copyrightSuffix}
+            </a>
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
@@ -290,10 +289,6 @@ export default function Footer() {
             </Link>
 
             <span className="h-3 w-px bg-white/20" />
-
-            <p className="text-[11px] text-black/50">
-              {content.tagline}
-            </p>
           </div>
 
           {/* BACK TO TOP */}
