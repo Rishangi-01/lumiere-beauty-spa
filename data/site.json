@@ -2485,23 +2485,23 @@
                 "links": [
                   {
                     "label": "Signature Facials",
-                    "href": "/services/facials"
+                    "href": "/services"
                   },
                   {
                     "label": "Relaxing Massages",
-                    "href": "/services/massages"
+                    "href": "/services"
                   },
                   {
                     "label": "Body Treatments",
-                    "href": "/services/body-treatments"
+                    "href": "/services"
                   },
                   {
                     "label": "Wellness Rituals",
-                    "href": "/services/wellness"
+                    "href": "/services"
                   },
                   {
                     "label": "Skin Rejuvenation",
-                    "href": "/services/skin-care"
+                    "href": "/services"
                   }
                 ]
               }
@@ -2676,7 +2676,7 @@
         { "name": "Blog", "href": "/blog" },
         {
           "name": "Pages",
-          "href": "/pages",
+          "href": "",
           "dropdown": [
             { "name": "Our Team", "href": "/team" },
             { "name": "Testimonials", "href": "/testimonials" },
@@ -2784,7 +2784,7 @@
         "titleHighlight": "Glow.",
         "description": "Experience the perfect harmony of beauty, wellness and relaxation at LUMIÈRE. Discover a world where self-care becomes an extraordinary experience.",
         "buttonLabel": "Explore Our Services",
-        "buttonHref": "#services",
+        "buttonHref": "/services",
         "videoPlaceholder": "Add Your Spa Introduction Video"
       },
       "about": {
@@ -2830,7 +2830,7 @@
         "titleHighlight": "Difference",
         "description": "More than a spa — a complete wellness destination for your mind, body and soul.",
         "buttonLabel": "Discover More",
-        "buttonHref": "/about",
+        "buttonHref": "/why-choose-us",
         "features": [
           { "icon": "Flower2", "title": "Holistic Approach", "description": "Beauty & Wellness" },
           { "icon": "Gem", "title": "Luxury Experience", "description": "World-Class Care" },
@@ -2886,9 +2886,9 @@
         "nextPageLabel": "Next page",
         "pageLabelTemplate": "Page {page}",
         "posts": [
-          { "date": "01", "month": "JUL", "title": "Spring is in the Air and So Our These Amazing Spa Offers", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-1.webp", "href": "/blog/spring-spa-offers" },
-          { "date": "01", "month": "JUL", "title": "Looks reasonable The generate is therefore always.", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-2.webp", "href": "/blog/luxury-wellness" },
-          { "date": "01", "month": "JUL", "title": "We giving Amazing special spa and message service for vip.", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-3.webp", "href": "/blog/special-spa-services" }
+          { "date": "01", "month": "JUL", "title": "Spring is in the Air and So Our These Amazing Spa Offers", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-1.webp", "href": "/blog" },
+          { "date": "01", "month": "JUL", "title": "Looks reasonable The generate is therefore always.", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-2.webp", "href": "/blog" },
+          { "date": "01", "month": "JUL", "title": "We giving Amazing special spa and message service for vip.", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-3.webp", "href": "/blog" }
         ]
       }
     },

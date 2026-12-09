@@ -3,6 +3,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
@@ -16,8 +17,24 @@ import { spaContentData } from "@/data";
 export default function Navbar() {
   const navigation = spaContentData.navigation;
   const navLinks = navigation.links;
+  const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
+
+  const normalizePath = (path: string) => path.replace(/\/+$/, "") || "/";
+  const currentPath = normalizePath(pathname);
+  const isRouteActive = (href: string) => {
+    if (!href) return false;
+
+    const route = normalizePath(href);
+    return (
+      currentPath === route ||
+      (route !== "/" && currentPath.startsWith(`${route}/`))
+    );
+  };
+  const isLinkActive = (link: (typeof navLinks)[number]) =>
+    isRouteActive(link.href) ||
+    Boolean(link.dropdown?.some((item) => isRouteActive(item.href)));
 
   return (
     <motion.header
@@ -46,7 +63,10 @@ export default function Navbar() {
 
         {/* DESKTOP NAVIGATION */}
         <nav aria-label={navigation.ariaLabel} className="hidden items-center gap-7 xl:flex">
-          {navLinks.map((link, index) => (
+          {navLinks.map((link, index) => {
+            const active = isLinkActive(link);
+
+            return (
             <div
               key={index}
               className="group relative"
@@ -57,10 +77,12 @@ export default function Navbar() {
             >
               <Link
                 href={link.href}
-                className={`relative flex items-center gap-1 py-3 text-[13px] font-medium tracking-wide transition-colors duration-300 ${link.active
+                aria-current={isRouteActive(link.href) ? "page" : undefined}
+                className={`relative flex items-center gap-1 py-3 text-[13px] font-medium tracking-wide transition-colors duration-300 ${
+                  active
                     ? "text-[#59472f]"
                     : "text-[#39342e] hover:text-[#a9854e]"
-                  }`}
+                }`}
               >
                 {link.name}
 
@@ -72,10 +94,9 @@ export default function Navbar() {
                 )}
 
                 <span
-                  className={`absolute bottom-0 left-0 h-[1.5px] bg-[#b18c53] transition-all duration-300 ${link.active
-                      ? "w-full"
-                      : "w-0 group-hover:w-full"
-                    }`}
+                  className={`absolute bottom-0 left-0 h-[1.5px] bg-[#b18c53] transition-all duration-300 ${
+                    active ? "w-full" : "w-0 group-hover:w-full"
+                  }`}
                 />
               </Link>
 
@@ -89,20 +110,30 @@ export default function Navbar() {
                     transition={{ duration: 0.25 }}
                     className="absolute left-0 top-full min-w-[220px] overflow-hidden rounded-b-xl border border-[#e8dfd1] bg-[#faf6ef] py-3 shadow-[0_15px_40px_rgba(65,48,25,0.12)]"
                   >
-                    {link.dropdown.map((item, index) => (
-                      <Link
-                        key={index}
-                        href={item.href}
-                        className="block px-5 py-3 text-[13px] text-[#514638] transition-all duration-300 hover:bg-[#eee5d8] hover:pl-7 hover:text-[#a17b42]"
-                      >
-                        {item.name}
-                      </Link>
-                    ))}
+                    {link.dropdown.map((item, index) => {
+                      const itemActive = isRouteActive(item.href);
+
+                      return (
+                        <Link
+                          key={index}
+                          href={item.href}
+                          aria-current={itemActive ? "page" : undefined}
+                          className={`block px-5 py-3 text-[13px] transition-all duration-300 hover:bg-[#eee5d8] hover:pl-7 hover:text-[#a17b42] ${
+                            itemActive
+                              ? "bg-[#eee5d8] text-[#a17b42]"
+                              : "text-[#514638]"
+                          }`}
+                        >
+                          {item.name}
+                        </Link>
+                      );
+                    })}
                   </motion.div>
                 )}
               </AnimatePresence>
             </div>
-          ))}
+            );
+          })}
         </nav>
 
         {/* RIGHT ACTIONS */}
@@ -111,7 +142,12 @@ export default function Navbar() {
           {/* CONTACT BUTTON */}
           <Link
             href={navigation.contactHref}
-            className="group flex items-center gap-2 rounded-full bg-[#b79560] px-7 py-3 text-[12px] font-medium text-white shadow-sm transition-all duration-500 hover:-translate-y-1 hover:bg-[#947344] hover:shadow-[0_8px_25px_rgba(153,119,67,0.25)]"
+            aria-current={isRouteActive(navigation.contactHref) ? "page" : undefined}
+            className={`group flex items-center gap-2 rounded-full px-7 py-3 text-[12px] font-medium text-white shadow-sm transition-all duration-500 hover:-translate-y-1 hover:bg-[#947344] hover:shadow-[0_8px_25px_rgba(153,119,67,0.25)] ${
+              isRouteActive(navigation.contactHref)
+                ? "bg-[#947344]"
+                : "bg-[#b79560]"
+            }`}
           >
             {navigation.contactLabel}
             <ArrowRight
@@ -151,7 +187,10 @@ export default function Navbar() {
           >
             <div className="flex flex-col px-7 pb-10 pt-5">
 
-              {navLinks.map((link, index) => (
+              {navLinks.map((link, index) => {
+                const active = isLinkActive(link);
+
+                return (
                 <motion.div
                   key={index}
                   initial={{ opacity: 0, x: -20 }}
@@ -163,10 +202,12 @@ export default function Navbar() {
                     <Link
                       href={link.href}
                       onClick={() => setMobileOpen(false)}
-                      className={`flex-1 py-5 text-[15px] tracking-wide transition-colors ${link.active
+                      aria-current={isRouteActive(link.href) ? "page" : undefined}
+                      className={`flex-1 py-5 text-[15px] tracking-wide transition-colors ${
+                        active
                           ? "text-[#a17b42]"
                           : "text-[#39342e] hover:text-[#a17b42]"
-                        }`}
+                      }`}
                     >
                       {link.name}
                     </Link>
@@ -204,22 +245,32 @@ export default function Navbar() {
                           className="overflow-hidden"
                         >
                           <div className="pb-4 pl-5">
-                            {link.dropdown.map((item, index) => (
-                              <Link
-                                key={index}
-                                href={item.href}
-                                onClick={() => setMobileOpen(false)}
-                                className="block py-3 text-sm text-[#756653] transition-colors hover:text-[#b79560]"
-                              >
-                                {item.name}
-                              </Link>
-                            ))}
+                            {link.dropdown.map((item, index) => {
+                              const itemActive = isRouteActive(item.href);
+
+                              return (
+                                <Link
+                                  key={index}
+                                  href={item.href}
+                                  onClick={() => setMobileOpen(false)}
+                                  aria-current={itemActive ? "page" : undefined}
+                                  className={`block py-3 text-sm transition-colors hover:text-[#b79560] ${
+                                    itemActive
+                                      ? "font-semibold text-[#a17b42]"
+                                      : "text-[#756653]"
+                                  }`}
+                                >
+                                  {item.name}
+                                </Link>
+                              );
+                            })}
                           </div>
                         </motion.div>
                       )}
                   </AnimatePresence>
                 </motion.div>
-              ))}
+                );
+              })}
 
               {/* MOBILE CONTACT BUTTON */}
               <motion.div
@@ -231,7 +282,12 @@ export default function Navbar() {
                 <Link
                   href={navigation.contactHref}
                   onClick={() => setMobileOpen(false)}
-                  className="group flex w-full items-center justify-center gap-3 rounded-full bg-[#b79560] px-7 py-4 text-sm font-medium text-white transition-all duration-300 hover:bg-[#947344]"
+                  aria-current={isRouteActive(navigation.contactHref) ? "page" : undefined}
+                  className={`group flex w-full items-center justify-center gap-3 rounded-full px-7 py-4 text-sm font-medium text-white transition-all duration-300 hover:bg-[#947344] ${
+                    isRouteActive(navigation.contactHref)
+                      ? "bg-[#947344]"
+                      : "bg-[#b79560]"
+                  }`}
                 >
                   {navigation.contactMobileLabel}
                   <ArrowRight
