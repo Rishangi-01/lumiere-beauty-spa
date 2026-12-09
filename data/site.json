@@ -1,0 +1,3333 @@
+{
+  "Insurance": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Site": "InsuranceSite1",
+          "Header": "InsuranceHeader1",
+          "Footer": "InsuranceFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Hero",
+                "component": "InsuranceHero1"
+              },
+              {
+                "key": "Highlights",
+                "component": "InsuranceHighlights1"
+              },
+              {
+                "key": "About",
+                "component": "InsuranceAbout1"
+              },
+              {
+                "key": "Plans",
+                "component": "InsurancePlans1"
+              },
+              {
+                "key": "Process",
+                "component": "InsuranceProcess1"
+              },
+              {
+                "key": "Stats",
+                "component": "InsuranceStats1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "InsuranceTestimonials1"
+              },
+              {
+                "key": "Cta",
+                "component": "InsuranceCta1"
+              },
+              {
+                "key": "Blog",
+                "component": "InsuranceBlog1"
+              }
+            ]
+          },
+          "about-us": {
+            "components": [
+              {
+                "key": "About",
+                "component": "InsuranceAbout1"
+              },
+              {
+                "key": "Stats",
+                "component": "InsuranceStats1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "InsuranceWhyChooseUs1"
+              }
+            ]
+          },
+          "insurance-plans": {
+            "components": [
+              {
+                "key": "Plans",
+                "component": "InsurancePlans1"
+              }
+            ]
+          },
+          "insurance-plan-detail": {
+            "expand": "items",
+            "components": [
+              {
+                "key": "PlanDetail",
+                "component": "InsurancePlanDetail1"
+              },
+              {
+                "key": "EnquiryForm",
+                "component": "InsuranceEnquiryForm1"
+              }
+            ]
+          },
+          "blogs": {
+            "components": [
+              {
+                "key": "Blog",
+                "component": "InsuranceBlog1"
+              }
+            ]
+          },
+          "blog-detail": {
+            "expand": "items",
+            "components": [
+              {
+                "key": "BlogDetail",
+                "component": "InsuranceBlogDetail1"
+              }
+            ]
+          },
+          "contact-us": {
+            "components": [
+              {
+                "key": "ContactPage",
+                "component": "InsuranceContactPage1"
+              },
+              {
+                "key": "EnquiryForm",
+                "component": "InsuranceEnquiryForm1"
+              }
+            ]
+          },
+          "enquire-now": {
+            "components": [
+              {
+                "key": "EnquirePage",
+                "component": "InsuranceEnquirePage1"
+              },
+              {
+                "key": "EnquiryForm",
+                "component": "InsuranceEnquiryForm1"
+              }
+            ]
+          },
+          "thank-you": {
+            "components": [
+              {
+                "key": "ThankYouPage",
+                "component": "InsuranceThankYouPage1"
+              }
+            ]
+          },
+          "faq": {
+            "components": [
+              {
+                "key": "FaqPage",
+                "component": "InsuranceFaqPage1"
+              }
+            ]
+          },
+          "privacy-policy": {
+            "components": [
+              {
+                "key": "PolicyPages",
+                "component": "InsurancePolicyPages1"
+              }
+            ]
+          },
+          "terms-and-conditions": {
+            "components": [
+              {
+                "key": "PolicyPages",
+                "component": "InsurancePolicyPages1"
+              }
+            ]
+          },
+          "cookie-policy": {
+            "components": [
+              {
+                "key": "PolicyPages",
+                "component": "InsurancePolicyPages1"
+              }
+            ]
+          },
+          "sitemap": {
+            "components": [
+              {
+                "key": "SitemapPage",
+                "component": "InsuranceSitemapPage1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "commerce": {
+      "productDetails": {
+        "hero": {
+          "breadcrumbLabel": "Breadcrumb",
+          "image": {
+            "src": "/images/hero.webp",
+            "alt": "Elegant fine jewellery with gold bracelets and diamond rings"
+          },
+          "heading": "Collection Detail",
+          "homeLabel": "Home",
+          "homeHref": "/",
+          "currentLabel": "Collection Detail"
+        },
+        "product": {
+          "name": "Eternal Premium Diamond Ring",
+          "price": 2499,
+          "rating": 4.8,
+          "reviews": 24,
+          "description": "A symbol of everlasting love, this exquisite diamond ring features a brilliant-cut center stone set in 18k gold, designed to shine for a lifetime. Crafted in premium white gold, this elegant piece is perfect for engagements, anniversaries or special occasions. This elegant ring showcases a brilliant round-cut diamond, carefully set in a handcrafted 18k gold band. Designed for those who appreciate fine craftsmanship and timeless beauty.",
+          "enquiryNow": {
+            "label": "Enquiry Now",
+            "href": "/enquiry-now"
+          },
+          "features": [
+            {
+              "label": "18k Gold",
+              "icon": "gem"
+            },
+            {
+              "label": "Certified Diamond",
+              "icon": "shield"
+            },
+            {
+              "label": "Lifetime Warranty",
+              "icon": "returns"
+            },
+            {
+              "label": "Free Shipping",
+              "icon": "truck"
+            }
+          ],
+          "sizes": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "initialSize": "7",
+          "images": [
+            {
+              "src": "/images/home/banner3.webp",
+              "alt": "Eternal diamond ring front view"
+            },
+            {
+              "src": "/images/about/banner1.webp",
+              "alt": "Diamond ring side detail"
+            },
+            {
+              "src": "/images/home/banner2.webp",
+              "alt": "Luxury jewelry close-up"
+            }
+          ]
+        },
+        "copy": {
+          "collection": "The Signature Collection",
+          "reviews": "{count} reviews",
+          "ratingAria": "Rated {rating} out of 5",
+          "selectSize": "Select Ring Size",
+          "sizeGuide": "Size Guide",
+          "quantity": "Quantity",
+          "decreaseQuantity": "Decrease quantity",
+          "increaseQuantity": "Increase quantity",
+          "addToCart": "Add to Cart",
+          "addedToCart": "Added to Cart",
+          "addToWishlist": "Add to Wishlist",
+          "addedToWishlist": "Added to Wishlist",
+          "removeFromWishlist": "Remove from wishlist",
+          "addProductToWishlist": "Add to wishlist",
+          "addedConfirmation": "Added to your shopping bag",
+          "cartCount": "Demo cart items added: {count}",
+          "dismissConfirmation": "Dismiss confirmation",
+          "previousImage": "Previous product image",
+          "nextImage": "Next product image",
+          "viewImage": "View image {index}",
+          "findFit": "Find your perfect fit",
+          "sizeGuideTitle": "Ring Size Guide",
+          "closeSizeGuide": "Close size guide",
+          "sizeGuideDescription": "Select your preferred size. Ring sizing can vary by region, so please confirm the sizing system before ordering.",
+          "sizeColumn": "Size",
+          "fitColumn": "Fit",
+          "selectedSize": "Currently selected",
+          "availableSize": "Available",
+          "sizeGuideNote": "This sample guide uses placeholder size labels. Replace these with your jeweler's verified size chart.",
+          "done": "Done"
+        }
+      },
+      "productExtraDetails": {
+        "eyebrow": "The Details",
+        "title": "Product Specifications",
+        "image": {
+          "src": "/images/home/banner3.webp",
+          "alt": "Eternal diamond ring in white gold"
+        },
+        "specifications": [
+          {
+            "label": "Diamond Type",
+            "value": "Lab-Grown Diamond"
+          },
+          {
+            "label": "Carat Weight",
+            "value": "1 Carat (ct.)"
+          },
+          {
+            "label": "Cut",
+            "value": "Round Brilliant Cut"
+          },
+          {
+            "label": "Color",
+            "value": "F (Near Colorless)"
+          },
+          {
+            "label": "Clarity",
+            "value": "VS1"
+          },
+          {
+            "label": "Metal Type",
+            "value": "White Gold (18K)"
+          },
+          {
+            "label": "Ring Size",
+            "value": "Available in All Sizes"
+          },
+          {
+            "label": "Certification",
+            "value": "IGI Certified"
+          }
+        ]
+      },
+      "productListing": {
+        "products": [
+          {
+            "id": 1,
+            "name": "Eternal Diamond Ring",
+            "category": "Rings",
+            "materials": [
+              "Gold",
+              "Diamond"
+            ],
+            "price": 3499,
+            "image": "/images/our-story/product3.webp"
+          },
+          {
+            "id": 2,
+            "name": "Golden Bloom Necklace",
+            "category": "Necklaces",
+            "materials": [
+              "Gold",
+              "Diamond"
+            ],
+            "price": 4999,
+            "image": "/images/our-story/product4.webp",
+            "badge": "Bestseller"
+          },
+          {
+            "id": 3,
+            "name": "Pearl Drop Earrings",
+            "category": "Earrings",
+            "materials": [
+              "Gold",
+              "Silver"
+            ],
+            "price": 2199,
+            "image": "/images/our-story/product5.webp"
+          },
+          {
+            "id": 4,
+            "name": "Royal Bangle",
+            "category": "Bracelets",
+            "materials": [
+              "Gold"
+            ],
+            "price": 1499,
+            "image": "/images/about/banner1.webp"
+          },
+          {
+            "id": 5,
+            "name": "Solitaire Ring",
+            "category": "Rings",
+            "materials": [
+              "Gold",
+              "Diamond",
+              "Platinum"
+            ],
+            "price": 3299,
+            "image": "/images/our-story/product2.webp"
+          },
+          {
+            "id": 6,
+            "name": "Celestial Earrings",
+            "category": "Earrings",
+            "materials": [
+              "Gold",
+              "Diamond"
+            ],
+            "price": 3299,
+            "image": "/images/home/banner4.webp"
+          },
+          {
+            "id": 7,
+            "name": "Golden Halo Ring",
+            "category": "Rings",
+            "materials": [
+              "Gold"
+            ],
+            "price": 2599,
+            "image": "/images/our-story/product4.webp"
+          },
+          {
+            "id": 8,
+            "name": "Classic Gold Chain",
+            "category": "Necklaces",
+            "materials": [
+              "Gold"
+            ],
+            "price": 1899,
+            "image": "/images/our-story/product5.webp"
+          },
+          {
+            "id": 9,
+            "name": "Golden Charm Bracelet",
+            "category": "Bracelets",
+            "materials": [
+              "Gold",
+              "Diamond"
+            ],
+            "price": 2899,
+            "image": "/images/home/banner4.webp"
+          }
+        ],
+        "categories": [
+          "Rings",
+          "Necklaces",
+          "Earrings",
+          "Bracelets"
+        ],
+        "materials": [
+          "Gold",
+          "Diamond",
+          "Platinum",
+          "Silver"
+        ],
+        "pageSize": 6,
+        "minimumPrice": 0,
+        "maxPrice": 50000,
+        "priceStep": 500,
+        "defaultSort": "featured",
+        "sortOptions": [
+          {
+            "value": "featured",
+            "label": "Best Selling"
+          },
+          {
+            "value": "price-low",
+            "label": "Price: Low to High"
+          },
+          {
+            "value": "price-high",
+            "label": "Price: High to Low"
+          },
+          {
+            "value": "name",
+            "label": "Name: A to Z"
+          }
+        ],
+        "copy": {
+          "filters": "Filters",
+          "clearAll": "Clear all",
+          "category": "Category",
+          "priceRange": "Price Range",
+          "maximumPrice": "Maximum price",
+          "materials": "Material",
+          "sortBy": "Sort By",
+          "sortProducts": "Sort products",
+          "sort": "Sort",
+          "productsCount": "{count} products",
+          "showing": "Showing",
+          "of": "of",
+          "crafted": "Crafted to be cherished",
+          "viewProduct": "View Product",
+          "viewProductAria": "View {name}",
+          "addToWishlist": "Add {name} to wishlist",
+          "removeFromWishlist": "Remove {name} from wishlist",
+          "inclusiveTaxes": "Inclusive of taxes",
+          "noProducts": "No pieces found",
+          "emptyDescription": "Try changing your filters to discover more of our collection.",
+          "clearFilters": "Clear Filters",
+          "previousPage": "Previous page",
+          "page": "Page {page}",
+          "nextPage": "Next page",
+          "closeFilters": "Close filters",
+          "productFilters": "Product filters",
+          "showProducts": "Show {count} Products",
+          "resetFilters": "Reset Filters",
+          "minimumPrice": "₹0",
+          "collectionHref": "/collections/collection-details"
+        }
+      },
+      "gallery": {
+        "headingPrefix": "Our",
+        "headingHighlight": "Gallery",
+        "description": "Explore our exquisite collection of handcrafted jewellery, capturing timeless elegance and fine craftsmanship.",
+        "paginationAriaLabel": "Gallery pagination",
+        "previousPageLabel": "Previous page",
+        "nextPageLabel": "Next page",
+        "goToPageLabelTemplate": "Go to gallery page {page}",
+        "pageLabelTemplate": "Page {current} of {total}",
+        "itemsPerPage": 6,
+        "items": [
+          {
+            "id": 1,
+            "title": "Traditional Gold Necklace",
+            "category": "Gold Jewellery",
+            "image": "/images/our-story/product2.webp"
+          },
+          {
+            "id": 2,
+            "title": "Diamond Solitaire Ring",
+            "category": "Diamond Jewellery",
+            "image": "/images/our-story/product3.webp"
+          },
+          {
+            "id": 3,
+            "title": "Diamond Drop Earrings",
+            "category": "Earrings",
+            "image": "/images/our-story/product4.webp"
+          },
+          {
+            "id": 4,
+            "title": "Diamond Tennis Bangles",
+            "category": "Bangles",
+            "image": "/images/our-story/product5.webp"
+          },
+          {
+            "id": 5,
+            "title": "Emerald Statement Ring",
+            "category": "Gemstone Jewellery",
+            "image": "/images/home/banner2.webp"
+          },
+          {
+            "id": 6,
+            "title": "Gold Pendant Necklace",
+            "category": "Necklaces",
+            "image": "/images/home/banner3.webp"
+          },
+          {
+            "id": 7,
+            "title": "Classic Gold Earrings",
+            "category": "Gold Jewellery",
+            "image": "/images/home/banner4.webp"
+          },
+          {
+            "id": 8,
+            "title": "Diamond Halo Ring",
+            "category": "Diamond Jewellery",
+            "image": "/images/home/banner2.webp"
+          },
+          {
+            "id": 9,
+            "title": "Elegant Pearl Earrings",
+            "category": "Earrings",
+            "image": "/images/collections/product1.webp"
+          },
+          {
+            "id": 10,
+            "title": "Gold Diamond Bracelet",
+            "category": "Bracelets",
+            "image": "/images/our-story/product2.webp"
+          },
+          {
+            "id": 11,
+            "title": "Ruby Gold Ring",
+            "category": "Gemstone Jewellery",
+            "image": "/images/our-story/product3.webp"
+          },
+          {
+            "id": 12,
+            "title": "Floral Diamond Pendant",
+            "category": "Necklaces",
+            "image": "/images/our-story/product4.webp"
+          },
+          {
+            "id": 13,
+            "title": "Royal Gold Necklace",
+            "category": "Gold Jewellery",
+            "image": "/images/our-story/product5.webp"
+          }
+        ]
+      },
+      "blog": {
+        "sectionEyebrow": "Fertility Insights",
+        "headingPrefix": "Latest updates and",
+        "headingHighlight": "expert fertility",
+        "headingSuffix": " insights",
+        "description": "Explore the essentials of reproductive health, learn about your options, and discover how informed decisions can help you navigate your fertility journey.",
+        "linkTemplate": "/blog/blog-details",
+        "detailsHref": "/blog/blog-details",
+        "readLabelTemplate": "Read {title}",
+        "moreDetailsLabel": "More Details",
+        "paginationAriaLabel": "Blog pagination",
+        "previousPageLabel": "Previous page",
+        "goToPageLabelTemplate": "Go to page {page}",
+        "nextPageLabel": "Next page",
+        "showingLabel": "Showing",
+        "rangeSeparator": "–",
+        "ofLabel": "of",
+        "articlesLabel": "articles",
+        "postsPerPage": 6,
+        "posts": [
+          {
+            "id": 1,
+            "category": "Fertility Insights",
+            "title": "How lifestyle choices can improve your chances of conception",
+            "description": "Explore the essentials of reproductive health, learn about your options, and discover how informed decisions can help you navigate your fertility journey.",
+            "image": "/images/home/success-story1.webp",
+            "date": "Oct 16",
+            "year": "2026",
+            "slug": "lifestyle-choices-and-conception"
+          },
+          {
+            "id": 2,
+            "category": "IVF Guides",
+            "title": "What to expect during your IVF treatment journey",
+            "description": "Explore the essentials of reproductive health, learn about your options, and discover how informed decisions can help you navigate your fertility journey.",
+            "image": "/images/home/success-story2.webp",
+            "date": "Oct 16",
+            "year": "2026",
+            "slug": "ivf-treatment-journey"
+          },
+          {
+            "id": 3,
+            "category": "Women's Health",
+            "title": "Understanding PCOS and its impact on fertility",
+            "description": "Understanding PCOS and its impact on fertility",
+            "image": "/images/home/success-story3.webp",
+            "date": "Oct 16",
+            "year": "2026",
+            "slug": "pcos-and-fertility"
+          },
+          {
+            "id": 4,
+            "category": "Care Tips",
+            "title": "Jewellery Care Tips to Keep Your Pieces Shining",
+            "description": "Keep your jewellery beautiful for years with these simple yet effective care tips. Learn how to clean, store and maintain your precious pieces.",
+            "image": "/images/our-story/product5.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "jewellery-care-tips"
+          },
+          {
+            "id": 5,
+            "category": "Traditional",
+            "title": "Traditional Jewellery Designs That Never Go Out of Style",
+            "description": "Explore timeless traditional jewellery designs that celebrate heritage, craftsmanship and elegance, perfect for every occasion.",
+            "image": "/images/home/banner2.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "traditional-jewellery-designs"
+          },
+          {
+            "id": 6,
+            "category": "Buying Guide",
+            "title": "How to Choose the Perfect Jewellery for Any Occasion",
+            "description": "Find the right jewellery for weddings, parties, office wear and daily use with our expert buying guide. Learn what to consider for every occasion.",
+            "image": "/images/home/banner3.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "choose-perfect-jewellery"
+          },
+          {
+            "id": 7,
+            "category": "Diamond Guide",
+            "title": "How to Choose the Perfect Diamond",
+            "description": "Understand the four Cs of diamonds and discover what to look for when choosing a beautiful piece for your collection.",
+            "image": "/images/home/banner4.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "perfect-diamond-guide"
+          },
+          {
+            "id": 8,
+            "category": "Gold Guide",
+            "title": "Understanding Gold Purity Before You Buy",
+            "description": "Learn about gold purity, karats and hallmarks so you can choose jewellery with confidence and clarity.",
+            "image": "/images/our-story/product2.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "understanding-gold-purity"
+          },
+          {
+            "id": 9,
+            "category": "Style Guide",
+            "title": "Everyday Jewellery That Feels Effortlessly Elegant",
+            "description": "Explore versatile necklaces, earrings and bracelets that bring understated elegance to your everyday outfits.",
+            "image": "/images/our-story/product3.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "everyday-jewellery"
+          },
+          {
+            "id": 10,
+            "category": "Bridal Guide",
+            "title": "A Guide to Choosing Your Wedding Necklace",
+            "description": "Find the right necklace for your neckline, wedding outfit and personal style with these timeless bridal styling ideas.",
+            "image": "/images/our-story/product4.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "wedding-necklace-guide"
+          },
+          {
+            "id": 11,
+            "category": "Inspiration",
+            "title": "Finding Your Signature Jewellery Style",
+            "description": "Discover how to build a jewellery collection that reflects your personality, preferences and favourite occasions.",
+            "image": "/images/our-story/product2.webp",
+            "date": "JAN 20",
+            "year": "2025",
+            "slug": "signature-jewellery-style"
+          }
+        ]
+      },
+      "blogDetails": {
+        "hero": {
+          "breadcrumbLabel": "Breadcrumb",
+          "image": {
+            "src": "/images/about/maternity-hero.webp",
+            "alt": "Expecting mother relaxing comfortably at home"
+          },
+          "heading": "Blog Details",
+          "homeLabel": "Home",
+          "homeHref": "/",
+          "currentLabel": "Blog Details"
+        },
+        "eyebrow": "Fertility Insights",
+        "headingFirst": "Understanding Your Fertility Journey: ",
+        "headingHighlight": "A Guide to Your Next Steps",
+        "dateTime": "2025-01-20",
+        "dateLabel": "JAN 20, 2025",
+        "introduction": "Explore the essentials of reproductive health, learn about your options, and discover how informed decisions can help you navigate your fertility journey.",
+        "image": {
+          "src": "/images/home/success-story1.webp",
+          "alt": "A mother holding her baby, representing family and reproductive health"
+        },
+        "quotation": "The right next step begins with reliable information and care tailored to your needs.",
+        "backLabel": "Back to Articles",
+        "articleHeading": "Understanding your fertility journey",
+        "disclaimer": {
+          "label": "Medical disclaimer:",
+          "text": "This article is for general educational purposes only and is not a substitute for medical advice, diagnosis, or treatment. Please consult a qualified healthcare professional for guidance specific to your situation."
+        },
+        "tips": [
+          {
+            "number": "01.",
+            "title": "A Guide to Getting Started",
+            "sectionTitle": "Understanding your fertility journey",
+            "paragraphs": [
+              "Fertility is a personal aspect of health, and every individual or couple may have different questions, circumstances, and goals. Understanding your options can help you have informed conversations with a qualified healthcare professional.",
+              "A good starting point is to discuss your medical history, concerns, and expectations with your healthcare provider. They can help determine which assessments, if any, may be appropriate for you."
+            ]
+          },
+          {
+            "number": "02.",
+            "title": "Lifestyle and reproductive health",
+            "sectionTitle": "Lifestyle and reproductive health",
+            "paragraphs": [
+              "General health habits can support overall well-being. Eating a varied, balanced diet, getting adequate rest, avoiding tobacco, and discussing medications or supplements with a clinician can all be useful topics to consider.",
+              "Lifestyle changes cannot guarantee conception. Your age, medical history, and other factors may influence fertility, so personalized guidance is important."
+            ]
+          },
+          {
+            "number": "03.",
+            "title": "Understanding treatment options",
+            "sectionTitle": "Understanding treatment options",
+            "paragraphs": [
+              "Depending on your circumstances, a specialist may discuss diagnostic testing, medication, intrauterine insemination (IUI), in vitro fertilization (IVF), or other approaches. Not every option is appropriate for every person."
+            ],
+            "cards": [
+              {
+                "icon": "heart",
+                "title": "Personalized guidance",
+                "text": "Discuss your health history and potential options with a qualified fertility specialist."
+              },
+              {
+                "icon": "message-circle",
+                "title": "Clear communication",
+                "text": "Ask about benefits, risks, costs, alternatives, and what to expect at each stage."
+              }
+            ]
+          },
+          {
+            "number": "04.",
+            "title": "Questions to ask your specialist",
+            "sectionTitle": "Questions to ask your specialist",
+            "paragraphs": [
+              "Preparing questions before an appointment can help you understand the available choices and feel more comfortable participating in decisions about your care.",
+              "Which assessments might be appropriate for my situation?",
+              "What treatment options could be considered, and why?",
+              "What are the possible risks, benefits, and costs?",
+              "Where can I find reliable support and information?"
+            ]
+          }
+        ]
+      },
+      "enquiryNow": {
+        "hero": {
+          "breadcrumbLabel": "Breadcrumb",
+          "image": {
+            "src": "/images/about/maternity-hero.webp",
+            "alt": "Expecting mother relaxing comfortably at home"
+          },
+          "heading": "Book An Appointment",
+          "homeLabel": "Home",
+          "homeHref": "/",
+          "currentLabel": "Book An Appointment"
+        },
+        "section": {
+          "image": {
+            "src": "/images/home/banner1.webp",
+            "alt": "Expectant couple sharing a joyful moment during their journey to parenthood"
+          },
+          "benefitsHeader": {
+            "eyebrow": "Schedule a Visit",
+            "title": "Let's Get Started",
+            "description": "Complete the form to request your visit."
+          },
+          "benefits": [
+            {
+              "icon": "HeartPulse",
+              "title": "Compassionate Care",
+              "description": "With heart at every step"
+            },
+            {
+              "icon": "UserRound",
+              "title": "Expert Team",
+              "description": "Skilled and experienced"
+            },
+            {
+              "icon": "MonitorCheck",
+              "title": "Advanced Technology",
+              "description": "For better care"
+            },
+            {
+              "icon": "UsersRound",
+              "title": "Personalized Approach",
+              "description": "Because you are unique"
+            }
+          ],
+          "form": {
+            "eyebrow": "Schedule a Visit",
+            "title": "Let's Get Started",
+            "description": "Complete the form to request your visit.",
+            "fields": {
+              "fullName": {
+                "label": "First Name *",
+                "placeholder": "Your first name"
+              },
+              "email": {
+                "label": "Email Address *",
+                "placeholder": "you@example.com"
+              },
+              "phone": {
+                "label": "Phone Number *",
+                "placeholder": "+1 00000000"
+              },
+              "interest": {
+                "label": "Consultation Type *",
+                "placeholder": "Select a consultation",
+                "options": [
+                  "Fertility Consultation",
+                  "IVF Consultation",
+                  "IUI Consultation",
+                  "PCOS & Reproductive Health",
+                  "Pregnancy Consultation",
+                  "Follow-up Appointment",
+                  "Online Consultation"
+                ]
+              },
+              "lastName": {
+                "label": "Last Name *",
+                "placeholder": "Your last name"
+              },
+              "doctor": {
+                "label": "Preferred Specialist",
+                "options": [
+                  "Any Available Specialist",
+                  "Fertility Specialist",
+                  "Gynecologist",
+                  "Reproductive Health Consultant"
+                ]
+              },
+              "date": {
+                "label": "Preferred Date *"
+              },
+              "time": {
+                "label": "Preferred Time *",
+                "placeholder": "Select time",
+                "options": [
+                  "09:00 AM",
+                  "10:00 AM",
+                  "11:00 AM",
+                  "12:00 PM",
+                  "02:00 PM",
+                  "03:00 PM",
+                  "04:00 PM",
+                  "05:00 PM"
+                ]
+              },
+              "appointmentType": {
+                "label": "How would you like to meet?",
+                "options": [
+                  {
+                    "value": "In-clinic",
+                    "label": "In-clinic Visit"
+                  },
+                  {
+                    "value": "Online",
+                    "label": "Online Consultation"
+                  }
+                ]
+              },
+              "message": {
+                "label": "Additional Notes (Optional)",
+                "placeholder": "Anything you'd like us to know?",
+                "maxLength": 3000,
+                "counterSeparator": "/"
+              }
+            },
+            "status": {
+              "success": "Your enquiry has been submitted successfully.",
+              "error": "We couldn't submit your enquiry. Please try again.",
+              "requestError": "Unable to submit enquiry."
+            },
+            "submit": {
+              "label": "Submit Enquiry",
+              "submitting": "Submitting..."
+            },
+            "privacyNotice": "Your information should be handled securely and confidentially by the connected booking system."
+            ,
+            "appointment": {
+              "successTitle": "Request Prepared!",
+              "successText": "Your form passed browser validation. To confirm a real appointment, this page needs to be connected to your booking system or backend API.",
+              "successButton": "Book Another Appointment",
+              "submitLabel": "Request Appointment"
+            }
+          }
+        }
+      },
+      "signatureCollections": {
+        "eyebrow": "Comprehensive Fertility Treatments",
+        "title": "Fertility Treatments",
+        "viewAll": {
+          "label": "Our Services",
+          "href": "/services"
+        },
+        "collections": [
+          {
+            "name": "Maternity Care",
+            "description": "Compassionate support throughout your pregnancy.",
+            "image": "/images/home/wellness1.webp",
+            "alt": "Maternity Care at Hope IVF",
+            "number": "01"
+          },
+          {
+            "name": "Gynecology",
+            "description": "Personalized care for women's health at every stage.",
+            "image": "/images/home/wellness2.webp",
+            "alt": "Gynecology at Hope IVF",
+            "number": "02"
+          },
+          {
+            "name": "Pediatric Care",
+            "description": "Thoughtful healthcare for infants and growing children.",
+            "image": "/images/home/wellness3.webp",
+            "alt": "Pediatric Care at Hope IVF",
+            "number": "03"
+          },
+          {
+            "name": "Radiology",
+            "description": "Modern diagnostic imaging and clinical support.",
+            "image": "/images/home/wellness4.webp",
+            "alt": "Radiology at Hope IVF",
+            "number": "04"
+          }
+        ]
+      }
+    },
+    "sections": {
+      "Site": {
+        "variants": {
+          "InsuranceSite1": {
+            "bgImage": "/images/footer-bg.webp",
+            "alt": "Lumière Beauty and Wellness",
+            "name": "LUMIÈRE",
+            "description": "Experience the perfect harmony of beauty, wellness and relaxation at LUMIÈRE. Discover a world where self-care becomes an extraordinary experience.",
+            "logo": "/images/logo.webp",
+            "logoWhite": "/images/logo.webp",
+            "heroImage": "/images/spa-hero.webp",
+            "heroImageAlt": "Luxury spa wellness treatment",
+            "metadata": {
+              "title": "LUMIÈRE Beauty & Wellness",
+              "description": "Experience the perfect harmony of beauty, wellness and relaxation at LUMIÈRE. Discover a world where self-care becomes an extraordinary experience."
+            },
+            "mobileMenu": {
+              "openLabel": "Open navigation menu",
+              "closeLabel": "Close navigation menu",
+              "contactLabel": "Contact Us",
+              "contactHref": "/contact",
+              "ariaLabel": "Mobile navigation",
+              "phoneLabel": "+1 (555) 234-8910",
+              "phoneHref": "tel:+15552348910",
+              "emailLabel": "concierge@sparelax.com",
+              "emailHref": "mailto:concierge@sparelax.com"
+            },
+            "addressLines": [
+              "452 Serenity Boulevard, Suite 200",
+              "Beverly Hills, CA 90210"
+            ],
+            "emails": [
+              "concierge@sparelax.com"
+            ],
+            "phones": [
+              "+1 (555) 234-8910"
+            ],
+            "callLabel": "Call Us Directly",
+            "bannerImage": "/images/spa-hero.webp",
+            "socials": [
+              {
+                "icon": "FaFacebookF",
+                "symbol": "f",
+                "label": "Facebook",
+                "href": "#"
+              },
+              {
+                "icon": "FaInstagram",
+                "symbol": "◎",
+                "label": "Instagram",
+                "href": "#"
+              },
+              {
+                "icon": "FaYoutube",
+                "symbol": "▶",
+                "label": "YouTube",
+                "href": "#"
+              },
+              {
+                "icon": "FaLinkedinIn",
+                "symbol": "in",
+                "label": "LinkedIn",
+                "href": "#"
+              }
+            ],
+            "hours": [
+              {
+                "days": "Tuesday – Saturday",
+                "daysShort": "Tue – Sat",
+                "time": "9:00 AM – 8:00 PM"
+              },
+              {
+                "days": "Sunday",
+                "daysShort": "Sunday",
+                "time": "10:00 AM – 6:00 PM"
+              }
+            ]
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "InsuranceHeader1": {
+            "ariaLabel": "Main navigation",
+            "links": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "About",
+                "href": "/about"
+              },
+              {
+                "label": "Services",
+                "href": "/services",
+                "dropdown": false
+              },
+              {
+                "label": "Gallery",
+                "href": "/gallery"
+              },
+              {
+                "label": "Wellness",
+                "href": "/wellness"
+              }
+            ],
+            "button": {
+              "label": "Contact Us",
+              "href": "/contact"
+            }
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "InsuranceHero1": {
+            "previousLabel": "Previous slide",
+            "nextLabel": "Next slide",
+            "slides": [
+              {
+                "eyebrow": "Natural Beauty",
+                "title": [
+                  "Rediscover",
+                  "Your True Glow."
+                ],
+                "text": "Experience the perfect harmony of beauty, wellness and relaxation at LUMIÈRE. Discover a world where self-care becomes an extraordinary experience.",
+                "image": "/images/spa-hero.webp",
+                "imageAlt": "Luxury spa wellness treatment"
+              },
+              {
+                "eyebrow": "About LUMIÈRE",
+                "title": [
+                  "A Sanctuary of Beauty",
+                  "and Wellness"
+                ],
+                "text": "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better.",
+                "image": "/images/spa-interior.webp",
+                "imageAlt": "LUMIÈRE luxury spa interior"
+              },
+              {
+                "eyebrow": "The LUMIÈRE wellness experience",
+                "title": [
+                  "Find your way",
+                  "back to balance."
+                ],
+                "text": "Make a little space for yourself. Our restorative treatments blend expert care, calming surroundings and thoughtful rituals to help you slow down and feel like you again.",
+                "image": "/images/wellness.webp",
+                "imageAlt": "Warm towels and stones prepared for a relaxing spa ritual"
+              }
+            ]
+          }
+        }
+      },
+      "Highlights": {
+        "variants": {
+          "InsuranceHighlights1": {
+            "items": [
+              {
+                "icon": "utensils",
+                "title": "Signature Facials",
+                "text": "Rejuvenate your skin with advanced care."
+              },
+              {
+                "icon": "utensils",
+                "title": "Relaxing Massages",
+                "text": "Release tension & restore balance."
+              },
+              {
+                "icon": "utensils",
+                "title": "Body Treatments",
+                "text": "Nourish your body with natural rituals."
+              },
+              {
+                "icon": "utensils",
+                "title": "Wellness Rituals",
+                "text": "Embrace holistic well-being."
+              },
+              {
+                "icon": "utensils",
+                "title": "Skin Rejuvenation",
+                "text": "Reveal your natural radiance and glow."
+              },
+              {
+                "icon": "utensils",
+                "title": "Aromatherapy",
+                "text": "Relax your senses with soothing aromas."
+              }
+            ]
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "InsuranceAbout1": {
+            "heroTitle": "About Us",
+            "homeSection": {
+              "eyebrow": "About Us",
+              "title": [
+                "A Sanctuary of Beauty",
+                "and Wellness",
+                ""
+              ]
+            },
+            "eyebrow": "About Us",
+            "title": "A Sanctuary of Beauty",
+            "highlight": "and Wellness",
+            "mainImage": "/images/spa-interior.webp",
+            "mainImageAlt": "LUMIÈRE luxury spa interior",
+            "familyImage": "/images/spa-products.webp",
+            "familyImageAlt": "Luxury natural spa products and towels",
+            "homeText": "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better.",
+            "experience": {
+              "value": "15+",
+              "label": [
+                "Years of",
+                "Excellence"
+              ]
+            },
+            "points": [
+              {
+                "icon": "leaf",
+                "title": "Thoughtful rituals",
+                "text": "Unhurried treatments with every detail considered."
+              },
+              {
+                "icon": "chef-hat",
+                "title": "Care that feels personal",
+                "text": "A welcoming experience shaped around your needs."
+              },
+              {
+                "icon": "utensils",
+                "title": "Room to reset",
+                "text": "A calm space to pause, breathe and feel renewed."
+              }
+            ],
+            "button": {
+              "label": "Our Story",
+              "href": "/about"
+            },
+            "pageParagraphs": [
+              "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better.",
+              "More than a spa — a complete wellness destination for your mind, body and soul.",
+              "Experience the perfect harmony of beauty, wellness and relaxation at LUMIÈRE. Discover a world where self-care becomes an extraordinary experience.",
+              "Have a question about our treatments, private events, or gift cards? Reach out to our concierge team and we will respond promptly."
+            ],
+            "mission": {
+              "eyebrow": "About LUMIÈRE",
+              "title": [
+                "Our",
+                "Wellness"
+              ],
+              "button": {
+                "label": "Our Story",
+                "href": "/about"
+              },
+              "image": "/images/spa-interior.webp",
+              "imageAlt": "LUMIÈRE luxury spa interior"
+            },
+            "values": {
+              "eyebrow": "Our Values",
+              "title": "What Drives Us",
+              "text": "We are guided by compassion, trust and a deep commitment to your well-being.",
+              "image": "/images/spa-products.webp",
+              "imageAlt": "Luxury natural spa products and towels"
+            }
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "InsuranceWhyChooseUs1": {
+            "eyebrow": "Why Choose Us",
+            "title": "Experience",
+            "titleLine2": "the LUMIÈRE",
+            "highlight": "Difference",
+            "text": "More than a spa — a complete wellness destination for your mind, body and soul.",
+            "image": "/images/spa-hero.webp",
+            "imageAlt": "Luxury spa wellness treatment",
+            "leavesImage": "/images/spa-leaves.webp",
+            "tomatoesImage": "/images/spa-decoration.webp",
+            "backgroundImage": "/images/spa-hero.webp",
+            "items": [
+              {
+                "icon": "concierge-bell",
+                "title": [
+                  "Holistic",
+                  "Approach"
+                ],
+                "text": [
+                  "Beauty &",
+                  "Wellness",
+                  ""
+                ]
+              },
+              {
+                "icon": "armchair",
+                "title": [
+                  "Luxury",
+                  "Experience"
+                ],
+                "text": [
+                  "World-Class",
+                  "Care",
+                  ""
+                ]
+              },
+              {
+                "icon": "chef-hat",
+                "title": [
+                  "Natural",
+                  "Products"
+                ],
+                "text": [
+                  "Pure &",
+                  "Safe",
+                  ""
+                ]
+              },
+              {
+                "icon": "party-popper",
+                "title": [
+                  "Trusted",
+                  "Worldwide"
+                ],
+                "text": [
+                  "10k+ Happy",
+                  "Clients",
+                  ""
+                ]
+              }
+            ],
+            "homeItemCount": 4
+          }
+        }
+      },
+      "Plans": {
+        "variants": {
+          "InsurancePlans1": {
+            "heroTitle": "Our Services",
+            "eyebrow": "Our Services",
+            "title": "Luxury Beauty & Wellness",
+            "highlight": "Services",
+            "text": "From rejuvenating facials to holistic spa rituals, our expert treatments are designed to restore your natural beauty and inner balance.",
+            "buttonLabel": "View All Services",
+            "serviceDetailsHref": "/services/service-details",
+            "learnMoreLabelTemplate": "Explore {name}",
+            "homeImage": "/images/facial.webp",
+            "homeImageAlt": "Signature Facials",
+            "decorationImages": {
+              "leaves": "/images/spa-leaves.webp",
+              "decoration": "/images/spa-decoration.webp"
+            },
+            "homeServiceSlugs": [
+              "facial",
+              "massage",
+              "body",
+              "aroma",
+              "couples"
+            ],
+            "treatmentCardCount": 6,
+            "treatmentHeading": [
+              "Our Services",
+              "Wellness"
+            ],
+            "items": [
+              {
+                "slug": "facial",
+                "title": "Signature Botanical Facial",
+                "price": "$120",
+                "icon": "utensils",
+                "homeIcon": "utensils",
+                "text": "Rejuvenate your skin with advanced care.",
+                "lines": [
+                  "Rejuvenate your skin",
+                  "with advanced care."
+                ],
+                "homeText": [
+                  "Rejuvenate your",
+                  "skin with advanced",
+                  "care."
+                ],
+                "image": "/images/facial.webp",
+                "homeImage": "/images/facial.webp",
+                "treatmentImageAlt": "Signature Botanical Facial",
+                "detailImage": "/images/facial.webp",
+                "relatedText": [
+                  "Rejuvenate your skin",
+                  "with advanced care."
+                ],
+                "overview": [
+                  "Rejuvenate your skin with advanced care.",
+                  "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
+                ]
+              },
+              {
+                "slug": "massage",
+                "title": "Deep Tissue & Hot Stone",
+                "price": "$150",
+                "icon": "utensils",
+                "homeIcon": "utensils",
+                "text": "Release tension & restore balance.",
+                "lines": [
+                  "Release tension",
+                  "& restore balance."
+                ],
+                "homeText": [
+                  "Release tension",
+                  "& restore",
+                  "balance."
+                ],
+                "image": "/images/massage.webp",
+                "homeImage": "/images/massage.webp",
+                "treatmentImageAlt": "Deep Tissue & Hot Stone",
+                "thumb": "/images/massage.webp",
+                "relatedText": [
+                  "Release tension",
+                  "& restore balance."
+                ],
+                "overview": [
+                  "Release tension & restore balance.",
+                  "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
+                ]
+              },
+              {
+                "slug": "body",
+                "title": "Organic Body Renewal",
+                "price": "$140",
+                "icon": "utensils",
+                "homeIcon": "utensils",
+                "text": "Nourish your body with natural rituals.",
+                "lines": [
+                  "Nourish your body",
+                  "with natural rituals."
+                ],
+                "homeText": [
+                  "Nourish your body",
+                  "with natural rituals.",
+                  ""
+                ],
+                "image": "/images/body-treatment.webp",
+                "homeImage": "/images/body-treatment.webp",
+                "homeImageAlt": "Organic Body Renewal",
+                "thumb": "/images/body-treatment.webp",
+                "relatedText": [
+                  "Nourish your body",
+                  "with natural rituals."
+                ],
+                "overview": [
+                  "Nourish your body with natural rituals.",
+                  "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
+                ]
+              },
+              {
+                "slug": "aroma",
+                "title": "Aromatherapy Ritual",
+                "price": "$95",
+                "icon": "utensils",
+                "homeIcon": "utensils",
+                "text": "Relax your senses with soothing aromas.",
+                "lines": [
+                  "Relax your senses",
+                  "with soothing aromas."
+                ],
+                "homeText": [
+                  "Relax your senses",
+                  "with soothing",
+                  "aromas."
+                ],
+                "image": "/images/aromatherapy.webp",
+                "homeImage": "/images/aromatherapy.webp",
+                "homeImageAlt": "Aromatherapy Ritual",
+                "thumb": "/images/aromatherapy.webp",
+                "relatedText": [
+                  "Relax your senses",
+                  "with soothing aromas."
+                ],
+                "overview": [
+                  "Relax your senses with soothing aromas.",
+                  "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
+                ]
+              },
+              {
+                "slug": "couples",
+                "title": "VIP Couples Suite",
+                "price": "$280",
+                "icon": "utensils",
+                "homeIcon": "utensils",
+                "text": "Curate your ideal wellness package—for solo relaxation, couples retreats, or private group celebrations—and receive a tailored estimate.",
+                "lines": [
+                  "Curate your ideal wellness",
+                  "package for couples retreats."
+                ],
+                "homeText": [
+                  "Curate your ideal",
+                  "wellness package for",
+                  "couples retreats."
+                ],
+                "image": "/images/candle-massage.webp",
+                "homeImage": "/images/candle-massage.webp",
+                "homeImageAlt": "VIP Couples Suite",
+                "thumb": "/images/candle-massage.webp",
+                "relatedText": [
+                  "Curate your ideal wellness",
+                  "package for couples retreats."
+                ],
+                "overview": [
+                  "Curate your ideal wellness package for couples retreats.",
+                  "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
+                ]
+              },
+              {
+                "slug": "bridal",
+                "title": "Bridal Glow Package",
+                "price": "$340",
+                "icon": "utensils",
+                "homeIcon": "utensils",
+                "text": "Reveal your natural radiance and glow.",
+                "lines": [
+                  "Reveal your natural",
+                  "radiance and glow."
+                ],
+                "homeText": [
+                  "Reveal your",
+                  "natural radiance",
+                  "and glow."
+                ],
+                "image": "/images/facial.webp",
+                "homeImage": "/images/facial.webp",
+                "homeImageAlt": "Bridal Glow Package",
+                "relatedText": [
+                  "Reveal your natural",
+                  "radiance and glow."
+                ],
+                "overview": [
+                  "Reveal your natural radiance and glow.",
+                  "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "PlanDetail": {
+        "variants": {
+          "InsurancePlanDetail1": {
+            "bannerTitle": "Service Details",
+            "overviewEyebrow": "Relax · Rejuvenate · Restore",
+            "overviewTitle": "Your Curated Ritual",
+            "featuresEyebrow": "Select Treatments",
+            "featuresTitle": "Explore",
+            "featuresSuffix": "Our Services",
+            "overviewText": "From rejuvenating facials to holistic spa rituals, our expert treatments are designed to restore your natural beauty and inner balance.",
+            "introCards": [
+              {
+                "icon": "heart",
+                "title": "Thoughtful rituals",
+                "text": "Unhurried treatments with every detail considered."
+              },
+              {
+                "icon": "sparkles",
+                "title": "Care that feels personal",
+                "text": "A welcoming experience shaped around your needs."
+              },
+              {
+                "icon": "heart",
+                "title": "Room to reset",
+                "text": "A calm space to pause, breathe and feel renewed."
+              }
+            ],
+            "treatmentSectionTitle": "Explore Our Services",
+            "treatmentSectionText": "From rejuvenating facials to holistic spa rituals, our expert treatments are designed to restore your natural beauty and inner balance.",
+            "treatments": [
+              {
+                "slug": "facial",
+                "number": "01",
+                "eyebrow": "Signature Facials",
+                "subtitle": "Rejuvenate your skin with advanced care.",
+                "description": "Rejuvenate your skin with advanced care.",
+                "image": "/images/facial.webp",
+                "imageAlt": "Signature Botanical Facial",
+                "features": [
+                  "Signature Botanical Facial",
+                  "Natural Products",
+                  "Pure & Safe",
+                  "Beauty & Wellness"
+                ],
+                "process": [
+                  {
+                    "title": "Select Treatments",
+                    "description": "Curate your ideal wellness package—for solo relaxation, couples retreats, or private group celebrations—and receive a tailored estimate."
+                  },
+                  {
+                    "title": "Number of Guests",
+                    "description": "Guests"
+                  },
+                  {
+                    "title": "Preferred Duration",
+                    "description": "Express (90 Minutes)"
+                  },
+                  {
+                    "title": "Request Custom Quote",
+                    "description": "Request a Personalized Spa Quote"
+                  }
+                ]
+              },
+              {
+                "slug": "aroma",
+                "number": "02",
+                "eyebrow": "Aromatherapy",
+                "subtitle": "Relax your senses with soothing aromas.",
+                "description": "Relax your senses with soothing aromas.",
+                "image": "/images/aromatherapy.webp",
+                "imageAlt": "Aromatherapy Ritual",
+                "features": [
+                  "Aromatherapy Ritual",
+                  "Holistic Approach",
+                  "Natural Products",
+                  "Room to reset"
+                ],
+                "process": [
+                  {
+                    "title": "Select Treatments",
+                    "description": "Curate your ideal wellness package—for solo relaxation, couples retreats, or private group celebrations—and receive a tailored estimate."
+                  },
+                  {
+                    "title": "Number of Guests",
+                    "description": "Guests"
+                  },
+                  {
+                    "title": "Preferred Duration",
+                    "description": "Half Day (3 Hours)"
+                  },
+                  {
+                    "title": "Request Custom Quote",
+                    "description": "Request a Personalized Spa Quote"
+                  }
+                ]
+              }
+            ],
+            "processSectionEyebrow": "Bespoke Experience",
+            "processSectionTitle": "Your Curated Ritual",
+            "processSectionText": "Curate your ideal wellness package—for solo relaxation, couples retreats, or private group celebrations—and receive a tailored estimate.",
+            "treatmentPrefix": "Treatment",
+            "contactHref": "/contact",
+            "supportTitle": "Request a Personalized Spa Quote",
+            "supportButton": {
+              "label": "Request Custom Quote",
+              "href": "/get-a-quote"
+            },
+            "features": [
+              {
+                "icon": "check-circle",
+                "title": "Thoughtful rituals",
+                "text": [
+                  "Unhurried treatments",
+                  "with every detail considered."
+                ]
+              },
+              {
+                "icon": "check-circle",
+                "title": "Care that feels personal",
+                "text": [
+                  "A welcoming experience",
+                  "shaped around your needs."
+                ]
+              },
+              {
+                "icon": "check-circle",
+                "title": "Room to reset",
+                "text": [
+                  "A calm space to pause,",
+                  "breathe and feel renewed."
+                ]
+              },
+              {
+                "icon": "check-circle",
+                "title": "Holistic Approach",
+                "text": [
+                  "Beauty & Wellness",
+                  "World-Class Care"
+                ]
+              }
+            ],
+            "whyEyebrow": "Our Services",
+            "whyTitle": "Luxury Beauty",
+            "whySuffix": "Wellness Services",
+            "why": [
+              {
+                "icon": "stethoscope",
+                "title": "Signature Facials",
+                "text": "Rejuvenate your skin with advanced care."
+              },
+              {
+                "icon": "clock",
+                "title": "Relaxing Massages",
+                "text": "Release tension & restore balance."
+              },
+              {
+                "icon": "microscope",
+                "title": "Body Treatments",
+                "text": "Nourish your body with natural rituals."
+              },
+              {
+                "icon": "check-circle",
+                "title": "Aromatherapy",
+                "text": "Relax your senses with soothing aromas."
+              }
+            ],
+            "formTitle": "Request Custom Quote",
+            "formText": "Curate your ideal wellness package—for solo relaxation, couples retreats, or private group celebrations—and receive a tailored estimate.",
+            "relatedTitle": "Our Services"
+          }
+        }
+      },
+      "Process": {
+        "variants": {
+          "InsuranceProcess1": {
+            "eyebrow": "Bespoke Experience",
+            "title": "Your Curated",
+            "highlight": "Ritual",
+            "text": "Curate your ideal wellness package—for solo relaxation, couples retreats, or private group celebrations—and receive a tailored estimate.",
+            "button": {
+              "label": "Request Custom Quote",
+              "href": "/get-a-quote"
+            },
+            "steps": [
+              {
+                "icon": "sparkles",
+                "title": "Select Treatments",
+                "text": [
+                  "Select one or more",
+                  "treatments on the right to see",
+                  "your estimated package",
+                  "total."
+                ]
+              },
+              {
+                "icon": "users",
+                "title": "Number of Guests",
+                "text": [
+                  "1",
+                  "2",
+                  "4 or 6"
+                ]
+              },
+              {
+                "icon": "clock",
+                "title": "Preferred Duration",
+                "text": [
+                  "Express (90 Minutes)",
+                  "Half Day (3 Hours)",
+                  "Full Day Sanctuary (6 Hours)"
+                ]
+              },
+              {
+                "icon": "mail",
+                "title": "Request Custom Quote",
+                "text": [
+                  "Your spa concierge will send",
+                  "your personalized quote",
+                  "shortly."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Stats": {
+        "variants": {
+          "InsuranceStats1": {
+            "backgroundImage": "/images/appointment-bg.webp",
+            "backgroundAlt": "Luxury spa wellness treatment",
+            "items": [
+              {
+                "icon": "flower-2",
+                "value": "6",
+                "label": "SPA SERVICES"
+              },
+              {
+                "icon": "users",
+                "value": "5",
+                "label": "WELLNESS TEAM"
+              },
+              {
+                "icon": "heart",
+                "value": "6",
+                "label": "GUEST TESTIMONIALS"
+              },
+              {
+                "icon": "sparkles",
+                "value": "3",
+                "label": "FEATURED ARTICLES"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "InsuranceTestimonials1": {
+            "heroTitle": "Testimonials",
+            "ariaLabel": "Guest testimonials",
+            "eyebrow": "Testimonials",
+            "title": "What Our Guests",
+            "highlight": "Say",
+            "storyLabel": "A personal story",
+            "ratingLabel": "Illustrative five-star rating",
+            "previousLabel": "Previous testimonial",
+            "nextLabel": "Next testimonial",
+            "showLabelTemplate": "Show testimonial {number}",
+            "text": "Discover beauty tips, wellness inspiration and the latest updates from the world of LUMIÈRE.",
+            "images": {
+              "herbs": "/images/testimonial-herbs.webp",
+              "food": "/images/testimonial-food.webp",
+              "pasta": "/images/testimonial-pasta.webp"
+            },
+            "items": [
+              {
+                "name": "Sophia Laurent",
+                "city": "Bridal Spa Guest",
+                "treatment": "Signature Botanical Facial",
+                "rating": 5,
+                "image": "/images/team-2.webp",
+                "imageAlt": "Sophia Laurent",
+                "quote": "From the moment I stepped into the candlelit lounge, every worry melted away. My skin has never looked more luminous, and the therapists are truly gifted."
+              },
+              {
+                "name": "Elena Rostova",
+                "city": "Monthly Member",
+                "treatment": "Hot Volcanic Stone Ritual",
+                "rating": 5,
+                "image": "/images/team-4.webp",
+                "imageAlt": "Elena Rostova",
+                "quote": "The warm stone massage paired with organic lavender oils is pure magic. It is my favorite sanctuary in the city to reset my mind and body."
+              },
+              {
+                "name": "Marcus Vance",
+                "city": "Wellness Retreat Guest",
+                "treatment": "Deep Tissue & Aromatherapy",
+                "rating": 5,
+                "image": "/images/team-1.webp",
+                "imageAlt": "Marcus Vance",
+                "quote": "Unmatched attention to detail. Cody listened carefully to my shoulder tension and tailored the entire 90-minute session. I walked out feeling brand new."
+              }
+            ]
+          }
+        }
+      },
+      "Cta": {
+        "variants": {
+          "InsuranceCta1": {
+            "eyebrow": "Bespoke Experience",
+            "title": [
+              "Rediscover Your True",
+              "Glow"
+            ],
+            "text": "Begin your journey to relaxation and rejuvenation. Our expert team is here to create a personalised wellness experience just for you.",
+            "image": "/images/appointment-bg.webp",
+            "button": {
+              "label": "Book Now",
+              "href": "/get-a-quote"
+            }
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "InsuranceBlog1": {
+            "heroTitle": "Blog",
+            "readLabel": "Read Article",
+            "readAriaLabelTemplate": "Read {title}",
+            "eyebrow": "Holistic Wellness",
+            "title": "Latest updates and",
+            "highlight": "Holistic Wellness",
+            "text": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus",
+            "buttonLabel": "Read More",
+            "homeCount": 3,
+            "categoryLabel": "Showing posts in",
+            "allPostsLabel": "View all posts",
+            "posts": [
+              {
+                "slug": "/blog/blog-details",
+                "category": "Holistic Wellness",
+                "date": "July 1, 2024",
+                "title": "Spring is in the Air and So Our These Amazing Spa Offers",
+                "titleLines": [
+                  "Spring is in the Air and",
+                  "So Our These Amazing Spa Offers"
+                ],
+                "text": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus",
+                "image": "/images/blog-1.webp",
+                "imageAlt": "Spring is in the Air and So Our These Amazing Spa Offers",
+                "detail": {
+                  "image": "/images/home/success-story1.webp",
+                  "imageAlt": "A mother holding her baby, representing family and reproductive health",
+                  "comments": 3,
+                  "intro": "Fertility is a personal aspect of health, and every individual or couple may have different questions, circumstances, and goals. Understanding your options can help you have informed conversations with a qualified healthcare professional.",
+                  "sections": [
+                    {
+                      "title": "Lifestyle and",
+                      "highlight": "reproductive health",
+                      "text": "General health habits can support overall well-being. Eating a varied, balanced diet, getting adequate rest, avoiding tobacco, and discussing medications or supplements with a clinician can all be useful topics to consider."
+                    },
+                    {
+                      "title": "Understanding",
+                      "highlight": "treatment options",
+                      "text": "Depending on your circumstances, a specialist may discuss diagnostic testing, medication, intrauterine insemination (IUI), in vitro fertilization (IVF), or other approaches. Not every option is appropriate for every person."
+                    },
+                    {
+                      "title": "Questions to ask",
+                      "highlight": "your specialist",
+                      "text": "Preparing questions before an appointment can help you understand the available choices and feel more comfortable participating in decisions about your care."
+                    }
+                  ],
+                  "tip": {
+                    "title": "A Guide to Getting Started",
+                    "text": "The right next step begins with reliable information and care tailored to your needs."
+                  }
+                }
+              },
+              {
+                "slug": "/blog/blog-details",
+                "category": "Aromatherapy",
+                "date": "June 24, 2024",
+                "title": "The Art of Aromatherapy: Essential Oils for Deep Relaxation",
+                "titleLines": [
+                  "The Art of Aromatherapy:",
+                  "Essential Oils for Deep Relaxation"
+                ],
+                "text": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus",
+                "image": "/images/blog-2.webp",
+                "imageAlt": "The Art of Aromatherapy: Essential Oils for Deep Relaxation",
+                "detail": {
+                  "image": "/images/blog-2.webp",
+                  "imageAlt": "Doctor talking with a patient at a desk",
+                  "comments": 5,
+                  "intro": "A medical emergency rarely gives notice, and the cost of treatment can strain even careful savings. Health insurance lets you focus on recovery rather than on how the bills will be paid.",
+                  "sections": [
+                    {
+                      "title": "1. Manage Rising",
+                      "highlight": "Medical Costs",
+                      "text": "Hospital stays, surgeries, and diagnostic tests become more expensive every year. A health plan covers a large share of these costs so that one illness does not undo years of saving."
+                    },
+                    {
+                      "title": "2. Get Care",
+                      "highlight": "Without Delay",
+                      "text": "Many plans offer cashless treatment at network hospitals, which means you can be admitted and treated without arranging a large payment first. Check the hospital list near your home before you buy."
+                    },
+                    {
+                      "title": "3. Cover the",
+                      "highlight": "Whole Family",
+                      "text": "A family floater plan protects your spouse, children, and sometimes parents under a single sum insured. Review the waiting periods and exclusions so you know exactly what is covered and from when."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Read the Waiting Periods",
+                    "text": "Most policies apply a waiting period to pre-existing conditions and certain treatments. Knowing these before you buy helps you avoid surprises at claim time."
+                  }
+                }
+              },
+              {
+                "slug": "/blog/blog-details",
+                "category": "Holistic Wellness",
+                "date": "June 15, 2024",
+                "title": "VIP Holistic Wellness Rituals for Mind & Body Renewal",
+                "titleLines": [
+                  "VIP Holistic Wellness Rituals",
+                  "for Mind & Body Renewal"
+                ],
+                "text": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus",
+                "image": "/images/blog-3.webp",
+                "imageAlt": "VIP Holistic Wellness Rituals for Mind & Body Renewal",
+                "detail": {
+                  "image": "/images/blog-3.webp",
+                  "imageAlt": "Travellers watching a plane from an airport terminal",
+                  "comments": 2,
+                  "intro": "A trip takes weeks of planning, but a missed flight, a lost bag, or a sudden illness abroad can change it in minutes. Travel insurance is a small addition to your budget that keeps those setbacks from becoming expensive problems.",
+                  "sections": [
+                    {
+                      "title": "1. Medical Help",
+                      "highlight": "Away from Home",
+                      "text": "Treatment in another country can be costly and hard to arrange. Travel cover pays for emergency medical care and, where needed, evacuation, so you are not left negotiating bills in an unfamiliar place."
+                    },
+                    {
+                      "title": "2. Delays and",
+                      "highlight": "Cancellations",
+                      "text": "If your trip is cancelled or cut short for a covered reason, the policy can reimburse non-refundable bookings. Many plans also compensate for long flight delays and missed connections."
+                    },
+                    {
+                      "title": "3. Lost Baggage and",
+                      "highlight": "Documents",
+                      "text": "Losing your luggage or passport is stressful enough without the cost of replacing them. Cover for baggage and travel documents helps you get essentials quickly and continue your journey."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Buy When You Book",
+                    "text": "Purchasing cover at the time you book your trip means cancellation benefits apply from day one, not just from the day you depart."
+                  }
+                }
+              },
+              {
+                "slug": "/blog/blog-details",
+                "category": "Holistic Wellness",
+                "date": "July 1, 2024",
+                "title": "Spring is in the Air and So Our These Amazing Spa Offers",
+                "titleLines": [
+                  "Spring is in the Air and",
+                  "So Our These Amazing Spa Offers"
+                ],
+                "text": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus",
+                "image": "/images/blog-1.webp",
+                "detail": {
+                  "image": "/images/blog-4.webp",
+                  "imageAlt": "Modern family home at dusk",
+                  "comments": 4,
+                  "intro": "Your home is likely the most valuable thing you own, and everything inside it took years to build up. Home insurance protects both the structure and your belongings against events you cannot control.",
+                  "sections": [
+                    {
+                      "title": "1. Cover the",
+                      "highlight": "Structure",
+                      "text": "Fire, storms, floods, and other calamities can cause damage that is expensive to repair. Structure cover pays towards rebuilding or restoring your home so you are not starting again from nothing."
+                    },
+                    {
+                      "title": "2. Protect Your",
+                      "highlight": "Belongings",
+                      "text": "Furniture, appliances, electronics, and valuables can be insured against theft and damage. Keep a simple list of what you own and its approximate value to make any claim faster."
+                    },
+                    {
+                      "title": "3. Choose the Right",
+                      "highlight": "Sum Insured",
+                      "text": "Insure the structure for what it would cost to rebuild, not its market price, and review the amount whenever you renovate. Being under-insured can reduce what you receive at claim time."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Renters Need Cover Too",
+                    "text": "If you rent, you can still insure your belongings. Contents-only cover is usually inexpensive and protects everything you have brought into the home."
+                  }
+                }
+              },
+              {
+                "slug": "/blog/blog-details",
+                "category": "Aromatherapy",
+                "date": "June 24, 2024",
+                "title": "The Art of Aromatherapy: Essential Oils for Deep Relaxation",
+                "titleLines": [
+                  "The Art of Aromatherapy:",
+                  "Essential Oils for Deep Relaxation"
+                ],
+                "text": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus",
+                "image": "/images/blog-2.webp",
+                "detail": {
+                  "image": "/images/blog-5.webp",
+                  "imageAlt": "Car driving along a winding road at sunset",
+                  "comments": 6,
+                  "intro": "Every drive carries some risk, however careful you are. Motor insurance protects you from the cost of accidents, theft, and damage, and keeps you on the right side of the law.",
+                  "sections": [
+                    {
+                      "title": "1. Third-Party or",
+                      "highlight": "Comprehensive",
+                      "text": "Third-party cover pays for injury or damage you cause to others and is the legal minimum in many places. Comprehensive cover adds protection for your own vehicle against accidents, theft, fire, and natural events."
+                    },
+                    {
+                      "title": "2. Add-Ons That",
+                      "highlight": "Matter",
+                      "text": "Zero depreciation, roadside assistance, and engine protection can make a real difference when you claim. Choose add-ons based on your car’s age, where you drive, and how much you would want to pay out of pocket."
+                    },
+                    {
+                      "title": "3. Keep Your",
+                      "highlight": "No-Claim Bonus",
+                      "text": "Each claim-free year usually earns a discount on your next premium. Renew on time and think twice before claiming for very small repairs, so the bonus keeps building."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Renew Before Expiry",
+                    "text": "A lapsed policy can mean losing your no-claim bonus and driving uninsured. Set a reminder a few weeks before your renewal date."
+                  }
+                }
+              },
+              {
+                "slug": "/blog/blog-details",
+                "category": "Holistic Wellness",
+                "date": "June 15, 2024",
+                "title": "VIP Holistic Wellness Rituals for Mind & Body Renewal",
+                "titleLines": [
+                  "VIP Holistic Wellness Rituals",
+                  "for Mind & Body Renewal"
+                ],
+                "text": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus",
+                "image": "/images/blog-3.webp",
+                "detail": {
+                  "image": "/images/blog-6.webp",
+                  "imageAlt": "Business owner meeting with an insurance advisor",
+                  "comments": 7,
+                  "intro": "A business takes years to build and can be set back by a single unexpected event. Business insurance helps you absorb the shock and keep trading while you recover.",
+                  "sections": [
+                    {
+                      "title": "1. Protect Your",
+                      "highlight": "Assets",
+                      "text": "Premises, equipment, and stock are the foundation of your operations. Property cover helps you repair or replace them after fire, theft, or damage so work can resume sooner."
+                    },
+                    {
+                      "title": "2. Cover Your",
+                      "highlight": "Liabilities",
+                      "text": "A customer injury, a faulty product, or a professional error can lead to claims against you. Liability cover pays for legal costs and compensation that could otherwise threaten the business."
+                    },
+                    {
+                      "title": "3. Keep Income",
+                      "highlight": "Flowing",
+                      "text": "If you have to close temporarily, business interruption cover can replace lost income and help with fixed costs such as rent and salaries until you are back on your feet."
+                    }
+                  ],
+                  "tip": {
+                    "title": "Tip: Review Cover as You Grow",
+                    "text": "New staff, new premises, or new services all change your risks. Revisit your policy every year so your cover grows with the business."
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "BlogDetail": {
+        "variants": {
+          "InsuranceBlogDetail1": {
+            "bannerTitle": "Blog Details",
+            "author": "By Ismail",
+            "commentsLabel": "Comments",
+            "latestTitle": "Recent Posts",
+            "categoriesTitle": "Holistic Wellness"
+          }
+        }
+      },
+      "EnquiryForm": {
+        "variants": {
+          "InsuranceEnquiryForm1": {
+            "name": "First Name *",
+            "email": "Email Address *",
+            "phone": "Phone Number *",
+            "plan": "Consultation Type *",
+            "planShort": "Select a consultation",
+            "message": "Additional Notes (Optional)",
+            "submit": "Request Appointment",
+            "note": "Your information should be handled securely and confidentially by the connected booking system."
+          }
+        }
+      },
+      "EnquirePage": {
+        "variants": {
+          "InsuranceEnquirePage1": {
+            "eyebrow": "Schedule a Visit",
+            "title": [
+              "Book Your",
+              "Appointment"
+            ],
+            "highlight": "With Care.",
+            "text": "Every journey is personal. Take the first step toward understanding your fertility and reproductive health with compassionate, professional guidance.",
+            "points": [
+              {
+                "icon": "heart",
+                "title": "Personal Care",
+                "text": [
+                  "Guidance tailored to your needs."
+                ]
+              },
+              {
+                "icon": "shield-check",
+                "title": "Trusted Support",
+                "text": [
+                  "Professional, respectful care."
+                ]
+              },
+              {
+                "icon": "calendar",
+                "title": "Schedule a Visit",
+                "text": [
+                  "Complete the form to request your visit."
+                ]
+              }
+            ],
+            "formTitle": "Let's Get",
+            "formHighlight": "Started",
+            "formText": "Complete the form to request your visit."
+          }
+        }
+      },
+      "ContactPage": {
+        "variants": {
+          "InsuranceContactPage1": {
+            "eyebrow": "Get In Touch",
+            "title": [
+              "We'd Love to",
+              "Hear From You"
+            ],
+            "highlight": "",
+            "text": "Have a question about our treatments, private events, or gift cards? Reach out to our concierge team and we will respond promptly.",
+            "cards": [
+              {
+                "icon": "Phone",
+                "symbol": "☎",
+                "title": "Call Us Directly",
+                "href": "tel:+15552348910",
+                "field": "phones"
+              },
+              {
+                "icon": "Mail",
+                "symbol": "✉",
+                "title": "Email Concierge",
+                "href": "mailto:concierge@sparelax.com",
+                "field": "emails"
+              },
+              {
+                "icon": "MapPin",
+                "symbol": "◎",
+                "title": "Visit Our Sanctuary",
+                "href": "https://www.google.com/maps/search/?api=1&query=452+Serenity+Boulevard+Beverly+Hills+CA+90210",
+                "field": "address"
+              }
+            ],
+            "formTitle": "Connect With Our Concierge",
+            "formHighlight": "Concierge",
+            "formText": "Fill out the form below and our wellness specialists will get back to you within 24 hours.",
+            "location": {
+              "mapCard": {
+                "title": "Visit Our Sanctuary",
+                "field": "address"
+              }
+            },
+            "hero": {
+              "breadcrumbLabel": "Breadcrumb",
+              "image": {
+                "src": "/images/blog-3.webp",
+                "alt": "Luxury beauty and wellness spa"
+              },
+              "heading": "Contact",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "currentLabel": "Contact"
+            },
+            "form": {
+              "heading": "Connect With Our Concierge",
+              "mobileEyebrow": "Get In Touch",
+              "requiredMarker": "*",
+              "emailLabel": "Email Concierge",
+              "emailValue": "concierge@sparelax.com",
+              "phoneLabel": "Call Us Directly",
+              "phoneValue": "+1 (555) 234-8910",
+              "backgroundImage": "/images/appointment-bg.webp",
+              "backgroundImageAlt": "",
+              "fields": {
+                "firstName": {
+                  "label": "Your Full Name *",
+                  "placeholder": "Your Full Name *",
+                  "symbol": "User"
+                },
+                "lastName": {
+                  "label": "Last name",
+                  "placeholder": "Enter your last name"
+                },
+                "email": {
+                  "label": "Email Address *",
+                  "placeholder": "Email Address *",
+                  "symbol": "Mail"
+                },
+                "phone": {
+                  "label": "Phone Number",
+                  "placeholder": "Phone Number",
+                  "countryButtonLabel": "Choose country calling code",
+                  "symbol": "Phone"
+                },
+                "message": {
+                  "label": "Write a Message",
+                  "placeholder": "Write a Message",
+                  "symbol": "Mail"
+                }
+              },
+              "countries": [
+                {
+                  "code": "+91",
+                  "name": "India"
+                },
+                {
+                  "code": "+1",
+                  "name": "United States"
+                },
+                {
+                  "code": "+44",
+                  "name": "United Kingdom"
+                },
+                {
+                  "code": "+61",
+                  "name": "Australia"
+                },
+                {
+                  "code": "+971",
+                  "name": "UAE"
+                }
+              ],
+              "submitLabel": "Send Message",
+              "successTitle": "Message Sent Successfully",
+              "successText": [
+                "Thank you for reaching out to Sparelax.",
+                "Our concierge team will be in touch with you shortly."
+              ],
+              "successButton": "Send Another Message"
+            }
+          }
+        }
+      },
+      "ThankYouPage": {
+        "variants": {
+          "InsuranceThankYouPage1": {
+            "pageTitle": "Thank You",
+            "title": "Thank",
+            "highlight": "You!",
+            "subtitle": "Thank you!",
+            "text": [
+              "Your form passed the client-side submission step.",
+              "Connect an email service or backend API to deliver your message to your team."
+            ],
+            "primaryButton": {
+              "label": "Send Another Message",
+              "href": "/contact"
+            },
+            "secondaryButton": {
+              "label": "Book Another Appointment",
+              "href": "/book-appointment"
+            },
+            "points": [
+              {
+                "icon": "heart",
+                "title": "Personal Care",
+                "text": [
+                  "Guidance tailored to your needs."
+                ]
+              },
+              {
+                "icon": "shield-check",
+                "title": "Trusted Support",
+                "text": [
+                  "Professional, respectful care."
+                ]
+              },
+              {
+                "icon": "monitor-check",
+                "title": "Advanced Technology",
+                "text": [
+                  "For better care."
+                ]
+              },
+              {
+                "icon": "users-round",
+                "title": "Personalized Approach",
+                "text": [
+                  "Because you are unique."
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "FaqPage": {
+        "variants": {
+          "InsuranceFaqPage1": {
+            "title": "Everything You Need to Know",
+            "intro": "Find answers about our treatments, booking policies, and how to prepare for your visit to our sanctuary.",
+            "items": [
+              {
+                "question": "How far in advance should I book my spa appointment?",
+                "answer": "We recommend booking 1 to 2 weeks in advance, especially for weekend sessions, couples suites, or seasonal packages. Same-day appointments are occasionally available—feel free to call our concierge directly."
+              },
+              {
+                "question": "How early should I arrive before my treatment?",
+                "answer": "Please arrive 15 to 20 minutes prior to your scheduled time. This allows you to check in unhurriedly, enjoy a cup of organic herbal tea in our relaxation lounge, and change into a plush robe."
+              },
+              {
+                "question": "Are your skincare products suitable for sensitive skin?",
+                "answer": "Yes. All of our facials and body rituals use 100% organic, dermatologist-tested botanical formulations free from parabens, sulfates, and synthetic fragrances. Your therapist will also perform a brief skin consultation beforehand."
+              },
+              {
+                "question": "What is your cancellation or rescheduling policy?",
+                "answer": "We kindly ask for at least 24 hours' notice if you need to reschedule or cancel your appointment. Changes made within 24 hours may incur a 50% service fee."
+              }
+            ]
+          }
+        }
+      },
+      "PolicyPages": {
+        "variants": {
+          "InsurancePolicyPages1": {
+            "contactPrompt": "Questions? Contact us at",
+            "privacy": {
+              "intro": "At Sparelax, your privacy is as sacred as your relaxation. Learn how we collect, safeguard, and respect your personal information.",
+              "sections": [
+                {
+                  "title": "1. Information We Collect",
+                  "text": "We collect only the details necessary to personalize your spa experience and manage your reservations."
+                },
+                {
+                  "title": "2. How We Use Your Information",
+                  "text": "Your information helps us deliver unhurried, tailored care from the moment you book."
+                },
+                {
+                  "title": "3. Data Security & Confidentiality",
+                  "text": "We treat your personal and wellness records with the highest level of discretion and security."
+                },
+                {
+                  "title": "4. Cookies & Preferences",
+                  "text": "Essential cookies help remember your preferences and keep our booking experience seamless."
+                },
+                {
+                  "title": "5. Your Privacy Rights",
+                  "text": "You remain in full control of your personal information at every stage."
+                }
+              ]
+            },
+            "terms": {
+              "intro": "Please review our booking policies, spa etiquette, and service terms designed to ensure a harmonious experience for every guest.",
+              "sections": [
+                {
+                  "title": "1. Appointments & Arrival",
+                  "text": "We strive to provide every guest with an unhurried, punctual sanctuary experience."
+                },
+                {
+                  "title": "2. Cancellations & Rescheduling",
+                  "text": "Your reserved time is held exclusively for you and your dedicated therapist."
+                },
+                {
+                  "title": "3. Payments & Pricing",
+                  "text": "Transparent pricing with flexible payment options for your convenience."
+                },
+                {
+                  "title": "4. Gift Cards & Memberships",
+                  "text": "Share the gift of serenity or enjoy ongoing monthly wellness privileges."
+                },
+                {
+                  "title": "5. Health, Safety & Spa Etiquette",
+                  "text": "A peaceful, respectful environment ensures complete renewal for every guest."
+                }
+              ]
+            },
+            "cookies": {
+              "intro": "Cookies are small files that a website can store in your browser. This page describes how cookies may support your visit to the Surevia website and how you can manage them.",
+              "sections": [
+                {
+                  "title": "Why cookies may be used",
+                  "text": "Cookies and similar browser storage can help a website work reliably, remember a preference, understand how pages are used, or support embedded services. The specific cookies in use can vary as the website and its features change."
+                },
+                {
+                  "title": "Managing cookies",
+                  "text": "Most browsers let you review, block, or delete cookies in their privacy or site settings. Blocking some cookies may affect how parts of a website work. Changes made in your browser apply to that browser and device."
+                },
+                {
+                  "title": "Third-party services",
+                  "text": "If pages include content or tools provided by another company, that provider may use its own cookies under its own policy. Review the provider’s information for details about its practices."
+                },
+                {
+                  "title": "Updates",
+                  "text": "We may revise this page when website features or cookie practices change. Questions about this policy can be sent to {email}."
+                }
+              ]
+            }
+          }
+        }
+      },
+      "SitemapPage": {
+        "variants": {
+          "InsuranceSitemapPage1": {
+            "pagesTitle": "Pages",
+            "policiesTitle": "Policies"
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "InsuranceFooter1": {
+            "ariaLabel": "Website footer",
+            "policyAriaLabel": "Footer navigation",
+            "about": "Experience the art of relaxation and rediscover your natural beauty. At LUMIÈRE, we bring together luxury treatments, expert care and holistic wellness to create moments that rejuvenate your mind and body.",
+            "columns": [
+              {
+                "title": "Quick Links",
+                "source": "links",
+                "links": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "About Us",
+                    "href": "/about"
+                  },
+                  {
+                    "label": "Our Services",
+                    "href": "/services"
+                  },
+                  {
+                    "label": "Our Gallery",
+                    "href": "/gallery"
+                  },
+                  {
+                    "label": "Our Team",
+                    "href": "/team"
+                  }
+                ]
+              },
+              {
+                "title": "Our Services",
+                "source": "plans",
+                "links": [
+                  {
+                    "label": "Signature Facials",
+                    "href": "/services/facials"
+                  },
+                  {
+                    "label": "Relaxing Massages",
+                    "href": "/services/massages"
+                  },
+                  {
+                    "label": "Body Treatments",
+                    "href": "/services/body-treatments"
+                  },
+                  {
+                    "label": "Wellness Rituals",
+                    "href": "/services/wellness"
+                  },
+                  {
+                    "label": "Skin Rejuvenation",
+                    "href": "/services/skin-care"
+                  }
+                ]
+              }
+            ],
+            "contactTitle": "Get In Touch",
+            "contactDetails": [
+              {
+                "title": "Call Us Directly",
+                "value": "+1 (555) 234-8910",
+                "href": "tel:+15552348910",
+                "icon": "Phone",
+                "symbol": "☎"
+              },
+              {
+                "title": "Email Concierge",
+                "value": "concierge@sparelax.com",
+                "href": "mailto:concierge@sparelax.com",
+                "icon": "Mail",
+                "symbol": "✉"
+              },
+              {
+                "title": "Visit Our Sanctuary",
+                "value": "452 Serenity Boulevard, Suite 200, Beverly Hills, CA 90210",
+                "href": "https://www.google.com/maps/search/?api=1&query=452+Serenity+Boulevard+Beverly+Hills+CA+90210",
+                "icon": "MapPin",
+                "symbol": "⌖"
+              }
+            ],
+            "contact": [
+              {
+                "icon": "pin-solid",
+                "field": "address"
+              },
+              {
+                "icon": "phone-solid",
+                "field": "phone"
+              },
+              {
+                "icon": "mail-solid",
+                "field": "email"
+              },
+              {
+                "icon": "clock",
+                "field": "hoursShort"
+              }
+            ],
+            "copyright": "© 2026 LUMIÈRE Beauty & Wellness. All Rights Reserved.",
+            "tagline": "Designed with ♥ for Beauty"
+          }
+        }
+      },
+      "Homecare": {
+        "variants": {
+          "InsuranceHomecare1": {
+            "image": "/images/home/banner2.webp",
+            "imageAlt": "An elderly couple smiling together at home",
+            "title": [
+              "Dedicated to Providing the Best",
+              "In-Home Health Care."
+            ],
+            "tagline": "Care that feels like home"
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "InsuranceTeam1": {
+            "heroTitle": "Team",
+            "eyebrow": "Our Team",
+            "title": "Meet Our Team",
+            "members": [
+              {
+                "name": "Cody Fisher",
+                "role": "Spa Massage",
+                "description": "Spa Massage",
+                "image": "/images/team-1.webp",
+                "imageAlt": "Cody Fisher",
+                "href": "/team/team-details",
+                "linkLabel": "Cody Fisher"
+              },
+              {
+                "name": "Jane William",
+                "role": "Spa Massage",
+                "description": "Spa Massage",
+                "image": "/images/team-2.webp",
+                "imageAlt": "Jane William",
+                "href": "/team/team-details",
+                "linkLabel": "Jane William"
+              },
+              {
+                "name": "Wade Warren",
+                "role": "Spa Massage",
+                "description": "Spa Massage",
+                "image": "/images/team-3.webp",
+                "imageAlt": "Wade Warren",
+                "href": "/team/team-details",
+                "linkLabel": "Wade Warren"
+              }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "InsuranceGallery1": {
+            "title": [
+              "Our Gallery"
+            ],
+            "heading": [
+            "Moments of Pure",
+            "Serenity"
+            ],
+            "items": [
+              {
+                "src": "/images/facial.webp",
+                "alt": "Botanical Signature Facial",
+                "className": "col-span-2 row-span-2",
+                "imageClass": "object-center",
+                "delay": 0
+              },
+              {
+                "src": "/images/massage.webp",
+                "alt": "Warm Stone Relaxation",
+                "className": "col-span-1 row-span-1",
+                "imageClass": "object-center",
+                "delay": 0.12
+              },
+              {
+                "src": "/images/body-treatment.webp",
+                "alt": "Organic Body Renewal",
+                "className": "col-span-1 row-span-1",
+                "imageClass": "object-center",
+                "delay": 0.2
+              },
+              {
+                "src": "/images/wellness.webp",
+                "alt": "Holistic Sanctuary Ritual",
+                "className": "col-span-1 row-span-1",
+                "imageClass": "object-center",
+                "delay": 0.28
+              },
+              {
+                "src": "/images/skin.webp",
+                "alt": "Luminous Skin Therapy",
+                "className": "col-span-1 row-span-1",
+                "imageClass": "object-center",
+                "delay": 0.36
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "spaContent": {
+    "metadata": {
+      "title": "LUMIÈRE Beauty & Wellness",
+      "description": "Experience the perfect harmony of beauty, wellness and relaxation at LUMIÈRE. Discover a world where self-care becomes an extraordinary experience.",
+      "icon": "/favicon.webp"
+    },
+    "navigation": {
+      "logo": "/images/logo.webp",
+      "logoAlt": "Lumière Beauty and Wellness",
+      "homeAriaLabel": "Lumière Home",
+      "ariaLabel": "Main navigation",
+      "links": [
+        { "name": "Home", "href": "/", "active": true },
+        { "name": "About", "href": "/about" },
+        { "name": "Services", "href": "/services" },
+        { "name": "Gallery", "href": "/gallery" },
+        { "name": "Wellness", "href": "/wellness" },
+        { "name": "Blog", "href": "/blog" },
+        {
+          "name": "Pages",
+          "href": "/pages",
+          "dropdown": [
+            { "name": "Our Team", "href": "/team" },
+            { "name": "Testimonials", "href": "/testimonials" },
+            { "name": "FAQs", "href": "/faqs" },
+            { "name": "Get A Quote", "href": "/get-a-quote" },
+            { "name": "Cancellation Policy", "href": "/cancellation-policy" },
+            { "name": "Career", "href": "/career" },
+            { "name": "Why Choose Us", "href": "/why-choose-us" }
+          ]
+        }
+      ],
+      "contactLabel": "Contact",
+      "contactMobileLabel": "Contact Us",
+      "contactHref": "/contact",
+      "openMenuLabel": "Open menu",
+      "closeMenuLabel": "Close menu"
+    },
+    "footer": {
+      "backgroundImage": "/images/footer-bg.webp",
+      "about": "Experience the art of relaxation and rediscover your natural beauty. At LUMIÈRE, we bring together luxury treatments, expert care and holistic wellness to create moments that rejuvenate your mind and body.",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        { "name": "Home", "href": "/" },
+        { "name": "About Us", "href": "/about" },
+        { "name": "Our Services", "href": "/services" },
+        { "name": "Our Gallery", "href": "/gallery" },
+        { "name": "Our Team", "href": "/team" },
+        { "name": "Blog", "href": "/blog" },
+        { "name": "Contact Us", "href": "/contact" }
+      ],
+      "servicesTitle": "Our Services",
+      "services": [
+        { "name": "Signature Facials", "href": "/services/facials" },
+        { "name": "Relaxing Massages", "href": "/services/massages" },
+        { "name": "Body Treatments", "href": "/services/body-treatments" },
+        { "name": "Wellness Rituals", "href": "/services/wellness" },
+        { "name": "Skin Rejuvenation", "href": "/services/skin-care" },
+        { "name": "Aromatherapy", "href": "/services/aromatherapy" }
+      ],
+      "socials": [
+        { "icon": "FaFacebook", "href": "#", "label": "Facebook" },
+        { "icon": "FaInstagram", "href": "#", "label": "Instagram" },
+        { "icon": "FaLinkedin", "href": "#", "label": "LinkedIn" },
+        { "icon": "FaYoutube", "href": "#", "label": "YouTube" }
+      ],
+      "contactTitle": "Get In Touch",
+      "locationTitle": "Our Location",
+      "addressLines": ["Your Spa Address,", "Your City, Your Country"],
+      "phoneTitle": "Phone Number",
+      "phone": "+91 12345 67890",
+      "phoneHref": "tel:+911234567890",
+      "emailTitle": "Email Address",
+      "email": "info@lumiere.com",
+      "emailHref": "mailto:info@lumiere.com",
+      "hoursTitle": "Opening Hours",
+      "hoursLines": ["Mon - Sat: 9:00 AM - 8:00 PM", "Sunday: 10:00 AM - 6:00 PM"],
+      "copyrightPrefix": "© 2026",
+      "copyrightName": "LUMIÈRE Beauty & Wellness",
+      "copyrightSuffix": ". All Rights Reserved.",
+      "privacyLabel": "Privacy Policy",
+      "privacyHref": "/privacy-policy",
+      "termsLabel": "Terms & Conditions",
+      "termsHref": "/terms-and-conditions",
+      "tagline": "Designed with ♥ for Beauty",
+      "backToTopLabel": "Back to top"
+    },
+    "pageHero": {
+      "image": "/images/blog-3.webp",
+      "imageAlt": "Luxury beauty and wellness spa",
+      "homeLabel": "Home",
+      "homeHref": "/",
+      "breadcrumbLabel": "Breadcrumb",
+      "titles": {
+        "about": "About",
+        "blog": "Blog",
+        "blogDetails": "Blog Details",
+        "career": "Career",
+        "careerDetails": "Career Details",
+        "services": "Services",
+        "serviceDetails": "Service Details",
+        "team": "Team",
+        "teamDetails": "Team Details",
+        "gallery": "Gallery",
+        "faqs": "FAQs",
+        "contact": "Contact",
+        "quote": "Get A Quote",
+        "testimonials": "Testimonial",
+        "wellness": "Wellness",
+        "whyChooseUs": "Why Choose Us",
+        "privacyPolicy": "Privacy & Policy",
+        "termsConditions": "Terms & Condition",
+        "cancellationPolicy": "Cancellation Policy"
+      }
+    },
+    "home": {
+      "hero": {
+        "desktopImage": "/images/spa-hero.webp",
+        "desktopImageAlt": "Luxury spa wellness treatment",
+        "mobileImage": "/images/spa-hero.jpg",
+        "mobileImageAlt": "Relaxing luxury spa treatment",
+        "eyebrow": "Natural Beauty",
+        "eyebrowSecondary": "Holistic Wellness",
+        "titleFirst": "Rediscover",
+        "titleSecond": "Your True",
+        "titleHighlight": "Glow.",
+        "description": "Experience the perfect harmony of beauty, wellness and relaxation at LUMIÈRE. Discover a world where self-care becomes an extraordinary experience.",
+        "buttonLabel": "Explore Our Services",
+        "buttonHref": "#services",
+        "videoPlaceholder": "Add Your Spa Introduction Video"
+      },
+      "about": {
+        "image": "/images/spa-interior.webp",
+        "imageAlt": "LUMIÈRE luxury spa interior",
+        "secondaryImage": "/images/spa-products.webp",
+        "secondaryImageAlt": "Luxury natural spa products and towels",
+        "experienceNumber": "15+",
+        "experienceLabel": "Years of Excellence",
+        "eyebrow": "About LUMIÈRE",
+        "titleFirst": "A Sanctuary of Beauty",
+        "titleSecond": "and Wellness",
+        "description": "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better.",
+        "buttonLabel": "Our Story",
+        "buttonHref": "/about"
+      },
+      "services": {
+        "eyebrow": "Our Services",
+        "titleFirst": "Luxury Beauty",
+        "titleSecond": "& Wellness",
+        "titleHighlight": "Services",
+        "description": "From rejuvenating facials to holistic spa rituals, our expert treatments are designed to restore your natural beauty and inner balance.",
+        "buttonLabel": "View All Services",
+        "buttonHref": "/services",
+        "cardAction": "Explore",
+        "detailHref": "/services/service-details",
+        "previousPageLabel": "Previous page",
+        "nextPageLabel": "Next page",
+        "pageLabelTemplate": "Page {page}",
+        "items": [
+          { "title": "Signature Facials", "description": "Rejuvenate your skin with advanced care.", "image": "/images/facial.webp", "href": "/services", "icon": "Flower2" },
+          { "title": "Relaxing Massages", "description": "Release tension & restore balance.", "image": "/images/massage.webp", "href": "/services", "icon": "Flower2" },
+          { "title": "Body Treatments", "description": "Nourish your body with natural rituals.", "image": "/images/body-treatment.webp", "href": "/services", "icon": "Leaf" },
+          { "title": "Wellness Rituals", "description": "Embrace holistic well-being.", "image": "/images/wellness.webp", "href": "/services", "icon": "Waves" },
+          { "title": "Skin Rejuvenation", "description": "Reveal your natural radiance and glow.", "image": "/images/skin.webp", "href": "/services", "icon": "Sparkles" },
+          { "title": "Aromatherapy", "description": "Relax your senses with soothing aromas.", "image": "/images/aromatherapy.webp", "href": "/services", "icon": "Flower2" }
+        ]
+      },
+      "whyChooseUs": {
+        "eyebrow": "Why Choose Us",
+        "titleFirst": "Experience",
+        "titleSecond": "the LUMIÈRE",
+        "titleHighlight": "Difference",
+        "description": "More than a spa — a complete wellness destination for your mind, body and soul.",
+        "buttonLabel": "Discover More",
+        "buttonHref": "/about",
+        "features": [
+          { "icon": "Flower2", "title": "Holistic Approach", "description": "Beauty & Wellness" },
+          { "icon": "Gem", "title": "Luxury Experience", "description": "World-Class Care" },
+          { "icon": "Leaf", "title": "Natural Products", "description": "Pure & Safe" },
+          { "icon": "Heart", "title": "Trusted Worldwide", "description": "10k+ Happy Clients" }
+        ]
+      },
+      "appointment": {
+        "image": "/images/appointment-bg.webp",
+        "eyebrow": "Contact",
+        "title": "Make Appointment",
+        "description": "Begin your journey to relaxation and rejuvenation. Our expert team is here to create a personalised wellness experience just for you.",
+        "successTitle": "Thank You!",
+        "successDescription": "Your appointment request has been received. Our team will get in touch with you.",
+        "resetLabel": "Book Another Appointment",
+        "namePlaceholder": "Your Name",
+        "emailPlaceholder": "Email Address",
+        "servicePlaceholder": "Select Service",
+        "dateLabel": "Select appointment date",
+        "messagePlaceholder": "Write a Message",
+        "submitLabel": "Book Now",
+        "services": ["Signature Facials", "Relaxing Massages", "Body Treatments", "Wellness Rituals", "Skin Rejuvenation", "Aromatherapy"]
+      },
+      "team": {
+        "eyebrow": "Team",
+        "title": "Meet Our Message Expert",
+        "previousLabel": "Previous team member",
+        "nextLabel": "Next team member",
+        "socialLabelTemplate": "{name} social profile",
+        "socials": [
+          { "icon": "FaFacebook", "href": "https://facebook.com/" },
+          { "icon": "FaInstagram", "href": "https://instagram.com/" },
+          { "icon": "FaLinkedin", "href": "#" },
+          { "icon": "FaGithub", "href": "#" }
+        ],
+        "members": [
+          { "name": "Cody Fisher", "role": "Spa Massage", "image": "/images/team-1.webp", "socials": [{ "icon": "FaFacebook", "href": "https://facebook.com/" }, { "icon": "FaInstagram", "href": "https://instagram.com/" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
+          { "name": "Jane William", "role": "Spa Massage", "image": "/images/team-2.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
+          { "name": "Wade Warren", "role": "Spa Massage", "image": "/images/team-3.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
+          { "name": "Olivia Martin", "role": "Beauty Specialist", "image": "/images/team-4.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
+          { "name": "Sophia Anderson", "role": "Wellness Expert", "image": "/images/team-3.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] }
+        ]
+      },
+      "blog": {
+        "eyebrow": "Our Blog",
+        "titleFirst": "Latest News &",
+        "titleHighlight": "Insights",
+        "description": "Discover beauty tips, wellness inspiration and the latest updates from the world of LUMIÈRE.",
+        "buttonLabel": "View All Blog",
+        "readLabel": "Read More",
+        "listingHref": "/blog/blog-details",
+        "previousPageLabel": "Previous page",
+        "nextPageLabel": "Next page",
+        "pageLabelTemplate": "Page {page}",
+        "posts": [
+          { "date": "01", "month": "JUL", "title": "Spring is in the Air and So Our These Amazing Spa Offers", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-1.webp", "href": "/blog/spring-spa-offers" },
+          { "date": "01", "month": "JUL", "title": "Looks reasonable The generate is therefore always.", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-2.webp", "href": "/blog/luxury-wellness" },
+          { "date": "01", "month": "JUL", "title": "We giving Amazing special spa and message service for vip.", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-3.webp", "href": "/blog/special-spa-services" }
+        ]
+      }
+    },
+    "wellness": {
+      "eyebrow": "The LUMIÈRE wellness experience",
+      "titleFirst": "Find your way",
+      "titleSecond": "back to",
+      "titleHighlight": "balance.",
+      "description": "Make a little space for yourself. Our restorative treatments blend expert care, calming surroundings and thoughtful rituals to help you slow down and feel like you again.",
+      "buttonLabel": "Explore our treatments",
+      "buttonHref": "/services",
+      "benefits": [
+        { "icon": "Flower2", "title": "Thoughtful rituals", "description": "Unhurried treatments with every detail considered." },
+        { "icon": "Heart", "title": "Care that feels personal", "description": "A welcoming experience shaped around your needs." },
+        { "icon": "Sparkles", "title": "Room to reset", "description": "A calm space to pause, breathe and feel renewed." }
+      ],
+      "image": "/images/wellness.webp",
+      "imageAlt": "Warm towels and stones prepared for a relaxing spa ritual",
+      "secondaryImage": "/images/candle-massage.webp",
+      "secondaryImageAlt": "A calming massage in a softly lit treatment room",
+      "captionEyebrow": "A moment to call your own",
+      "caption": "Exhale. Unwind. Begin again.",
+      "invitationEyebrow": "Your invitation",
+      "invitation": "Take a deep breath"
+    },
+    "qualityServices": {
+      "overlayImage": "/images/bg-overlay.webp",
+      "decorationImage": "/images/spa-decoration.webp",
+      "leafImage": "/images/top-leaf.webp",
+      "eyebrowImage": "/images/lotus-icon.webp",
+      "eyebrow": "Services",
+      "titleFirst": "Why Choose Our Quality",
+      "titleSecond": "Services",
+      "items": [
+        { "title": "Stone Spa", "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.", "image": "/images/stone-spa.webp" },
+        { "title": "Candle Massage", "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.", "image": "/images/candle-massage.webp" },
+        { "title": "Mortar", "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.", "image": "/images/mortar.webp" },
+        { "title": "Medicine", "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.", "image": "/images/medicine.webp" }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "Best Price",
+      "title": "Our Flexible Pricing Plan",
+      "fromLabel": "from",
+      "items": [
+        { "title": "Aroma therapy", "duration": "20 mins", "description": "Revitalize Facial", "price": "$50", "image": "/images/aromatherapy.webp" },
+        { "title": "Sauna relax", "duration": "20 mins", "description": "Revitalize Facial", "price": "$30", "image": "/images/blog-1.webp" },
+        { "title": "Geothermal spa", "duration": "20 mins", "description": "Revitalize Facial", "price": "$60", "image": "/images/blog-2.webp" },
+        { "title": "Aroma therapy", "duration": "20 mins", "description": "Revitalize Facial", "price": "$40", "image": "/images/blog-3.webp" },
+        { "title": "Aroma therapy", "duration": "20 mins", "description": "Revitalize Facial", "price": "$50", "image": "/images/body-treatment.webp" },
+        { "title": "Sauna relax", "duration": "20 mins", "description": "Revitalize Facial", "price": "$30", "image": "/images/facial.webp" },
+        { "title": "Geothermal spa", "duration": "20 mins", "description": "Revitalize Facial", "price": "$60", "image": "/images/hero-1.webp" },
+        { "title": "Aroma therapy", "duration": "20 mins", "description": "Revitalize Facial", "price": "$40", "image": "/images/massage.webp" }
+      ]
+    },
+    "serviceDetail": {
+      "services": ["Facial Scrap", "Sauna Relax", "Stone spa", "Thai Massage"],
+      "defaultService": "Stone spa",
+      "contactHeading": "Contact With Us",
+      "namePlaceholder": "Your Name",
+      "emailPlaceholder": "Email Address",
+      "messagePlaceholder": "Write a Message",
+      "sentLabel": "Message Sent",
+      "submitLabel": "Send A Message",
+      "image": "/images/aromatherapy.webp",
+      "imageAlt": "Relaxing luxury hot stone spa treatment",
+      "eyebrow": "Relax · Rejuvenate · Restore",
+      "title": "Stone Spa",
+      "description": "Lorem ipsum is simply free text used by copytyping refreshing. Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy.",
+      "secondaryImages": [
+        { "src": "/images/massage.webp", "alt": "Professional relaxing spa body massage" },
+        { "src": "/images/body-treatment.webp", "alt": "Luxury spa foot massage treatment" }
+      ],
+      "faqs": [
+        { "question": "Our mission is to design, innovative", "answer": "Our mission is to create exceptional wellness experiences through innovative treatments, personalized care, and a relaxing environment that restores balance to your body and mind." },
+        { "question": "Sparelax seeks to be a premier", "answer": "We strive to become a premier wellness destination by combining professional therapists, premium products, and carefully curated spa experiences." },
+        { "question": "We will continue to build and nurture", "answer": "We continuously build meaningful relationships with our clients and nurture a culture of relaxation, wellness, and exceptional hospitality." }
+      ]
+    },
+    "careerDetails": {
+      "backLabel": "Back to All Openings",
+      "backHref": "/career",
+      "category": "Therapy",
+      "schedule": "Full-Time",
+      "role": "Senior Massage Therapist",
+      "location": "Beverly Hills Sanctuary",
+      "experience": "3+ Years Experience",
+      "salary": "$65,000 – $85,000 / yr + Tips",
+      "start": "Immediate Start",
+      "aboutHeading": "About the Role",
+      "aboutDescription": "At Sparelax, our therapists are the heart of our sanctuary. As a Senior Massage Therapist, you will craft restorative, unhurried experiences that melt away tension and leave every guest feeling deeply renewed. You will work in tranquil, thoughtfully designed treatment suites stocked with 100% organic botanical oils and heated volcanic stones.",
+      "responsibilitiesHeading": "Key Responsibilities",
+      "qualificationsHeading": "Qualifications & Skills",
+      "benefitsHeading": "Benefits & Sanctuary Perks",
+      "quickApplyLabel": "Quick Apply",
+      "applyHeading": "Apply for This Role",
+      "applyDescription": "Submit your details below and our hiring team will reach out.",
+      "successHeading": "Application Received!",
+      "successGreetingPrefix": "Thank you, ",
+      "successDescription": "We will review your application and contact you shortly.",
+      "submitAnotherLabel": "Submit Another",
+      "namePlaceholder": "Full Name *",
+      "emailPlaceholder": "Email Address *",
+      "phonePlaceholder": "Phone Number",
+      "experiencePlaceholder": "Years of Experience",
+      "portfolioPlaceholder": "LinkedIn or Resume Link",
+      "messagePlaceholder": "Brief cover note...",
+      "submitLabel": "Submit Application",
+      "responsibilities": [
+        "Perform bespoke deep tissue, Swedish, hot volcanic stone, and aromatherapy massage sessions.",
+        "Conduct brief, attentive guest consultations to customize pressure, essential oils, and focus areas.",
+        "Maintain immaculate treatment suites, adhering to the highest standards of hygiene and sanctuary ambiance.",
+        "Collaborate with estheticians and concierge staff to deliver seamless multi-treatment guest itineraries.",
+        "Recommend personalized home-care rituals and botanical products when appropriate."
+      ],
+      "qualifications": [
+        "Valid state massage therapy license or CIDESCO / equivalent international certification.",
+        "Minimum 3 years of hands-on experience in a luxury spa, resort, or holistic wellness center.",
+        "Proficiency in deep tissue, myofascial release, and hot stone modalities.",
+        "Warm, calm, and empathetic communication style with a passion for guest care.",
+        "Availability to work flexible shifts, including weekends."
+      ],
+      "benefits": [
+        "Competitive base pay + generous commission & gratuities",
+        "Complimentary monthly signature spa treatment",
+        "Sponsored continuing education & aromatherapy workshops",
+        "Paid time off, wellness stipend & retail product discounts"
+      ]
+    },
+    "career": {
+      "eyebrow": "Join Our Sanctuary",
+      "title": "Build Your Career in Wellness",
+      "description": "We are always looking for compassionate therapists, skilled estheticians, and dedicated hospitality talent to help our guests feel restored.",
+      "perks": [
+        { "icon": "Heart", "title": "Holistic Well-Being", "description": "Complimentary monthly spa rituals, wellness stipends, and a calm, supportive work environment." },
+        { "icon": "Award", "title": "Mastery & Growth", "description": "Sponsored CIDESCO & aromatherapy workshops to advance your craft with industry leaders." },
+        { "icon": "Users", "title": "Warm Sanctuary Culture", "description": "Collaborate with passionate therapists, estheticians, and hospitality professionals." },
+        { "icon": "Clock", "title": "Balanced Schedules", "description": "Thoughtful shift planning with generous paid time off so you can rest and recharge." }
+      ],
+      "jobCategories": ["All", "Therapy", "Skincare", "Hospitality"],
+      "allLabel": "All",
+      "currentOpeningsLabel": "Current Openings",
+      "openPositionsLabel": "Open Positions",
+      "applyLabel": "Apply Now",
+      "closeModalLabel": "Close application modal",
+      "successTitle": "Application Submitted!",
+      "successPrefix": "Thank you for applying for ",
+      "successSuffix": ". Our sanctuary hiring team will review your details and contact you soon.",
+      "doneLabel": "Done",
+      "applyForPositionLabel": "Apply For Position",
+      "namePlaceholder": "Your Full Name *",
+      "emailPlaceholder": "Email Address *",
+      "phonePlaceholder": "Phone Number",
+      "experiencePlaceholder": "Years of Experience & Certifications",
+      "messagePlaceholder": "Tell us why you'd love to join Sparelax...",
+      "submitLabel": "Submit Application",
+      "jobs": [
+        { "title": "Senior Massage Therapist", "category": "Therapy", "type": "Full-Time", "location": "Beverly Hills Sanctuary", "experience": "3+ Years Experience", "description": "Deliver bespoke deep tissue, hot stone, and aromatherapy sessions tailored to each guest's wellness goals." },
+        { "title": "Lead Holistic Esthetician", "category": "Skincare", "type": "Full-Time", "location": "Beverly Hills Sanctuary", "experience": "2+ Years Experience", "description": "Perform botanical facials, skin consultations, and cellular renewal treatments using 100% organic formulations." },
+        { "title": "Spa Concierge & Guest Coordinator", "category": "Hospitality", "type": "Full-Time / Part-Time", "location": "Front Lounge", "experience": "1+ Year Experience", "description": "Welcome guests with warmth, curate personalized spa itineraries, and manage reservations seamlessly." },
+        { "title": "Aromatherapy & Body Ritual Specialist", "category": "Therapy", "type": "Part-Time", "location": "Serenity Wing", "experience": "2+ Years Experience", "description": "Guide guests through mineral body wraps, herbal compresses, and tranquil sensory relaxation rituals." }
+      ]
+    },
+    "quote": {
+      "eyebrow": "Bespoke Experience",
+      "title": "Request a Personalized Spa Quote",
+      "description": "Curate your ideal wellness package—for solo relaxation, couples retreats, or private group celebrations—and receive a tailored estimate.",
+      "backgroundImage": "/images/wellness.webp",
+      "estimateLabel": "Live Estimate",
+      "ritualTitle": "Your Curated Ritual",
+      "emptySelection": "Select one or more treatments on the right to see your estimated package total.",
+      "guestsLabel": "Guests",
+      "guestLabel": "Guest",
+      "guestsPluralLabel": "Guests",
+      "totalLabel": "Estimated Total",
+      "perks": ["Complimentary herbal tea & relaxation lounge", "Flexible rescheduling up to 24 hours prior"],
+      "successTitle": "Quote Request Received!",
+      "successGreetingPrefix": "Thank you, ",
+      "successDescriptionPrefix": ". Our spa concierge will send your personalized quote (estimated at ",
+      "successDescriptionSuffix": ") to ",
+      "successDescriptionEnding": " shortly.",
+      "newQuoteLabel": "Create Another Quote",
+      "treatmentStepLabel": "1. Select Treatments",
+      "guestStepLabel": "2. Number of Guests",
+      "durationLabel": "Preferred Duration",
+      "guestOptions": [1, 2, 4, 6],
+      "durations": ["Express (90 Minutes)", "Half Day (3 Hours)", "Full Day Sanctuary (6 Hours)"],
+      "initialSelections": ["facial", "massage"],
+      "defaultDuration": "Half Day (3 Hours)",
+      "namePlaceholder": "Your Full Name *",
+      "emailPlaceholder": "Email Address *",
+      "phonePlaceholder": "Phone Number",
+      "notesPlaceholder": "Special requests, occasion details, or therapist preferences...",
+      "submitLabel": "Request Custom Quote",
+      "treatments": [
+        { "id": "facial", "label": "Signature Botanical Facial", "price": 120 },
+        { "id": "massage", "label": "Deep Tissue & Hot Stone", "price": 150 },
+        { "id": "body", "label": "Organic Body Renewal", "price": 140 },
+        { "id": "aroma", "label": "Aromatherapy Ritual", "price": 95 },
+        { "id": "couples", "label": "VIP Couples Suite", "price": 280 },
+        { "id": "bridal", "label": "Bridal Glow Package", "price": 340 }
+      ]
+    },
+    "whyChooseUs": {
+      "images": [
+        { "src": "/images/facial.webp", "alt": "Signature Botanical Facial at Sparelax" },
+        { "src": "/images/massage.webp", "alt": "Relaxing Massage Ritual" }
+      ],
+      "yearsValue": "15+ Years",
+      "yearsLabel": "Of Spa Excellence",
+      "eyebrow": "Why Choose Sparelax",
+      "title": "Where Serenity Meets Timeless Craftsmanship",
+      "description": "We believe true beauty and wellness flourish when the body is nurtured without haste. Every detail—from our warm herbal teas to our organic botanicals—is curated for your complete renewal.",
+      "pillars": [
+        {
+          "icon": "Leaf",
+          "title": "100% Organic Botanicals",
+          "description": "Pure, cold-pressed essential oils and plant-based formulations free from harsh synthetics."
+        },
+        {
+          "icon": "Award",
+          "title": "CIDESCO Certified Therapists",
+          "description": "Experienced wellness artisans trained in both ancient holistic rituals and modern skincare."
+        },
+        {
+          "icon": "Heart",
+          "title": "Bespoke Personalization",
+          "description": "Every facial, massage, and body ritual is tailored to your skin type, mood, and tension points."
+        },
+        {
+          "icon": "ShieldCheck",
+          "title": "Tranquil Private Suites",
+          "description": "Soundproof, candlelit sanctuaries designed for unhurried rest and complete privacy."
+        }
+      ],
+      "primaryLink": { "label": "Explore Our Rituals", "href": "/services" },
+      "secondaryLink": { "label": "Book a Visit", "href": "/contact" },
+      "statsBackgroundImage": "/images/wellness.webp",
+      "stats": [
+        { "icon": "Users", "value": "15,000+", "label": "Happy Guests" },
+        { "icon": "Leaf", "value": "100%", "label": "Organic Ingredients" },
+        { "icon": "Award", "value": "25+", "label": "Master Therapists" },
+        { "icon": "Star", "value": "4.9 / 5", "label": "Guest Rating" }
+      ]
+    },
+    "teamPage": {
+      "socialLabelTemplate": "{name} social profile",
+      "members": [
+        { "name": "Cody Fisher", "role": "Spa Massage", "image": "/images/team-1.webp", "socials": [{ "icon": "FaFacebook", "href": "https://facebook.com/" }, { "icon": "FaInstagram", "href": "https://instagram.com/" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
+        { "name": "Jane William", "role": "Spa Massage", "image": "/images/team-2.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
+        { "name": "Wade Warren", "role": "Spa Massage", "image": "/images/team-3.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
+        { "name": "Olivia Martin", "role": "Beauty Specialist", "image": "/images/team-4.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
+        { "name": "Sophia Anderson", "role": "Wellness Expert", "image": "/images/team-3.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
+        { "name": "Cody Fisher", "role": "Spa Massage", "image": "/images/team-1.webp", "socials": [{ "icon": "FaFacebook", "href": "https://facebook.com/" }, { "icon": "FaInstagram", "href": "https://instagram.com/" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] }
+      ],
+      "detailHref": "/team/team-details",
+      "previousPageLabel": "Previous page",
+      "nextPageLabel": "Next page",
+      "pageLabelTemplate": "Page {page}"
+    },
+    "faqs": {
+      "categories": ["All", "Appointments", "Treatments", "Preparation", "Membership"],
+      "allLabel": "All",
+      "eyebrow": "Common Questions",
+      "title": "Everything You Need to Know",
+      "description": "Find answers about our treatments, booking policies, and how to prepare for your visit to our sanctuary.",
+      "image": "/images/wellness.webp",
+      "imageAlt": "Sparelax Concierge",
+      "supportBadge": "Concierge Support",
+      "supportTitle": "Still Have Questions?",
+      "supportDescription": "Our spa concierge is happy to help you choose the ideal ritual, customize a package, or arrange a private group visit.",
+      "phone": "+1 (555) 234-8910",
+      "email": "concierge@sparelax.com",
+      "hours": "Tue – Sun: 9:00 AM – 8:00 PM",
+      "contactLabel": "Contact Concierge",
+      "contactHref": "/contact",
+      "noResultsTitle": "No matching questions found",
+      "noResultsDescription": "Try clearing your search or selecting a different category.",
+      "searchPlaceholder": "Search questions...",
+      "items": [
+        { "id": 1, "category": "Appointments", "question": "How far in advance should I book my spa appointment?", "answer": "We recommend booking 1 to 2 weeks in advance, especially for weekend sessions, couples suites, or seasonal packages. Same-day appointments are occasionally available—feel free to call our concierge directly." },
+        { "id": 2, "category": "Preparation", "question": "How early should I arrive before my treatment?", "answer": "Please arrive 15 to 20 minutes prior to your scheduled time. This allows you to check in unhurriedly, enjoy a cup of organic herbal tea in our relaxation lounge, and change into a plush robe." },
+        { "id": 3, "category": "Treatments", "question": "Are your skincare products suitable for sensitive skin?", "answer": "Yes. All of our facials and body rituals use 100% organic, dermatologist-tested botanical formulations free from parabens, sulfates, and synthetic fragrances. Your therapist will also perform a brief skin consultation beforehand." },
+        { "id": 4, "category": "Appointments", "question": "What is your cancellation or rescheduling policy?", "answer": "We kindly ask for at least 24 hours' notice if you need to reschedule or cancel your appointment. Changes made within 24 hours may incur a 50% service fee." },
+        { "id": 5, "category": "Treatments", "question": "Can I customize the pressure or oils during my massage?", "answer": "Absolutely. Every massage is bespoke—you can choose from our curated essential oil blends (lavender, eucalyptus, bergamot, or unscented) and let your therapist know your preferred pressure at any point." },
+        { "id": 6, "category": "Membership", "question": "Do you offer spa memberships or gift cards?", "answer": "Yes! Our Serenity Membership includes monthly signature treatments, priority booking, and 15% off retail skincare. Digital and physical gift cards are also available for any occasion." },
+        { "id": 7, "category": "Preparation", "question": "What should I wear during my spa visit?", "answer": "Come in whatever feels most comfortable. We provide a luxurious robe, slippers, and disposable undergarments for all body treatments. During your session, therapists use professional draping to ensure complete privacy." }
+      ]
+    },
+    "gallery": {
+      "categories": ["All", "Facials", "Massage", "Wellness", "Aromatherapy"],
+      "allLabel": "All",
+      "eyebrow": "Our Sanctuary",
+      "title": "Moments of Pure Serenity",
+      "description": "Explore our tranquil treatment suites, organic rituals, and calming spaces designed for your complete renewal.",
+      "zoomLabelTemplate": "View {title}",
+      "closeLabel": "Close gallery image",
+      "previousLabel": "Previous image",
+      "nextLabel": "Next image",
+      "items": [
+        { "id": 1, "title": "Botanical Signature Facial", "category": "Facials", "image": "/images/facial.webp", "description": "Deeply hydrating botanical therapy for radiant, luminous skin." },
+        { "id": 2, "title": "Warm Stone Relaxation", "category": "Massage", "image": "/images/massage.webp", "description": "Heated volcanic stones melt away tension and restore calm." },
+        { "id": 3, "title": "Organic Body Renewal", "category": "Wellness", "image": "/images/body-treatment.webp", "description": "Mineral-rich exfoliation and nourishing body wrap ritual." },
+        { "id": 4, "title": "Holistic Sanctuary Ritual", "category": "Wellness", "image": "/images/wellness.webp", "description": "A complete mind-and-body journey in tranquil surroundings." },
+        { "id": 5, "title": "Luminous Skin Therapy", "category": "Facials", "image": "/images/skin.webp", "description": "Gentle cellular renewal tailored to your skin's natural glow." },
+        { "id": 6, "title": "Essential Oil Infusion", "category": "Aromatherapy", "image": "/images/aromatherapy.webp", "description": "Pure distilled essences crafted to soothe the senses." },
+        { "id": 7, "title": "Spring Serenity Suite", "category": "Wellness", "image": "/images/blog-1.webp", "description": "Private treatment suite bathed in soft natural light." },
+        { "id": 8, "title": "Calming Herbal Compress", "category": "Aromatherapy", "image": "/images/blog-2.webp", "description": "Steamed herbal pouches infused with lavender and chamomile." },
+        { "id": 9, "title": "VIP Couples Retreat", "category": "Massage", "image": "/images/blog-3.webp", "description": "Side-by-side bespoke massage in an intimate candlelit room." }
+      ]
+    },
+    "contact": {
+      "backgroundImage": "/images/appointment-bg.webp",
+      "eyebrow": "Get In Touch",
+      "title": "We'd Love to Hear From You",
+      "description": "Have a question about our treatments, private events, or gift cards? Reach out to our concierge team and we will respond promptly.",
+      "details": [
+        { "icon": "MapPin", "title": "Visit Our Sanctuary", "line1": "452 Serenity Boulevard, Suite 200", "line2": "Beverly Hills, CA 90210" },
+        { "icon": "Phone", "title": "Call Us Directly", "line1": "+1 (555) 234-8910", "line2": "+1 (555) 987-6543" },
+        { "icon": "Mail", "title": "Email Concierge", "line1": "concierge@sparelax.com", "line2": "bookings@sparelax.com" },
+        { "icon": "Clock", "title": "Opening Hours", "line1": "Tue – Sat: 9:00 AM – 8:00 PM", "line2": "Sunday: 10:00 AM – 6:00 PM" }
+      ],
+      "formEyebrow": "Send a Message",
+      "formTitle": "Connect With Our Concierge",
+      "formDescription": "Fill out the form below and our wellness specialists will get back to you within 24 hours.",
+      "successTitle": "Message Sent Successfully",
+      "successDescription": "Thank you for reaching out to Sparelax. Our concierge team will be in touch with you shortly.",
+      "sendAnotherLabel": "Send Another Message",
+      "namePlaceholder": "Your Full Name *",
+      "emailPlaceholder": "Email Address *",
+      "phonePlaceholder": "Phone Number",
+      "subjectPlaceholder": "Select Inquiry Topic",
+      "messagePlaceholder": "Write your message here... *",
+      "topics": [
+        { "value": "Booking", "label": "Appointment Inquiry" },
+        { "value": "Packages", "label": "Spa Packages & Events" },
+        { "value": "GiftCards", "label": "Gift Cards & Membership" },
+        { "value": "Other", "label": "General Question" }
+      ],
+      "sendLabel": "Send Message"
+    },
+    "testimonials": [
+      { "name": "Sophia Laurent", "role": "Bridal Spa Guest", "treatment": "Signature Botanical Facial", "rating": 5, "image": "/images/team-2.webp", "quote": "From the moment I stepped into the candlelit lounge, every worry melted away. My skin has never looked more luminous, and the therapists are truly gifted." },
+      { "name": "Elena Rostova", "role": "Monthly Member", "treatment": "Hot Volcanic Stone Ritual", "rating": 5, "image": "/images/team-4.webp", "quote": "The warm stone massage paired with organic lavender oils is pure magic. It is my favorite sanctuary in the city to reset my mind and body." },
+      { "name": "Marcus Vance", "role": "Wellness Retreat Guest", "treatment": "Deep Tissue & Aromatherapy", "rating": 5, "image": "/images/team-1.webp", "quote": "Unmatched attention to detail. Cody listened carefully to my shoulder tension and tailored the entire 90-minute session. I walked out feeling brand new." },
+      { "name": "claire Beaumont", "role": "VIP Sanctuary Guest", "treatment": "Holistic Body Renewal", "rating": 5, "image": "/images/team-3.webp", "quote": "The mineral body wrap and herbal tea ceremony afterward felt like a mini vacation. Calm, unhurried, and genuinely luxurious." },
+      { "name": "Aria Patel", "role": "Skincare Enthusiast", "treatment": "Luminous Skin Therapy", "rating": 5, "image": "/images/blog-2.webp", "quote": "Every product smells heavenly and feels gentle on sensitive skin. My complexion stayed hydrated and glowing for weeks after my visit." },
+      { "name": "Julian Mercer", "role": "Couples Retreat Guest", "treatment": "VIP Couples Massage", "rating": 5, "image": "/images/blog-3.webp", "quote": "Booked the couples suite for our anniversary and it exceeded every expectation. Tranquil music, warm ambiance, and world-class therapists." }
+    ]
+    ,
+    "testimonialControls": {
+      "previousFeaturedLabel": "Previous featured review",
+      "nextFeaturedLabel": "Next featured review",
+      "previousPageLabel": "Previous page",
+      "nextPageLabel": "Next page",
+      "pageLabelTemplate": "Page {page}"
+    }
+  },
+  "homePage": {
+    "treatmentProcess": {
+      "eyebrow": "Bespoke Experience",
+      "title": "Your Curated",
+      "highlight": "Ritual",
+      "description": "Curate your ideal wellness package—for solo relaxation, couples retreats, or private group celebrations—and receive a tailored estimate.",
+      "previousStepLabel": "Previous treatment step",
+      "nextStepLabel": "Next treatment step",
+      "paginationLabel": "Go to treatment step",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Select Treatments",
+          "description": "Select one or more treatments to see your estimated package total.",
+          "icon": "sparkles"
+        },
+        {
+          "number": "02",
+          "title": "Number of Guests",
+          "description": "Choose from 1, 2, 4 or 6 guests.",
+          "icon": "users"
+        },
+        {
+          "number": "03",
+          "title": "Preferred Duration",
+          "description": "Choose Express (90 Minutes), Half Day (3 Hours), or Full Day Sanctuary (6 Hours).",
+          "icon": "clock"
+        },
+        {
+          "number": "04",
+          "title": "Contact Details",
+          "description": "Enter your name, email, phone number and preferred date.",
+          "icon": "user"
+        },
+        {
+          "number": "05",
+          "title": "Request Custom Quote",
+          "description": "Our spa concierge will send your personalized quote shortly.",
+          "icon": "mail"
+        }
+      ]
+    },
+    "faqSection": {
+      "eyebrow": "Have Questions?",
+      "title": "Frequently Asked",
+      "highlight": "Questions",
+      "description": "Find answers about our treatments, booking policies, and how to prepare for your visit to our sanctuary.",
+      "items": [
+        {
+          "question": "How far in advance should I book my spa appointment?",
+          "answer": "We recommend booking 1 to 2 weeks in advance, especially for weekend sessions, couples suites, or seasonal packages. Same-day appointments are occasionally available—feel free to call our concierge directly."
+        },
+        {
+          "question": "How early should I arrive before my treatment?",
+          "answer": "Please arrive 15 to 20 minutes prior to your scheduled time. This allows you to check in unhurriedly, enjoy a cup of organic herbal tea in our relaxation lounge, and change into a plush robe."
+        },
+        {
+          "question": "Are your skincare products suitable for sensitive skin?",
+          "answer": "Yes. All of our facials and body rituals use 100% organic, dermatologist-tested botanical formulations free from parabens, sulfates, and synthetic fragrances. Your therapist will also perform a brief skin consultation beforehand."
+        },
+        {
+          "question": "What is your cancellation or rescheduling policy?",
+          "answer": "We kindly ask for at least 24 hours' notice if you need to reschedule or cancel your appointment. Changes made within 24 hours may incur a 50% service fee."
+        },
+        {
+          "question": "Can I customize the pressure or oils during my massage?",
+          "answer": "Absolutely. Every massage is bespoke—you can choose from our curated essential oil blends (lavender, eucalyptus, bergamot, or unscented) and let your therapist know your preferred pressure at any point."
+        },
+        {
+          "question": "Do you offer spa memberships or gift cards?",
+          "answer": "Yes! Our Serenity Membership includes monthly signature treatments, priority booking, and 15% off retail skincare. Digital and physical gift cards are also available for any occasion."
+        },
+        {
+          "question": "What should I wear during my spa visit?",
+          "answer": "Come in whatever feels most comfortable. We provide a luxurious robe, slippers, and disposable undergarments for all body treatments. During your session, therapists use professional draping to ensure complete privacy."
+        },
+        {
+          "question": "How far in advance should I book my spa appointment?",
+          "answer": "We recommend booking 1 to 2 weeks in advance, especially for weekend sessions, couples suites, or seasonal packages. Same-day appointments are occasionally available—feel free to call our concierge directly."
+        }
+      ]
+    }
+  }
+}
