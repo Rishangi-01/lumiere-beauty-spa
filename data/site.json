@@ -2523,12 +2523,12 @@
       ],
       "servicesTitle": "Our Services",
       "services": [
-        { "name": "Signature Facials", "href": "/services/facials" },
-        { "name": "Relaxing Massages", "href": "/services/massages" },
-        { "name": "Body Treatments", "href": "/services/body-treatments" },
-        { "name": "Wellness Rituals", "href": "/services/wellness" },
-        { "name": "Skin Rejuvenation", "href": "/services/skin-care" },
-        { "name": "Aromatherapy", "href": "/services/aromatherapy" }
+        { "name": "Signature Facials", "href": "/services" },
+        { "name": "Relaxing Massages", "href": "/services" },
+        { "name": "Body Treatments", "href": "/services" },
+        { "name": "Wellness Rituals", "href": "/services" },
+        { "name": "Skin Rejuvenation", "href": "/services" },
+        { "name": "Aromatherapy", "href": "/services" }
       ],
       "socials": [
         { "icon": "FaFacebook", "href": "#", "label": "Facebook" },
