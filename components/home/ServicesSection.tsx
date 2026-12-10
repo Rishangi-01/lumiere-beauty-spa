@@ -73,7 +73,7 @@ export default function ServicesSection() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.9, ease: "easeOut", delay: 0.15 }}
-          className="min-w-0 w-full overflow-x-hidden"
+          className="min-w-0 w-full overflow-hidden"
         >
           <ServicesCarousel
             services={services}

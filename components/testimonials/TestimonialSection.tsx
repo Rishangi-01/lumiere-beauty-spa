@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import { spaContentData } from "@/data";
 
-const ITEMS_PER_PAGE = 3;
+const ITEMS_PER_PAGE = 6;
 
 export default function TestimonialSection() {
     const testimonials = spaContentData.testimonials;
@@ -41,82 +41,7 @@ export default function TestimonialSection() {
     return (
         <section className="relative overflow-hidden bg-[#faf7f0] py-12 sm:py-16 lg:py-20 w-full">
             <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-16">
-
-
-                {/* <div className="relative mx-auto mt-10 max-w-4xl overflow-hidden rounded-[24px] border border-[#eae5dd] bg-[#29231f] p-7 text-white shadow-[0_20px_50px_rgba(41,35,31,0.14)] sm:p-10 lg:p-12">
-                    <div className="absolute -right-12 -top-12 h-44 w-44 rounded-full bg-[#ad8954]/20 blur-3xl" />
-                    <Quote
-                        size={64}
-                        className="absolute right-8 top-8 text-[#ad8954]/15"
-                    />
-
-                    <AnimatePresence mode="wait">
-                        <motion.div
-                            key={featured.id}
-                            initial={{ opacity: 0, y: 12 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            exit={{ opacity: 0, y: -12 }}
-                            transition={{ duration: 0.35 }}
-                            className="relative z-10 flex flex-col items-center gap-6 text-center sm:flex-row sm:items-start sm:text-left"
-                        >
-                            <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border-2 border-[#ad8954] shadow-lg sm:h-24 sm:w-24">
-                                <Image
-                                    src={featured.image}
-                                    alt={featured.name}
-                                    fill
-                                    className="object-cover object-top"
-                                />
-                            </div>
-
-                            <div className="flex-1">
-                                <div className="flex items-center justify-center gap-1 sm:justify-start">
-                                    {Array.from({ length: featured.rating }).map((_, index) => (
-                                        <Star
-                                            key={index}
-                                            size={15}
-                                            className="fill-[#ad8954] text-[#ad8954]"
-                                        />
-                                    ))}
-                                </div>
-
-                                <p className="mt-4 font-serif text-[19px] italic leading-[1.65] text-[#f5efe6] sm:text-[22px]">
-                                    “{featured.quote}”
-                                </p>
-
-                                <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 sm:justify-start">
-                                    <span className="font-serif text-[18px] font-semibold text-white">
-                                        {featured.name}
-                                    </span>
-                                    <span className="text-[12px] text-[#ad8954]">
-                                        • {featured.treatment}
-                                    </span>
-                                </div>
-                            </div>
-                        </motion.div>
-                    </AnimatePresence>
-
-
-                    <div className="relative z-10 mt-6 flex items-center justify-center gap-3 sm:justify-end">
-                        <button
-                            type="button"
-                            onClick={handlePrevFeatured}
-                            aria-label={controls.previousFeaturedLabel}
-                            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-white/10 text-white transition-colors hover:border-[#ad8954] hover:bg-[#ad8954]"
-                        >
-                            <ChevronLeft size={16} />
-                        </button>
-                        <button
-                            type="button"
-                            onClick={handleNextFeatured}
-                            aria-label={controls.nextFeaturedLabel}
-                            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-white/10 text-white transition-colors hover:border-[#ad8954] hover:bg-[#ad8954]"
-                        >
-                            <ChevronRight size={16} />
-                        </button>
-                    </div>
-                </div> */}
-
-
+                
                 <div className="mt-12 grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
                     {paginatedTestimonials.map((item, index) => (
                         <motion.div

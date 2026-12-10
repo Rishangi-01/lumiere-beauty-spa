@@ -13,11 +13,11 @@ import {
 } from "lucide-react";
 import { spaContentData } from "@/data";
 
-const ITEMS_PER_PAGE = 3;
+const ITEMS_PER_PAGE = 6;
 
 export default function BlogSection() {
   const content = spaContentData.home.blog;
-  const blogs = [...content.posts, ...content.posts];
+  const blogs = [...content.posts];
   const [currentPage, setCurrentPage] = useState(1);
   const totalPages = Math.ceil(blogs.length / ITEMS_PER_PAGE);
   const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;

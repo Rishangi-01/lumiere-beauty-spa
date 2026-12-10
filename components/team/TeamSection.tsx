@@ -8,7 +8,7 @@ import { spaContentData } from "@/data";
 
 import { useState } from "react";
 
-const ITEMS_PER_PAGE = 3;
+const ITEMS_PER_PAGE = 6;
 
 export default function TeamSection() {
   const content = spaContentData.teamPage;

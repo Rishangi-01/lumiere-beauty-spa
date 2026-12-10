@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 import { spaContentData } from "@/data";
 
-const ITEMS_PER_PAGE = 3;
+const ITEMS_PER_PAGE = 6;
 
 export default function ServicesSection() {
   const content = spaContentData.home.services;

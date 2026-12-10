@@ -218,13 +218,7 @@
               "icon": "truck"
             }
           ],
-          "sizes": [
-            "5",
-            "6",
-            "7",
-            "8",
-            "9"
-          ],
+          "sizes": ["5", "6", "7", "8", "9"],
           "initialSize": "7",
           "images": [
             {
@@ -322,10 +316,7 @@
             "id": 1,
             "name": "Eternal Diamond Ring",
             "category": "Rings",
-            "materials": [
-              "Gold",
-              "Diamond"
-            ],
+            "materials": ["Gold", "Diamond"],
             "price": 3499,
             "image": "/images/our-story/product3.webp"
           },
@@ -333,10 +324,7 @@
             "id": 2,
             "name": "Golden Bloom Necklace",
             "category": "Necklaces",
-            "materials": [
-              "Gold",
-              "Diamond"
-            ],
+            "materials": ["Gold", "Diamond"],
             "price": 4999,
             "image": "/images/our-story/product4.webp",
             "badge": "Bestseller"
@@ -345,10 +333,7 @@
             "id": 3,
             "name": "Pearl Drop Earrings",
             "category": "Earrings",
-            "materials": [
-              "Gold",
-              "Silver"
-            ],
+            "materials": ["Gold", "Silver"],
             "price": 2199,
             "image": "/images/our-story/product5.webp"
           },
@@ -356,9 +341,7 @@
             "id": 4,
             "name": "Royal Bangle",
             "category": "Bracelets",
-            "materials": [
-              "Gold"
-            ],
+            "materials": ["Gold"],
             "price": 1499,
             "image": "/images/about/banner1.webp"
           },
@@ -366,11 +349,7 @@
             "id": 5,
             "name": "Solitaire Ring",
             "category": "Rings",
-            "materials": [
-              "Gold",
-              "Diamond",
-              "Platinum"
-            ],
+            "materials": ["Gold", "Diamond", "Platinum"],
             "price": 3299,
             "image": "/images/our-story/product2.webp"
           },
@@ -378,10 +357,7 @@
             "id": 6,
             "name": "Celestial Earrings",
             "category": "Earrings",
-            "materials": [
-              "Gold",
-              "Diamond"
-            ],
+            "materials": ["Gold", "Diamond"],
             "price": 3299,
             "image": "/images/home/banner4.webp"
           },
@@ -389,9 +365,7 @@
             "id": 7,
             "name": "Golden Halo Ring",
             "category": "Rings",
-            "materials": [
-              "Gold"
-            ],
+            "materials": ["Gold"],
             "price": 2599,
             "image": "/images/our-story/product4.webp"
           },
@@ -399,9 +373,7 @@
             "id": 8,
             "name": "Classic Gold Chain",
             "category": "Necklaces",
-            "materials": [
-              "Gold"
-            ],
+            "materials": ["Gold"],
             "price": 1899,
             "image": "/images/our-story/product5.webp"
           },
@@ -409,26 +381,13 @@
             "id": 9,
             "name": "Golden Charm Bracelet",
             "category": "Bracelets",
-            "materials": [
-              "Gold",
-              "Diamond"
-            ],
+            "materials": ["Gold", "Diamond"],
             "price": 2899,
             "image": "/images/home/banner4.webp"
           }
         ],
-        "categories": [
-          "Rings",
-          "Necklaces",
-          "Earrings",
-          "Bracelets"
-        ],
-        "materials": [
-          "Gold",
-          "Diamond",
-          "Platinum",
-          "Silver"
-        ],
+        "categories": ["Rings", "Necklaces", "Earrings", "Bracelets"],
+        "materials": ["Gold", "Diamond", "Platinum", "Silver"],
         "pageSize": 6,
         "minimumPrice": 0,
         "maxPrice": 50000,
@@ -923,8 +882,7 @@
               "label": "Submit Enquiry",
               "submitting": "Submitting..."
             },
-            "privacyNotice": "Your information should be handled securely and confidentially by the connected booking system."
-            ,
+            "privacyNotice": "Your information should be handled securely and confidentially by the connected booking system.",
             "appointment": {
               "successTitle": "Request Prepared!",
               "successText": "Your form passed browser validation. To confirm a real appointment, this page needs to be connected to your booking system or backend API.",
@@ -1004,12 +962,8 @@
               "452 Serenity Boulevard, Suite 200",
               "Beverly Hills, CA 90210"
             ],
-            "emails": [
-              "info@XYZ.com"
-            ],
-            "phones": [
-              "+1 00000000000"
-            ],
+            "emails": ["info@XYZ.com"],
+            "phones": ["+1 00000000000"],
             "callLabel": "Call Us Directly",
             "bannerImage": "/images/spa-hero.webp",
             "socials": [
@@ -1095,30 +1049,21 @@
             "slides": [
               {
                 "eyebrow": "Natural Beauty",
-                "title": [
-                  "Rediscover",
-                  "Your True Glow."
-                ],
+                "title": ["Rediscover", "Your True Glow."],
                 "text": "Experience the perfect harmony of beauty, wellness and relaxation at LUMIÈRE. Discover a world where self-care becomes an extraordinary experience.",
                 "image": "/images/spa-hero.webp",
                 "imageAlt": "Luxury spa wellness treatment"
               },
               {
                 "eyebrow": "About LUMIÈRE",
-                "title": [
-                  "A Sanctuary of Beauty",
-                  "and Wellness"
-                ],
+                "title": ["A Sanctuary of Beauty", "and Wellness"],
                 "text": "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better.",
                 "image": "/images/spa-interior.webp",
                 "imageAlt": "LUMIÈRE luxury spa interior"
               },
               {
                 "eyebrow": "The LUMIÈRE wellness experience",
-                "title": [
-                  "Find your way",
-                  "back to balance."
-                ],
+                "title": ["Find your way", "back to balance."],
                 "text": "Make a little space for yourself. Our restorative treatments blend expert care, calming surroundings and thoughtful rituals to help you slow down and feel like you again.",
                 "image": "/images/wellness.webp",
                 "imageAlt": "Warm towels and stones prepared for a relaxing spa ritual"
@@ -1171,11 +1116,7 @@
             "heroTitle": "About Us",
             "homeSection": {
               "eyebrow": "About Us",
-              "title": [
-                "A Sanctuary of Beauty",
-                "and Wellness",
-                ""
-              ]
+              "title": ["A Sanctuary of Beauty", "and Wellness", ""]
             },
             "eyebrow": "About Us",
             "title": "A Sanctuary of Beauty",
@@ -1187,10 +1128,7 @@
             "homeText": "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better.",
             "experience": {
               "value": "15+",
-              "label": [
-                "Years of",
-                "Excellence"
-              ]
+              "label": ["Years of", "Excellence"]
             },
             "points": [
               {
@@ -1221,10 +1159,7 @@
             ],
             "mission": {
               "eyebrow": "About LUMIÈRE",
-              "title": [
-                "Our",
-                "Wellness"
-              ],
+              "title": ["Our", "Wellness"],
               "button": {
                 "label": "Our Story",
                 "href": "/about"
@@ -1258,51 +1193,23 @@
             "items": [
               {
                 "icon": "concierge-bell",
-                "title": [
-                  "Holistic",
-                  "Approach"
-                ],
-                "text": [
-                  "Beauty &",
-                  "Wellness",
-                  ""
-                ]
+                "title": ["Holistic", "Approach"],
+                "text": ["Beauty &", "Wellness", ""]
               },
               {
                 "icon": "armchair",
-                "title": [
-                  "Luxury",
-                  "Experience"
-                ],
-                "text": [
-                  "World-Class",
-                  "Care",
-                  ""
-                ]
+                "title": ["Luxury", "Experience"],
+                "text": ["World-Class", "Care", ""]
               },
               {
                 "icon": "chef-hat",
-                "title": [
-                  "Natural",
-                  "Products"
-                ],
-                "text": [
-                  "Pure &",
-                  "Safe",
-                  ""
-                ]
+                "title": ["Natural", "Products"],
+                "text": ["Pure &", "Safe", ""]
               },
               {
                 "icon": "party-popper",
-                "title": [
-                  "Trusted",
-                  "Worldwide"
-                ],
-                "text": [
-                  "10k+ Happy",
-                  "Clients",
-                  ""
-                ]
+                "title": ["Trusted", "Worldwide"],
+                "text": ["10k+ Happy", "Clients", ""]
               }
             ],
             "homeItemCount": 4
@@ -1334,10 +1241,7 @@
               "couples"
             ],
             "treatmentCardCount": 6,
-            "treatmentHeading": [
-              "Our Services",
-              "Wellness"
-            ],
+            "treatmentHeading": ["Our Services", "Wellness"],
             "items": [
               {
                 "slug": "facial",
@@ -1346,23 +1250,13 @@
                 "icon": "utensils",
                 "homeIcon": "utensils",
                 "text": "Rejuvenate your skin with advanced care.",
-                "lines": [
-                  "Rejuvenate your skin",
-                  "with advanced care."
-                ],
-                "homeText": [
-                  "Rejuvenate your",
-                  "skin with advanced",
-                  "care."
-                ],
+                "lines": ["Rejuvenate your skin", "with advanced care."],
+                "homeText": ["Rejuvenate your", "skin with advanced", "care."],
                 "image": "/images/facial.webp",
                 "homeImage": "/images/facial.webp",
                 "treatmentImageAlt": "Signature Botanical Facial",
                 "detailImage": "/images/facial.webp",
-                "relatedText": [
-                  "Rejuvenate your skin",
-                  "with advanced care."
-                ],
+                "relatedText": ["Rejuvenate your skin", "with advanced care."],
                 "overview": [
                   "Rejuvenate your skin with advanced care.",
                   "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
@@ -1375,23 +1269,13 @@
                 "icon": "utensils",
                 "homeIcon": "utensils",
                 "text": "Release tension & restore balance.",
-                "lines": [
-                  "Release tension",
-                  "& restore balance."
-                ],
-                "homeText": [
-                  "Release tension",
-                  "& restore",
-                  "balance."
-                ],
+                "lines": ["Release tension", "& restore balance."],
+                "homeText": ["Release tension", "& restore", "balance."],
                 "image": "/images/massage.webp",
                 "homeImage": "/images/massage.webp",
                 "treatmentImageAlt": "Deep Tissue & Hot Stone",
                 "thumb": "/images/massage.webp",
-                "relatedText": [
-                  "Release tension",
-                  "& restore balance."
-                ],
+                "relatedText": ["Release tension", "& restore balance."],
                 "overview": [
                   "Release tension & restore balance.",
                   "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
@@ -1404,23 +1288,13 @@
                 "icon": "utensils",
                 "homeIcon": "utensils",
                 "text": "Nourish your body with natural rituals.",
-                "lines": [
-                  "Nourish your body",
-                  "with natural rituals."
-                ],
-                "homeText": [
-                  "Nourish your body",
-                  "with natural rituals.",
-                  ""
-                ],
+                "lines": ["Nourish your body", "with natural rituals."],
+                "homeText": ["Nourish your body", "with natural rituals.", ""],
                 "image": "/images/body-treatment.webp",
                 "homeImage": "/images/body-treatment.webp",
                 "homeImageAlt": "Organic Body Renewal",
                 "thumb": "/images/body-treatment.webp",
-                "relatedText": [
-                  "Nourish your body",
-                  "with natural rituals."
-                ],
+                "relatedText": ["Nourish your body", "with natural rituals."],
                 "overview": [
                   "Nourish your body with natural rituals.",
                   "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
@@ -1433,23 +1307,13 @@
                 "icon": "utensils",
                 "homeIcon": "utensils",
                 "text": "Relax your senses with soothing aromas.",
-                "lines": [
-                  "Relax your senses",
-                  "with soothing aromas."
-                ],
-                "homeText": [
-                  "Relax your senses",
-                  "with soothing",
-                  "aromas."
-                ],
+                "lines": ["Relax your senses", "with soothing aromas."],
+                "homeText": ["Relax your senses", "with soothing", "aromas."],
                 "image": "/images/aromatherapy.webp",
                 "homeImage": "/images/aromatherapy.webp",
                 "homeImageAlt": "Aromatherapy Ritual",
                 "thumb": "/images/aromatherapy.webp",
-                "relatedText": [
-                  "Relax your senses",
-                  "with soothing aromas."
-                ],
+                "relatedText": ["Relax your senses", "with soothing aromas."],
                 "overview": [
                   "Relax your senses with soothing aromas.",
                   "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
@@ -1491,22 +1355,12 @@
                 "icon": "utensils",
                 "homeIcon": "utensils",
                 "text": "Reveal your natural radiance and glow.",
-                "lines": [
-                  "Reveal your natural",
-                  "radiance and glow."
-                ],
-                "homeText": [
-                  "Reveal your",
-                  "natural radiance",
-                  "and glow."
-                ],
+                "lines": ["Reveal your natural", "radiance and glow."],
+                "homeText": ["Reveal your", "natural radiance", "and glow."],
                 "image": "/images/facial.webp",
                 "homeImage": "/images/facial.webp",
                 "homeImageAlt": "Bridal Glow Package",
-                "relatedText": [
-                  "Reveal your natural",
-                  "radiance and glow."
-                ],
+                "relatedText": ["Reveal your natural", "radiance and glow."],
                 "overview": [
                   "Reveal your natural radiance and glow.",
                   "At LUMIÈRE, we believe true beauty comes from within. Our world-class treatments, serene spaces and personalised care are designed to help you look, feel and live better."
@@ -1635,26 +1489,17 @@
               {
                 "icon": "check-circle",
                 "title": "Care that feels personal",
-                "text": [
-                  "A welcoming experience",
-                  "shaped around your needs."
-                ]
+                "text": ["A welcoming experience", "shaped around your needs."]
               },
               {
                 "icon": "check-circle",
                 "title": "Room to reset",
-                "text": [
-                  "A calm space to pause,",
-                  "breathe and feel renewed."
-                ]
+                "text": ["A calm space to pause,", "breathe and feel renewed."]
               },
               {
                 "icon": "check-circle",
                 "title": "Holistic Approach",
-                "text": [
-                  "Beauty & Wellness",
-                  "World-Class Care"
-                ]
+                "text": ["Beauty & Wellness", "World-Class Care"]
               }
             ],
             "whyEyebrow": "Our Services",
@@ -1713,11 +1558,7 @@
               {
                 "icon": "users",
                 "title": "Number of Guests",
-                "text": [
-                  "1",
-                  "2",
-                  "4 or 6"
-                ]
+                "text": ["1", "2", "4 or 6"]
               },
               {
                 "icon": "clock",
@@ -1826,10 +1667,7 @@
         "variants": {
           "InsuranceCta1": {
             "eyebrow": "Bespoke Experience",
-            "title": [
-              "Rediscover Your True",
-              "Glow"
-            ],
+            "title": ["Rediscover Your True", "Glow"],
             "text": "Begin your journey to relaxation and rejuvenation. Our expert team is here to create a personalised wellness experience just for you.",
             "image": "/images/appointment-bg.webp",
             "button": {
@@ -2124,33 +1962,24 @@
         "variants": {
           "InsuranceEnquirePage1": {
             "eyebrow": "Schedule a Visit",
-            "title": [
-              "Book Your",
-              "Appointment"
-            ],
+            "title": ["Book Your", "Appointment"],
             "highlight": "With Care.",
             "text": "Every journey is personal. Take the first step toward understanding your fertility and reproductive health with compassionate, professional guidance.",
             "points": [
               {
                 "icon": "heart",
                 "title": "Personal Care",
-                "text": [
-                  "Guidance tailored to your needs."
-                ]
+                "text": ["Guidance tailored to your needs."]
               },
               {
                 "icon": "shield-check",
                 "title": "Trusted Support",
-                "text": [
-                  "Professional, respectful care."
-                ]
+                "text": ["Professional, respectful care."]
               },
               {
                 "icon": "calendar",
                 "title": "Schedule a Visit",
-                "text": [
-                  "Complete the form to request your visit."
-                ]
+                "text": ["Complete the form to request your visit."]
               }
             ],
             "formTitle": "Let's Get",
@@ -2163,10 +1992,7 @@
         "variants": {
           "InsuranceContactPage1": {
             "eyebrow": "Get In Touch",
-            "title": [
-              "We'd Love to",
-              "Hear From You"
-            ],
+            "title": ["We'd Love to", "Hear From You"],
             "highlight": "",
             "text": "Have a question about our treatments, private events, or gift cards? Reach out to our concierge team and we will respond promptly.",
             "cards": [
@@ -2305,30 +2131,22 @@
               {
                 "icon": "heart",
                 "title": "Personal Care",
-                "text": [
-                  "Guidance tailored to your needs."
-                ]
+                "text": ["Guidance tailored to your needs."]
               },
               {
                 "icon": "shield-check",
                 "title": "Trusted Support",
-                "text": [
-                  "Professional, respectful care."
-                ]
+                "text": ["Professional, respectful care."]
               },
               {
                 "icon": "monitor-check",
                 "title": "Advanced Technology",
-                "text": [
-                  "For better care."
-                ]
+                "text": ["For better care."]
               },
               {
                 "icon": "users-round",
                 "title": "Personalized Approach",
-                "text": [
-                  "Because you are unique."
-                ]
+                "text": ["Because you are unique."]
               }
             ]
           }
@@ -2608,13 +2426,8 @@
       "Gallery": {
         "variants": {
           "InsuranceGallery1": {
-            "title": [
-              "Our Gallery"
-            ],
-            "heading": [
-            "Moments of Pure",
-            "Serenity"
-            ],
+            "title": ["Our Gallery"],
+            "heading": ["Moments of Pure", "Serenity"],
             "items": [
               {
                 "src": "/images/facial.webp",
@@ -2725,7 +2538,10 @@
       ],
       "contactTitle": "Get In Touch",
       "locationTitle": "Our Location",
-      "addressLines": ["742 Evergreen Terrace (or 123 Main St),", "Springfield, IL (Illinois), 62704, United States"],
+      "addressLines": [
+        "742 Evergreen Terrace (or 123 Main St),",
+        "Springfield, IL (Illinois), 62704, United States"
+      ],
       "phoneTitle": "Phone Number",
       "phone": "+1 00000000000",
       "phoneHref": "tel:+1 00000000000",
@@ -2733,7 +2549,10 @@
       "email": "info@XYZ.com",
       "emailHref": "mailto:info@XYZ.com",
       "hoursTitle": "Opening Hours",
-      "hoursLines": ["Mon - Sat: 9:00 AM - 8:00 PM", "Sunday: 10:00 AM - 6:00 PM"],
+      "hoursLines": [
+        "Mon - Sat: 9:00 AM - 8:00 PM",
+        "Sunday: 10:00 AM - 6:00 PM"
+      ],
       "copyrightName": "Copyright © 2026. All Rights Reserved. Powered By ",
       "copyrightSuffix": "Lestow.",
       "copyrightHref": "https://lestow.com/",
@@ -2816,12 +2635,62 @@
         "nextPageLabel": "Next page",
         "pageLabelTemplate": "Page {page}",
         "items": [
-          { "title": "Signature Facials", "description": "Rejuvenate your skin with advanced care.", "image": "/images/facial.webp", "href": "/services", "icon": "Flower2" },
-          { "title": "Relaxing Massages", "description": "Release tension & restore balance.", "image": "/images/massage.webp", "href": "/services", "icon": "Flower2" },
-          { "title": "Body Treatments", "description": "Nourish your body with natural rituals.", "image": "/images/body-treatment.webp", "href": "/services", "icon": "Leaf" },
-          { "title": "Wellness Rituals", "description": "Embrace holistic well-being.", "image": "/images/wellness.webp", "href": "/services", "icon": "Waves" },
-          { "title": "Skin Rejuvenation", "description": "Reveal your natural radiance and glow.", "image": "/images/skin.webp", "href": "/services", "icon": "Sparkles" },
-          { "title": "Aromatherapy", "description": "Relax your senses with soothing aromas.", "image": "/images/aromatherapy.webp", "href": "/services", "icon": "Flower2" }
+          {
+            "title": "Signature Facials",
+            "description": "Rejuvenate your skin with advanced care.",
+            "image": "/images/facial.webp",
+            "href": "/services",
+            "icon": "Flower2"
+          },
+          {
+            "title": "Wellness Rituals",
+            "description": "Embrace holistic well-being.",
+            "image": "/images/wellness.webp",
+            "href": "/services",
+            "icon": "Waves"
+          },
+          {
+            "title": "Relaxing Massages",
+            "description": "Release tension & restore balance.",
+            "image": "/images/massage.webp",
+            "href": "/services",
+            "icon": "Flower2"
+          },
+          {
+            "title": "Body Treatments",
+            "description": "Nourish your body with natural rituals.",
+            "image": "/images/body-treatment.webp",
+            "href": "/services",
+            "icon": "Leaf"
+          },
+          {
+            "title": "Wellness Rituals",
+            "description": "Embrace holistic well-being.",
+            "image": "/images/wellness.webp",
+            "href": "/services",
+            "icon": "Waves"
+          },
+          {
+            "title": "Relaxing Massages",
+            "description": "Release tension & restore balance.",
+            "image": "/images/massage.webp",
+            "href": "/services",
+            "icon": "Flower2"
+          },
+          {
+            "title": "Skin Rejuvenation",
+            "description": "Reveal your natural radiance and glow.",
+            "image": "/images/skin.webp",
+            "href": "/services",
+            "icon": "Sparkles"
+          },
+          {
+            "title": "Aromatherapy",
+            "description": "Relax your senses with soothing aromas.",
+            "image": "/images/aromatherapy.webp",
+            "href": "/services",
+            "icon": "Flower2"
+          }
         ]
       },
       "whyChooseUs": {
@@ -2833,10 +2702,26 @@
         "buttonLabel": "Discover More",
         "buttonHref": "/why-choose-us",
         "features": [
-          { "icon": "Flower2", "title": "Holistic Approach", "description": "Beauty & Wellness" },
-          { "icon": "Gem", "title": "Luxury Experience", "description": "World-Class Care" },
-          { "icon": "Leaf", "title": "Natural Products", "description": "Pure & Safe" },
-          { "icon": "Heart", "title": "Trusted Worldwide", "description": "10k+ Happy Clients" }
+          {
+            "icon": "Flower2",
+            "title": "Holistic Approach",
+            "description": "Beauty & Wellness"
+          },
+          {
+            "icon": "Gem",
+            "title": "Luxury Experience",
+            "description": "World-Class Care"
+          },
+          {
+            "icon": "Leaf",
+            "title": "Natural Products",
+            "description": "Pure & Safe"
+          },
+          {
+            "icon": "Heart",
+            "title": "Trusted Worldwide",
+            "description": "10k+ Happy Clients"
+          }
         ]
       },
       "appointment": {
@@ -2853,7 +2738,14 @@
         "dateLabel": "Select appointment date",
         "messagePlaceholder": "Write a Message",
         "submitLabel": "Book Now",
-        "services": ["Signature Facials", "Relaxing Massages", "Body Treatments", "Wellness Rituals", "Skin Rejuvenation", "Aromatherapy"]
+        "services": [
+          "Signature Facials",
+          "Relaxing Massages",
+          "Body Treatments",
+          "Wellness Rituals",
+          "Skin Rejuvenation",
+          "Aromatherapy"
+        ]
       },
       "team": {
         "eyebrow": "Team",
@@ -2868,11 +2760,61 @@
           { "icon": "FaGithub", "href": "#" }
         ],
         "members": [
-          { "name": "Cody Fisher", "role": "Spa Massage", "image": "/images/team-1.webp", "socials": [{ "icon": "FaFacebook", "href": "https://facebook.com/" }, { "icon": "FaInstagram", "href": "https://instagram.com/" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
-          { "name": "Jane William", "role": "Spa Massage", "image": "/images/team-2.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
-          { "name": "Wade Warren", "role": "Spa Massage", "image": "/images/team-3.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
-          { "name": "Olivia Martin", "role": "Beauty Specialist", "image": "/images/team-4.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
-          { "name": "Sophia Anderson", "role": "Wellness Expert", "image": "/images/team-3.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] }
+          {
+            "name": "Cody Fisher",
+            "role": "Spa Massage",
+            "image": "/images/team-1.webp",
+            "socials": [
+              { "icon": "FaFacebook", "href": "https://facebook.com/" },
+              { "icon": "FaInstagram", "href": "https://instagram.com/" },
+              { "icon": "FaLinkedin", "href": "#" },
+              { "icon": "FaGithub", "href": "#" }
+            ]
+          },
+          {
+            "name": "Jane William",
+            "role": "Spa Massage",
+            "image": "/images/team-2.webp",
+            "socials": [
+              { "icon": "FaFacebook", "href": "#" },
+              { "icon": "FaInstagram", "href": "#" },
+              { "icon": "FaLinkedin", "href": "#" },
+              { "icon": "FaGithub", "href": "#" }
+            ]
+          },
+          {
+            "name": "Wade Warren",
+            "role": "Spa Massage",
+            "image": "/images/team-3.webp",
+            "socials": [
+              { "icon": "FaFacebook", "href": "#" },
+              { "icon": "FaInstagram", "href": "#" },
+              { "icon": "FaLinkedin", "href": "#" },
+              { "icon": "FaGithub", "href": "#" }
+            ]
+          },
+          {
+            "name": "Olivia Martin",
+            "role": "Beauty Specialist",
+            "image": "/images/team-4.webp",
+            "socials": [
+              { "icon": "FaFacebook", "href": "#" },
+              { "icon": "FaInstagram", "href": "#" },
+              { "icon": "FaLinkedin", "href": "#" },
+              { "icon": "FaGithub", "href": "#" }
+            ]
+          },
+          {
+            "name": "Sophia Anderson",
+            "role": "Wellness Expert",
+            "image": "/images/team-3.webp",
+            "socials": [
+              { "icon": "FaFacebook", "href": "#" },
+              { "icon": "FaInstagram", "href": "#" },
+              { "icon": "FaLinkedin", "href": "#" },
+              { "icon": "FaGithub", "href": "#" }
+            ]
+          }
         ]
       },
       "blog": {
@@ -2887,9 +2829,70 @@
         "nextPageLabel": "Next page",
         "pageLabelTemplate": "Page {page}",
         "posts": [
-          { "date": "01", "month": "JUL", "title": "Spring is in the Air and So Our These Amazing Spa Offers", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-1.webp", "href": "/blog" },
-          { "date": "01", "month": "JUL", "title": "Looks reasonable The generate is therefore always.", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-2.webp", "href": "/blog" },
-          { "date": "01", "month": "JUL", "title": "We giving Amazing special spa and message service for vip.", "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus", "image": "/images/blog-3.webp", "href": "/blog" }
+          {
+            "date": "01",
+            "month": "JUL",
+            "title": "Spring is in the Air and So Our These Amazing Spa Offers",
+            "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus",
+            "image": "/images/blog-1.webp",
+            "href": "/blog"
+          },
+          {
+            "date": "02",
+            "month": "JUL",
+            "title": "Looks reasonable The generate is therefore always.",
+            "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus",
+            "image": "/images/blog-2.webp",
+            "href": "/blog"
+          },
+          {
+            "date": "03",
+            "month": "JUL",
+            "title": "We giving Amazing special spa and message service for vip.",
+            "description": "Delivering the best spa service Mauris non dignissim purus, ac commodo diam. Donec sit amet lacinia nulla. Aliquam quis purus",
+            "image": "/images/blog-3.webp",
+            "href": "/blog"
+          },
+          {
+            "date": "04",
+            "month": "JUL",
+            "title": "Discover the Secret to Glowing and Healthy Skin Naturally",
+            "description": "Explore our expert skincare tips and relaxing beauty treatments designed to nourish your skin and bring out your natural glow.",
+            "image": "/images/body-treatment.webp",
+            "href": "/blog"
+          },
+          {
+            "date": "05",
+            "month": "JUL",
+            "title": "Relax, Refresh and Rejuvenate with Our Luxury Spa Rituals",
+            "description": "Experience ultimate relaxation with our luxurious spa rituals, soothing therapies and personalized wellness treatments.",
+            "image": "/images/skin.webp",
+            "href": "/blog"
+          },
+          {
+            "date": "06",
+            "month": "JUL",
+            "title": "Top Beauty Treatments to Make You Feel Your Best",
+            "description": "From refreshing facials to revitalizing body treatments, discover the beauty services that help you look and feel amazing.",
+            "image": "/images/facial.webp",
+            "href": "/blog"
+          },
+          {
+            "date": "07",
+            "month": "JUL",
+            "title": "The Importance of Self Care for a Healthy Lifestyle",
+            "description": "Take a moment for yourself and discover how regular self-care, relaxation and wellness routines can improve your everyday life.",
+            "image": "/images/massage.webp",
+            "href": "/blog"
+          },
+          {
+            "date": "08",
+            "month": "JUL",
+            "title": "Pamper Yourself with Our Exclusive Spa Experiences",
+            "description": "Treat yourself to a peaceful escape with our exclusive spa experiences, premium therapies and carefully curated beauty services.",
+            "image": "/images/spa-hero.webp",
+            "href": "/blog"
+          }
         ]
       }
     },
@@ -2902,9 +2905,21 @@
       "buttonLabel": "Explore our treatments",
       "buttonHref": "/services",
       "benefits": [
-        { "icon": "Flower2", "title": "Thoughtful rituals", "description": "Unhurried treatments with every detail considered." },
-        { "icon": "Heart", "title": "Care that feels personal", "description": "A welcoming experience shaped around your needs." },
-        { "icon": "Sparkles", "title": "Room to reset", "description": "A calm space to pause, breathe and feel renewed." }
+        {
+          "icon": "Flower2",
+          "title": "Thoughtful rituals",
+          "description": "Unhurried treatments with every detail considered."
+        },
+        {
+          "icon": "Heart",
+          "title": "Care that feels personal",
+          "description": "A welcoming experience shaped around your needs."
+        },
+        {
+          "icon": "Sparkles",
+          "title": "Room to reset",
+          "description": "A calm space to pause, breathe and feel renewed."
+        }
       ],
       "image": "/images/wellness.webp",
       "imageAlt": "Warm towels and stones prepared for a relaxing spa ritual",
@@ -2924,10 +2939,26 @@
       "titleFirst": "Why Choose Our Quality",
       "titleSecond": "Services",
       "items": [
-        { "title": "Stone Spa", "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.", "image": "/images/stone-spa.webp" },
-        { "title": "Candle Massage", "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.", "image": "/images/candle-massage.webp" },
-        { "title": "Mortar", "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.", "image": "/images/mortar.webp" },
-        { "title": "Medicine", "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.", "image": "/images/medicine.webp" }
+        {
+          "title": "Stone Spa",
+          "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.",
+          "image": "/images/stone-spa.webp"
+        },
+        {
+          "title": "Candle Massage",
+          "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.",
+          "image": "/images/candle-massage.webp"
+        },
+        {
+          "title": "Mortar",
+          "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.",
+          "image": "/images/mortar.webp"
+        },
+        {
+          "title": "Medicine",
+          "description": "Risus commodo viverra maecenas accumsan lacus vel facilisis.",
+          "image": "/images/medicine.webp"
+        }
       ]
     },
     "pricing": {
@@ -2935,14 +2966,62 @@
       "title": "Our Flexible Pricing Plan",
       "fromLabel": "from",
       "items": [
-        { "title": "Aroma therapy", "duration": "20 mins", "description": "Revitalize Facial", "price": "$50", "image": "/images/aromatherapy.webp" },
-        { "title": "Sauna relax", "duration": "20 mins", "description": "Revitalize Facial", "price": "$30", "image": "/images/blog-1.webp" },
-        { "title": "Geothermal spa", "duration": "20 mins", "description": "Revitalize Facial", "price": "$60", "image": "/images/blog-2.webp" },
-        { "title": "Aroma therapy", "duration": "20 mins", "description": "Revitalize Facial", "price": "$40", "image": "/images/blog-3.webp" },
-        { "title": "Aroma therapy", "duration": "20 mins", "description": "Revitalize Facial", "price": "$50", "image": "/images/body-treatment.webp" },
-        { "title": "Sauna relax", "duration": "20 mins", "description": "Revitalize Facial", "price": "$30", "image": "/images/facial.webp" },
-        { "title": "Geothermal spa", "duration": "20 mins", "description": "Revitalize Facial", "price": "$60", "image": "/images/hero-1.webp" },
-        { "title": "Aroma therapy", "duration": "20 mins", "description": "Revitalize Facial", "price": "$40", "image": "/images/massage.webp" }
+        {
+          "title": "Aroma therapy",
+          "duration": "20 mins",
+          "description": "Revitalize Facial",
+          "price": "$50",
+          "image": "/images/aromatherapy.webp"
+        },
+        {
+          "title": "Sauna relax",
+          "duration": "20 mins",
+          "description": "Revitalize Facial",
+          "price": "$30",
+          "image": "/images/blog-1.webp"
+        },
+        {
+          "title": "Geothermal spa",
+          "duration": "20 mins",
+          "description": "Revitalize Facial",
+          "price": "$60",
+          "image": "/images/blog-2.webp"
+        },
+        {
+          "title": "Aroma therapy",
+          "duration": "20 mins",
+          "description": "Revitalize Facial",
+          "price": "$40",
+          "image": "/images/blog-3.webp"
+        },
+        {
+          "title": "Aroma therapy",
+          "duration": "20 mins",
+          "description": "Revitalize Facial",
+          "price": "$50",
+          "image": "/images/body-treatment.webp"
+        },
+        {
+          "title": "Sauna relax",
+          "duration": "20 mins",
+          "description": "Revitalize Facial",
+          "price": "$30",
+          "image": "/images/facial.webp"
+        },
+        {
+          "title": "Geothermal spa",
+          "duration": "20 mins",
+          "description": "Revitalize Facial",
+          "price": "$60",
+          "image": "/images/hero-1.webp"
+        },
+        {
+          "title": "Aroma therapy",
+          "duration": "20 mins",
+          "description": "Revitalize Facial",
+          "price": "$40",
+          "image": "/images/massage.webp"
+        }
       ]
     },
     "serviceDetail": {
@@ -2960,13 +3039,28 @@
       "title": "Stone Spa",
       "description": "Lorem ipsum is simply free text used by copytyping refreshing. Neque porro est qui dolorem ipsum quia quaed inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Aelltes port lacus quis enim var sed efficitur turpis gilla sed sit amet finibus eros. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy.",
       "secondaryImages": [
-        { "src": "/images/massage.webp", "alt": "Professional relaxing spa body massage" },
-        { "src": "/images/body-treatment.webp", "alt": "Luxury spa foot massage treatment" }
+        {
+          "src": "/images/massage.webp",
+          "alt": "Professional relaxing spa body massage"
+        },
+        {
+          "src": "/images/body-treatment.webp",
+          "alt": "Luxury spa foot massage treatment"
+        }
       ],
       "faqs": [
-        { "question": "Our mission is to design, innovative", "answer": "Our mission is to create exceptional wellness experiences through innovative treatments, personalized care, and a relaxing environment that restores balance to your body and mind." },
-        { "question": "Sparelax seeks to be a premier", "answer": "We strive to become a premier wellness destination by combining professional therapists, premium products, and carefully curated spa experiences." },
-        { "question": "We will continue to build and nurture", "answer": "We continuously build meaningful relationships with our clients and nurture a culture of relaxation, wellness, and exceptional hospitality." }
+        {
+          "question": "Our mission is to design, innovative",
+          "answer": "Our mission is to create exceptional wellness experiences through innovative treatments, personalized care, and a relaxing environment that restores balance to your body and mind."
+        },
+        {
+          "question": "Sparelax seeks to be a premier",
+          "answer": "We strive to become a premier wellness destination by combining professional therapists, premium products, and carefully curated spa experiences."
+        },
+        {
+          "question": "We will continue to build and nurture",
+          "answer": "We continuously build meaningful relationships with our clients and nurture a culture of relaxation, wellness, and exceptional hospitality."
+        }
       ]
     },
     "careerDetails": {
@@ -3024,10 +3118,26 @@
       "title": "Build Your Career in Wellness",
       "description": "We are always looking for compassionate therapists, skilled estheticians, and dedicated hospitality talent to help our guests feel restored.",
       "perks": [
-        { "icon": "Heart", "title": "Holistic Well-Being", "description": "Complimentary monthly spa rituals, wellness stipends, and a calm, supportive work environment." },
-        { "icon": "Award", "title": "Mastery & Growth", "description": "Sponsored CIDESCO & aromatherapy workshops to advance your craft with industry leaders." },
-        { "icon": "Users", "title": "Warm Sanctuary Culture", "description": "Collaborate with passionate therapists, estheticians, and hospitality professionals." },
-        { "icon": "Clock", "title": "Balanced Schedules", "description": "Thoughtful shift planning with generous paid time off so you can rest and recharge." }
+        {
+          "icon": "Heart",
+          "title": "Holistic Well-Being",
+          "description": "Complimentary monthly spa rituals, wellness stipends, and a calm, supportive work environment."
+        },
+        {
+          "icon": "Award",
+          "title": "Mastery & Growth",
+          "description": "Sponsored CIDESCO & aromatherapy workshops to advance your craft with industry leaders."
+        },
+        {
+          "icon": "Users",
+          "title": "Warm Sanctuary Culture",
+          "description": "Collaborate with passionate therapists, estheticians, and hospitality professionals."
+        },
+        {
+          "icon": "Clock",
+          "title": "Balanced Schedules",
+          "description": "Thoughtful shift planning with generous paid time off so you can rest and recharge."
+        }
       ],
       "jobCategories": ["All", "Therapy", "Skincare", "Hospitality"],
       "allLabel": "All",
@@ -3047,10 +3157,38 @@
       "messagePlaceholder": "Tell us why you'd love to join Sparelax...",
       "submitLabel": "Submit Application",
       "jobs": [
-        { "title": "Senior Massage Therapist", "category": "Therapy", "type": "Full-Time", "location": "Beverly Hills Sanctuary", "experience": "3+ Years Experience", "description": "Deliver bespoke deep tissue, hot stone, and aromatherapy sessions tailored to each guest's wellness goals." },
-        { "title": "Lead Holistic Esthetician", "category": "Skincare", "type": "Full-Time", "location": "Beverly Hills Sanctuary", "experience": "2+ Years Experience", "description": "Perform botanical facials, skin consultations, and cellular renewal treatments using 100% organic formulations." },
-        { "title": "Spa Concierge & Guest Coordinator", "category": "Hospitality", "type": "Full-Time / Part-Time", "location": "Front Lounge", "experience": "1+ Year Experience", "description": "Welcome guests with warmth, curate personalized spa itineraries, and manage reservations seamlessly." },
-        { "title": "Aromatherapy & Body Ritual Specialist", "category": "Therapy", "type": "Part-Time", "location": "Serenity Wing", "experience": "2+ Years Experience", "description": "Guide guests through mineral body wraps, herbal compresses, and tranquil sensory relaxation rituals." }
+        {
+          "title": "Senior Massage Therapist",
+          "category": "Therapy",
+          "type": "Full-Time",
+          "location": "Beverly Hills Sanctuary",
+          "experience": "3+ Years Experience",
+          "description": "Deliver bespoke deep tissue, hot stone, and aromatherapy sessions tailored to each guest's wellness goals."
+        },
+        {
+          "title": "Lead Holistic Esthetician",
+          "category": "Skincare",
+          "type": "Full-Time",
+          "location": "Beverly Hills Sanctuary",
+          "experience": "2+ Years Experience",
+          "description": "Perform botanical facials, skin consultations, and cellular renewal treatments using 100% organic formulations."
+        },
+        {
+          "title": "Spa Concierge & Guest Coordinator",
+          "category": "Hospitality",
+          "type": "Full-Time / Part-Time",
+          "location": "Front Lounge",
+          "experience": "1+ Year Experience",
+          "description": "Welcome guests with warmth, curate personalized spa itineraries, and manage reservations seamlessly."
+        },
+        {
+          "title": "Aromatherapy & Body Ritual Specialist",
+          "category": "Therapy",
+          "type": "Part-Time",
+          "location": "Serenity Wing",
+          "experience": "2+ Years Experience",
+          "description": "Guide guests through mineral body wraps, herbal compresses, and tranquil sensory relaxation rituals."
+        }
       ]
     },
     "quote": {
@@ -3065,7 +3203,10 @@
       "guestLabel": "Guest",
       "guestsPluralLabel": "Guests",
       "totalLabel": "Estimated Total",
-      "perks": ["Complimentary herbal tea & relaxation lounge", "Flexible rescheduling up to 24 hours prior"],
+      "perks": [
+        "Complimentary herbal tea & relaxation lounge",
+        "Flexible rescheduling up to 24 hours prior"
+      ],
       "successTitle": "Quote Request Received!",
       "successGreetingPrefix": "Thank you, ",
       "successDescriptionPrefix": ". Our spa concierge will send your personalized quote (estimated at ",
@@ -3076,7 +3217,11 @@
       "guestStepLabel": "2. Number of Guests",
       "durationLabel": "Preferred Duration",
       "guestOptions": [1, 2, 4, 6],
-      "durations": ["Express (90 Minutes)", "Half Day (3 Hours)", "Full Day Sanctuary (6 Hours)"],
+      "durations": [
+        "Express (90 Minutes)",
+        "Half Day (3 Hours)",
+        "Full Day Sanctuary (6 Hours)"
+      ],
       "initialSelections": ["facial", "massage"],
       "defaultDuration": "Half Day (3 Hours)",
       "namePlaceholder": "Your Full Name *",
@@ -3095,7 +3240,10 @@
     },
     "whyChooseUs": {
       "images": [
-        { "src": "/images/facial.webp", "alt": "Signature Botanical Facial at Sparelax" },
+        {
+          "src": "/images/facial.webp",
+          "alt": "Signature Botanical Facial at Sparelax"
+        },
         { "src": "/images/massage.webp", "alt": "Relaxing Massage Ritual" }
       ],
       "yearsValue": "15+ Years",
@@ -3138,12 +3286,94 @@
     "teamPage": {
       "socialLabelTemplate": "{name} social profile",
       "members": [
-        { "name": "Cody Fisher", "role": "Spa Massage", "image": "/images/team-1.webp", "socials": [{ "icon": "FaFacebook", "href": "https://facebook.com/" }, { "icon": "FaInstagram", "href": "https://instagram.com/" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
-        { "name": "Jane William", "role": "Spa Massage", "image": "/images/team-2.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
-        { "name": "Wade Warren", "role": "Spa Massage", "image": "/images/team-3.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
-        { "name": "Olivia Martin", "role": "Beauty Specialist", "image": "/images/team-4.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
-        { "name": "Sophia Anderson", "role": "Wellness Expert", "image": "/images/team-3.webp", "socials": [{ "icon": "FaFacebook", "href": "#" }, { "icon": "FaInstagram", "href": "#" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] },
-        { "name": "Cody Fisher", "role": "Spa Massage", "image": "/images/team-1.webp", "socials": [{ "icon": "FaFacebook", "href": "https://facebook.com/" }, { "icon": "FaInstagram", "href": "https://instagram.com/" }, { "icon": "FaLinkedin", "href": "#" }, { "icon": "FaGithub", "href": "#" }] }
+        {
+          "name": "Cody Fisher",
+          "role": "Spa Massage",
+          "image": "/images/team-1.webp",
+          "socials": [
+            { "icon": "FaFacebook", "href": "https://facebook.com/" },
+            { "icon": "FaInstagram", "href": "https://instagram.com/" },
+            { "icon": "FaLinkedin", "href": "#" },
+            { "icon": "FaGithub", "href": "#" }
+          ]
+        },
+        {
+          "name": "Jane William",
+          "role": "Spa Massage",
+          "image": "/images/team-2.webp",
+          "socials": [
+            { "icon": "FaFacebook", "href": "#" },
+            { "icon": "FaInstagram", "href": "#" },
+            { "icon": "FaLinkedin", "href": "#" },
+            { "icon": "FaGithub", "href": "#" }
+          ]
+        },
+        {
+          "name": "Wade Warren",
+          "role": "Spa Massage",
+          "image": "/images/team-3.webp",
+          "socials": [
+            { "icon": "FaFacebook", "href": "#" },
+            { "icon": "FaInstagram", "href": "#" },
+            { "icon": "FaLinkedin", "href": "#" },
+            { "icon": "FaGithub", "href": "#" }
+          ]
+        },
+        {
+          "name": "Olivia Martin",
+          "role": "Beauty Specialist",
+          "image": "/images/team-4.webp",
+          "socials": [
+            { "icon": "FaFacebook", "href": "#" },
+            { "icon": "FaInstagram", "href": "#" },
+            { "icon": "FaLinkedin", "href": "#" },
+            { "icon": "FaGithub", "href": "#" }
+          ]
+        },
+        {
+          "name": "Sophia Anderson",
+          "role": "Wellness Expert",
+          "image": "/images/team-5.webp",
+          "socials": [
+            { "icon": "FaFacebook", "href": "#" },
+            { "icon": "FaInstagram", "href": "#" },
+            { "icon": "FaLinkedin", "href": "#" },
+            { "icon": "FaGithub", "href": "#" }
+          ]
+        },
+        {
+          "name": "Cody Fisher",
+          "role": "Spa Massage",
+          "image": "/images/team-6.webp",
+          "socials": [
+            { "icon": "FaFacebook", "href": "https://facebook.com/" },
+            { "icon": "FaInstagram", "href": "https://instagram.com/" },
+            { "icon": "FaLinkedin", "href": "#" },
+            { "icon": "FaGithub", "href": "#" }
+          ]
+        },
+        {
+          "name": "Sophia Anderson",
+          "role": "Wellness Expert",
+          "image": "/images/team-7.webp",
+          "socials": [
+            { "icon": "FaFacebook", "href": "#" },
+            { "icon": "FaInstagram", "href": "#" },
+            { "icon": "FaLinkedin", "href": "#" },
+            { "icon": "FaGithub", "href": "#" }
+          ]
+        },
+        {
+          "name": "Cody Fisher",
+          "role": "Spa Massage",
+          "image": "/images/team-8.webp",
+          "socials": [
+            { "icon": "FaFacebook", "href": "https://facebook.com/" },
+            { "icon": "FaInstagram", "href": "https://instagram.com/" },
+            { "icon": "FaLinkedin", "href": "#" },
+            { "icon": "FaGithub", "href": "#" }
+          ]
+        }
       ],
       "detailHref": "/team/team-details",
       "previousPageLabel": "Previous page",
@@ -3151,7 +3381,13 @@
       "pageLabelTemplate": "Page {page}"
     },
     "faqs": {
-      "categories": ["All", "Appointments", "Treatments", "Preparation", "Membership"],
+      "categories": [
+        "All",
+        "Appointments",
+        "Treatments",
+        "Preparation",
+        "Membership"
+      ],
       "allLabel": "All",
       "eyebrow": "Common Questions",
       "title": "Everything You Need to Know",
@@ -3170,13 +3406,48 @@
       "noResultsDescription": "Try clearing your search or selecting a different category.",
       "searchPlaceholder": "Search questions...",
       "items": [
-        { "id": 1, "category": "Appointments", "question": "How far in advance should I book my spa appointment?", "answer": "We recommend booking 1 to 2 weeks in advance, especially for weekend sessions, couples suites, or seasonal packages. Same-day appointments are occasionally available—feel free to call our concierge directly." },
-        { "id": 2, "category": "Preparation", "question": "How early should I arrive before my treatment?", "answer": "Please arrive 15 to 20 minutes prior to your scheduled time. This allows you to check in unhurriedly, enjoy a cup of organic herbal tea in our relaxation lounge, and change into a plush robe." },
-        { "id": 3, "category": "Treatments", "question": "Are your skincare products suitable for sensitive skin?", "answer": "Yes. All of our facials and body rituals use 100% organic, dermatologist-tested botanical formulations free from parabens, sulfates, and synthetic fragrances. Your therapist will also perform a brief skin consultation beforehand." },
-        { "id": 4, "category": "Appointments", "question": "What is your cancellation or rescheduling policy?", "answer": "We kindly ask for at least 24 hours' notice if you need to reschedule or cancel your appointment. Changes made within 24 hours may incur a 50% service fee." },
-        { "id": 5, "category": "Treatments", "question": "Can I customize the pressure or oils during my massage?", "answer": "Absolutely. Every massage is bespoke—you can choose from our curated essential oil blends (lavender, eucalyptus, bergamot, or unscented) and let your therapist know your preferred pressure at any point." },
-        { "id": 6, "category": "Membership", "question": "Do you offer spa memberships or gift cards?", "answer": "Yes! Our Serenity Membership includes monthly signature treatments, priority booking, and 15% off retail skincare. Digital and physical gift cards are also available for any occasion." },
-        { "id": 7, "category": "Preparation", "question": "What should I wear during my spa visit?", "answer": "Come in whatever feels most comfortable. We provide a luxurious robe, slippers, and disposable undergarments for all body treatments. During your session, therapists use professional draping to ensure complete privacy." }
+        {
+          "id": 1,
+          "category": "Appointments",
+          "question": "How far in advance should I book my spa appointment?",
+          "answer": "We recommend booking 1 to 2 weeks in advance, especially for weekend sessions, couples suites, or seasonal packages. Same-day appointments are occasionally available—feel free to call our concierge directly."
+        },
+        {
+          "id": 2,
+          "category": "Preparation",
+          "question": "How early should I arrive before my treatment?",
+          "answer": "Please arrive 15 to 20 minutes prior to your scheduled time. This allows you to check in unhurriedly, enjoy a cup of organic herbal tea in our relaxation lounge, and change into a plush robe."
+        },
+        {
+          "id": 3,
+          "category": "Treatments",
+          "question": "Are your skincare products suitable for sensitive skin?",
+          "answer": "Yes. All of our facials and body rituals use 100% organic, dermatologist-tested botanical formulations free from parabens, sulfates, and synthetic fragrances. Your therapist will also perform a brief skin consultation beforehand."
+        },
+        {
+          "id": 4,
+          "category": "Appointments",
+          "question": "What is your cancellation or rescheduling policy?",
+          "answer": "We kindly ask for at least 24 hours' notice if you need to reschedule or cancel your appointment. Changes made within 24 hours may incur a 50% service fee."
+        },
+        {
+          "id": 5,
+          "category": "Treatments",
+          "question": "Can I customize the pressure or oils during my massage?",
+          "answer": "Absolutely. Every massage is bespoke—you can choose from our curated essential oil blends (lavender, eucalyptus, bergamot, or unscented) and let your therapist know your preferred pressure at any point."
+        },
+        {
+          "id": 6,
+          "category": "Membership",
+          "question": "Do you offer spa memberships or gift cards?",
+          "answer": "Yes! Our Serenity Membership includes monthly signature treatments, priority booking, and 15% off retail skincare. Digital and physical gift cards are also available for any occasion."
+        },
+        {
+          "id": 7,
+          "category": "Preparation",
+          "question": "What should I wear during my spa visit?",
+          "answer": "Come in whatever feels most comfortable. We provide a luxurious robe, slippers, and disposable undergarments for all body treatments. During your session, therapists use professional draping to ensure complete privacy."
+        }
       ]
     },
     "gallery": {
@@ -3190,15 +3461,69 @@
       "previousLabel": "Previous image",
       "nextLabel": "Next image",
       "items": [
-        { "id": 1, "title": "Botanical Signature Facial", "category": "Facials", "image": "/images/facial.webp", "description": "Deeply hydrating botanical therapy for radiant, luminous skin." },
-        { "id": 2, "title": "Warm Stone Relaxation", "category": "Massage", "image": "/images/massage.webp", "description": "Heated volcanic stones melt away tension and restore calm." },
-        { "id": 3, "title": "Organic Body Renewal", "category": "Wellness", "image": "/images/body-treatment.webp", "description": "Mineral-rich exfoliation and nourishing body wrap ritual." },
-        { "id": 4, "title": "Holistic Sanctuary Ritual", "category": "Wellness", "image": "/images/wellness.webp", "description": "A complete mind-and-body journey in tranquil surroundings." },
-        { "id": 5, "title": "Luminous Skin Therapy", "category": "Facials", "image": "/images/skin.webp", "description": "Gentle cellular renewal tailored to your skin's natural glow." },
-        { "id": 6, "title": "Essential Oil Infusion", "category": "Aromatherapy", "image": "/images/aromatherapy.webp", "description": "Pure distilled essences crafted to soothe the senses." },
-        { "id": 7, "title": "Spring Serenity Suite", "category": "Wellness", "image": "/images/blog-1.webp", "description": "Private treatment suite bathed in soft natural light." },
-        { "id": 8, "title": "Calming Herbal Compress", "category": "Aromatherapy", "image": "/images/blog-2.webp", "description": "Steamed herbal pouches infused with lavender and chamomile." },
-        { "id": 9, "title": "VIP Couples Retreat", "category": "Massage", "image": "/images/blog-3.webp", "description": "Side-by-side bespoke massage in an intimate candlelit room." }
+        {
+          "id": 1,
+          "title": "Botanical Signature Facial",
+          "category": "Facials",
+          "image": "/images/facial.webp",
+          "description": "Deeply hydrating botanical therapy for radiant, luminous skin."
+        },
+        {
+          "id": 2,
+          "title": "Warm Stone Relaxation",
+          "category": "Massage",
+          "image": "/images/massage.webp",
+          "description": "Heated volcanic stones melt away tension and restore calm."
+        },
+        {
+          "id": 3,
+          "title": "Organic Body Renewal",
+          "category": "Wellness",
+          "image": "/images/body-treatment.webp",
+          "description": "Mineral-rich exfoliation and nourishing body wrap ritual."
+        },
+        {
+          "id": 4,
+          "title": "Holistic Sanctuary Ritual",
+          "category": "Wellness",
+          "image": "/images/wellness.webp",
+          "description": "A complete mind-and-body journey in tranquil surroundings."
+        },
+        {
+          "id": 5,
+          "title": "Luminous Skin Therapy",
+          "category": "Facials",
+          "image": "/images/skin.webp",
+          "description": "Gentle cellular renewal tailored to your skin's natural glow."
+        },
+        {
+          "id": 6,
+          "title": "Essential Oil Infusion",
+          "category": "Aromatherapy",
+          "image": "/images/aromatherapy.webp",
+          "description": "Pure distilled essences crafted to soothe the senses."
+        },
+        {
+          "id": 7,
+          "title": "Spring Serenity Suite",
+          "category": "Wellness",
+          "image": "/images/blog-1.webp",
+          "description": "Private treatment suite bathed in soft natural light."
+        },
+        {
+          "id": 8,
+          "title": "Calming Herbal Compress",
+          "category": "Aromatherapy",
+          "image": "/images/blog-2.webp",
+          "description": "Steamed herbal pouches infused with lavender and chamomile."
+        },
+        {
+          "id": 9,
+          "title": "VIP Couples Retreat",
+          "category": "Massage",
+          "image": "/images/blog-3.webp",
+          "description": "Side-by-side bespoke massage in an intimate candlelit room."
+        }
       ]
     },
     "contact": {
@@ -3207,10 +3532,30 @@
       "title": "We'd Love to Hear From You",
       "description": "Have a question about our treatments, private events, or gift cards? Reach out to our concierge team and we will respond promptly.",
       "details": [
-        { "icon": "MapPin", "title": "Visit Our Sanctuary", "line1": "742 Evergreen Terrace (or 123 Main St),", "line2": "Springfield, IL (Illinois), 62704, United States" },
-        { "icon": "Phone", "title": "Call Us Directly", "line1": "+1 00000000000", "line2": "" },
-        { "icon": "Mail", "title": "Email Concierge", "line1": "info@XYZ.com", "line2": "" },
-        { "icon": "Clock", "title": "Opening Hours", "line1": "Tue – Sat: 9:00 AM – 8:00 PM", "line2": "Sunday: 10:00 AM – 6:00 PM" }
+        {
+          "icon": "MapPin",
+          "title": "Visit Our Sanctuary",
+          "line1": "742 Evergreen Terrace (or 123 Main St),",
+          "line2": "Springfield, IL (Illinois), 62704, United States"
+        },
+        {
+          "icon": "Phone",
+          "title": "Call Us Directly",
+          "line1": "+1 00000000000",
+          "line2": ""
+        },
+        {
+          "icon": "Mail",
+          "title": "Email Concierge",
+          "line1": "info@XYZ.com",
+          "line2": ""
+        },
+        {
+          "icon": "Clock",
+          "title": "Opening Hours",
+          "line1": "Tue – Sat: 9:00 AM – 8:00 PM",
+          "line2": "Sunday: 10:00 AM – 6:00 PM"
+        }
       ],
       "formEyebrow": "Send a Message",
       "formTitle": "Connect With Our Concierge",
@@ -3232,14 +3577,79 @@
       "sendLabel": "Send Message"
     },
     "testimonials": [
-      { "name": "Sophia Laurent", "role": "Bridal Spa Guest", "treatment": "Signature Botanical Facial", "rating": 5, "image": "/images/team-2.webp", "quote": "From the moment I stepped into the candlelit lounge, every worry melted away. My skin has never looked more luminous, and the therapists are truly gifted." },
-      { "name": "Elena Rostova", "role": "Monthly Member", "treatment": "Hot Volcanic Stone Ritual", "rating": 5, "image": "/images/team-4.webp", "quote": "The warm stone massage paired with organic lavender oils is pure magic. It is my favorite sanctuary in the city to reset my mind and body." },
-      { "name": "Marcus Vance", "role": "Wellness Retreat Guest", "treatment": "Deep Tissue & Aromatherapy", "rating": 5, "image": "/images/team-1.webp", "quote": "Unmatched attention to detail. Cody listened carefully to my shoulder tension and tailored the entire 90-minute session. I walked out feeling brand new." },
-      { "name": "claire Beaumont", "role": "VIP Sanctuary Guest", "treatment": "Holistic Body Renewal", "rating": 5, "image": "/images/team-3.webp", "quote": "The mineral body wrap and herbal tea ceremony afterward felt like a mini vacation. Calm, unhurried, and genuinely luxurious." },
-      { "name": "Aria Patel", "role": "Skincare Enthusiast", "treatment": "Luminous Skin Therapy", "rating": 5, "image": "/images/blog-2.webp", "quote": "Every product smells heavenly and feels gentle on sensitive skin. My complexion stayed hydrated and glowing for weeks after my visit." },
-      { "name": "Julian Mercer", "role": "Couples Retreat Guest", "treatment": "VIP Couples Massage", "rating": 5, "image": "/images/blog-3.webp", "quote": "Booked the couples suite for our anniversary and it exceeded every expectation. Tranquil music, warm ambiance, and world-class therapists." }
-    ]
-    ,
+      {
+        "name": "Sophia Laurent",
+        "role": "Bridal Spa Guest",
+        "treatment": "Signature Botanical Facial",
+        "rating": 5,
+        "image": "/images/team-2.webp",
+        "quote": "From the moment I stepped into the candlelit lounge, every worry melted away. My skin has never looked more luminous, and the therapists are truly gifted."
+      },
+      {
+        "name": "Elena Rostova",
+        "role": "Monthly Member",
+        "treatment": "Hot Volcanic Stone Ritual",
+        "rating": 5,
+        "image": "/images/team-4.webp",
+        "quote": "The warm stone massage paired with organic lavender oils is pure magic. It is my favorite sanctuary in the city to reset my mind and body."
+      },
+      {
+        "name": "Marcus Vance",
+        "role": "Wellness Retreat Guest",
+        "treatment": "Deep Tissue & Aromatherapy",
+        "rating": 5,
+        "image": "/images/team-1.webp",
+        "quote": "Unmatched attention to detail. Cody listened carefully to my shoulder tension and tailored the entire 90-minute session. I walked out feeling brand new."
+      },
+      {
+        "name": "claire Beaumont",
+        "role": "VIP Sanctuary Guest",
+        "treatment": "Holistic Body Renewal",
+        "rating": 5,
+        "image": "/images/team-3.webp",
+        "quote": "The mineral body wrap and herbal tea ceremony afterward felt like a mini vacation. Calm, unhurried, and genuinely luxurious."
+      },
+      {
+        "name": "Aria Patel",
+        "role": "Skincare Enthusiast",
+        "treatment": "Luminous Skin Therapy",
+        "rating": 5,
+        "image": "/images/blog-2.webp",
+        "quote": "Every product smells heavenly and feels gentle on sensitive skin. My complexion stayed hydrated and glowing for weeks after my visit."
+      },
+      {
+        "name": "Julian Mercer",
+        "role": "Couples Retreat Guest",
+        "treatment": "VIP Couples Massage",
+        "rating": 5,
+        "image": "/images/blog-3.webp",
+        "quote": "Booked the couples suite for our anniversary and it exceeded every expectation. Tranquil music, warm ambiance, and world-class therapists."
+      },
+      {
+        "name": "Isabella Rose",
+        "role": "Luxury Spa Member",
+        "treatment": "Rose Petal Rejuvenation Facial",
+        "rating": 5,
+        "image": "/images/team-5.webp",
+        "quote": "An absolutely beautiful experience from start to finish. The facial was incredibly relaxing, and my skin felt soft, refreshed, and radiant. I cannot wait to return."
+      },
+      {
+        "name": "Oliver Bennett",
+        "role": "Wellness Therapy Guest",
+        "treatment": "Swedish Relaxation Massage",
+        "rating": 5,
+        "image": "/images/team-6.webp",
+        "quote": "The atmosphere is peaceful, the staff is welcoming, and the massage was exceptional. It was exactly the relaxing escape I needed after a busy week."
+      },
+      {
+        "name": "Charlotte Hayes",
+        "role": "Premium Beauty Guest",
+        "treatment": "Luxury Hydrating Body Ritual",
+        "rating": 5,
+        "image": "/images/team-7.webp",
+        "quote": "Every little detail felt thoughtfully designed. From the soothing ambiance to the personalized treatment, the entire experience was elegant, refreshing, and unforgettable."
+      }
+    ],
     "testimonialControls": {
       "previousFeaturedLabel": "Previous featured review",
       "nextFeaturedLabel": "Next featured review",

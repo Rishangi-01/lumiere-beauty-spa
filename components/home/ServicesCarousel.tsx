@@ -75,7 +75,7 @@ export default function ServicesCarousel({
                 duration: 0.6,
                 delay: index * 0.08,
               }}
-              className="group relative h-full overflow-hidden rounded-[17px] bg-[#f4ebde] shadow-[0_5px_22px_rgba(93,70,39,0.045)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_18px_35px_rgba(93,70,39,0.13)]"
+              className="group relative lg:min-h-[338px] h-full overflow-hidden rounded-[17px] bg-[#f4ebde] shadow-[0_5px_22px_rgba(93,70,39,0.045)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_18px_35px_rgba(93,70,39,0.13)]"
             >
               <Link
                 href={service.href}
