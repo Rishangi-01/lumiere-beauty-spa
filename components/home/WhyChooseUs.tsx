@@ -31,7 +31,7 @@ export default function WhyChooseUs() {
       
       <div className="pointer-events-none absolute left-0 top-0 -z-10 h-64 w-64 rounded-full bg-[#d9c39d]/15 blur-[100px]" />
 
-      <div className="relative mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-10 xl:px-12">
+      <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[0.95fr_1.5fr] lg:gap-8 xl:grid-cols-[0.95fr_1.65fr]">
 

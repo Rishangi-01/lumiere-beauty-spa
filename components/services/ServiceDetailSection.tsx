@@ -69,9 +69,9 @@ export default function ServiceDetailSection() {
   return (
     <section
       id="stone-spa"
-      className="relative overflow-visible bg-[#faf6ed] py-14 sm:py-16 lg:py-20"
+      className="relative overflow-visible bg-[#faf6ed] py-8 sm:py-12 lg:py-12"
     >
-      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-12 xl:grid-cols-[320px_minmax(0,1fr)] xl:gap-14">
 

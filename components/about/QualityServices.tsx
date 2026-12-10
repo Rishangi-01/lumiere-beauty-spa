@@ -34,7 +34,7 @@ const cardVariants = {
 
 export default function QualityServices() {
   return (
-    <section className="relative isolate overflow-hidden bg-[#faf6ed] py-12 sm:py-16 lg:py-16 w-full">
+    <section className="relative isolate overflow-hidden bg-[#faf6ed] py-8 sm:py-12 lg:py-12 w-full">
 
       
       <div className="pointer-events-none absolute left-0 top-0 z-20 h-[55px] w-full">
@@ -93,7 +93,7 @@ export default function QualityServices() {
         />
       </motion.div>
 
-      <div className="relative z-10 mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-14">
+      <div className="relative z-10 mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
         {/* SECTION HEADING */}
         <motion.div

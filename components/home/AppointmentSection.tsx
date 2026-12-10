@@ -46,7 +46,7 @@ export default function AppointmentSection() {
   return (
     <section
       id="appointment"
-      className="relative isolate overflow-hidden bg-[#f7f3eb] py-12 sm:py-16 lg:min-h-[620px] lg:py-0 w-full"
+      className="relative isolate overflow-hidden bg-[#f7f3eb] lg:min-h-[620px] py-8 sm:py-12 lg:py-12 w-full"
     >
       {/* BACKGROUND IMAGE */}
       <div className="absolute inset-0 -z-20">
@@ -61,7 +61,7 @@ export default function AppointmentSection() {
       {/* Soft Background Overlay */}
       <div className="absolute inset-0 -z-10 bg-white/10" />
 
-      <div className="mx-auto flex min-h-full max-w-[1600px] items-center justify-end px-4 sm:px-8 lg:min-h-[620px] lg:px-[8%]">
+      <div className="mx-auto flex min-h-full max-w-[1600px] items-center justify-end lg:min-h-[620px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
         
         <motion.div

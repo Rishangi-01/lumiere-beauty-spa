@@ -87,8 +87,8 @@ export default function BlogDetailsSec() {
   const [comments, setComments] = useState(initialComments);
 
   return (
-    <section className="relative overflow-x-clip bg-[#faf7f0] py-12 sm:py-16 lg:py-20 w-full">
-      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-16">
+    <section className="relative overflow-x-clip bg-[#faf7f0] py-8 sm:py-12 lg:py-12 w-full">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
 
           <motion.article

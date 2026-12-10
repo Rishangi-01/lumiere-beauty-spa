@@ -23,7 +23,7 @@ export default function AboutSection() {
       
       <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#d9c39d]/10 blur-[100px]" />
 
-      <div className="relative mx-auto grid max-w-[1500px] grid-cols-1 items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10 lg:px-12 xl:gap-14 xl:px-16">
+      <div className="relative mx-auto grid max-w-[1600px] grid-cols-1 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10 xl:gap-14 px-5 sm:px-8 lg:px-12 xl:px-12">
 
         
         <motion.div

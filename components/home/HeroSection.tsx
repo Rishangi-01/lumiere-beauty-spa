@@ -40,7 +40,7 @@ export default function HeroSection() {
         </div>
 
         
-        <div className="relative z-10 mx-auto flex min-h-[650px] max-w-[1440px] items-center px-6 py-20 sm:px-10 lg:min-h-[690px] lg:px-16 xl:px-20">
+        <div className="relative z-10 mx-auto flex min-h-[650px] max-w-[1440px] items-center py-20 lg:min-h-[690px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
           <div className="w-full max-w-[580px]">
 

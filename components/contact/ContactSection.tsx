@@ -46,7 +46,7 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="relative isolate overflow-hidden bg-[#f7f3eb] py-14 sm:py-20 lg:py-24 w-full"
+      className="relative isolate overflow-hidden bg-[#f7f3eb] py-8 sm:py-12 lg:py-12 w-full"
     >
       {/* Background Image */}
       <div className="absolute inset-0 -z-20">
@@ -61,7 +61,7 @@ export default function ContactSection() {
       {/* Soft Background Overlay */}
       <div className="absolute inset-0 -z-10 bg-[#faf7f0]/65 backdrop-blur-[2px]" />
 
-      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-16">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Contact Info Cards */}
           <motion.div

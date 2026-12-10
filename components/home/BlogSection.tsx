@@ -15,17 +15,17 @@ import { spaContentData } from "@/data";
 
 export default function BlogSection() {
   const content = spaContentData.home.blog;
-  const blogs = content.posts;
+  const blogs = content.posts.slice(0, 3);
   return (
     <section
       id="blog"
-      className="relative overflow-hidden bg-[#faf7f0] py-16 sm:py-20 lg:py-24"
+      className="relative overflow-hidden bg-[#faf7f0] py-8 sm:py-12 lg:py-12"
     >
        
       <div className="pointer-events-none absolute -left-20 top-10 h-64 w-64 rounded-full border border-[#d8b7a5]/20" />
       <div className="pointer-events-none absolute -left-16 top-16 h-52 w-52 rounded-full border border-[#d8b7a5]/20" />
 
-      <div className="relative mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12 xl:px-16">
+      <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
         
         <motion.div

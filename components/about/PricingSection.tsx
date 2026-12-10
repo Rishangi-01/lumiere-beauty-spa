@@ -93,14 +93,14 @@ export default function PricingSection() {
   return (
     <section
       id="pricing"
-      className="relative overflow-hidden bg-[#faf6ed] py-16 sm:py-20 lg:py-24 w-full"
+      className="relative overflow-hidden bg-[#faf6ed] py-8 sm:py-12 lg:py-12 w-full"
     >
       {/* BACKGROUND DECORATIVE GLOW */}
       <div className="pointer-events-none absolute -left-40 top-1/3 h-80 w-80 rounded-full bg-[#d0ad76]/10 blur-[110px]" />
 
       <div className="pointer-events-none absolute -right-40 bottom-0 h-80 w-80 rounded-full bg-[#bb9356]/10 blur-[110px]" />
 
-      <div className="relative mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-14">
+      <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
         {/* SECTION HEADER */}
         <motion.div

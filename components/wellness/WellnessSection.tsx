@@ -17,12 +17,12 @@ export default function WellnessSection() {
   return (
     <section
       id="wellness"
-      className="relative isolate w-full overflow-hidden bg-[#f8f5ee] py-16 sm:py-20 lg:py-24"
+      className="relative isolate w-full overflow-hidden bg-[#f8f5ee] py-8 sm:py-12 lg:py-12"
     >
       <div className="pointer-events-none absolute -right-36 top-10 -z-10 h-96 w-96 rounded-full bg-[#d8c6a5]/20 blur-[100px]" />
       <div className="pointer-events-none absolute -bottom-48 -left-32 -z-10 h-96 w-96 rounded-full bg-[#e8d9bf]/30 blur-[100px]" />
 
-      <div className="mx-auto grid max-w-[1320px] grid-cols-1 items-center gap-14 px-5 sm:px-8 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16 lg:px-12 xl:gap-24">
+      <div className="mx-auto grid max-w-[1600px] grid-cols-1 items-center gap-14 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16 px-5 sm:px-8 lg:px-12 xl:px-12 xl:gap-24">
         <motion.div
           initial={{ opacity: 0, x: -30 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -109,14 +109,6 @@ export default function WellnessSection() {
               className="object-cover transition-transform duration-1000 ease-out hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#251b12]/50 via-transparent to-transparent" />
-            <div className="absolute bottom-7 left-7 text-white sm:bottom-9 sm:left-9">
-              <span className="text-[9px] font-semibold uppercase tracking-[2px] text-[#ead8b8]">
-                {content.captionEyebrow}
-              </span>
-              <p className="mt-2 font-serif text-[25px] sm:text-[30px]">
-                {content.caption}
-              </p>
-            </div>
           </motion.div>
 
           <motion.div
@@ -125,7 +117,7 @@ export default function WellnessSection() {
             viewport={{ once: true }}
             transition={{ duration: 0.65, delay: 0.4 }}
             whileHover={{ y: -6, rotate: -1 }}
-            className="absolute bottom-0 left-0 h-[125px] w-[43%] overflow-hidden rounded-[18px] border-[5px] border-[#f8f5ee] shadow-[0_12px_32px_rgba(49,37,23,0.18)] sm:h-[165px] sm:rounded-[22px] sm:border-[7px]"
+            className="absolute bottom-0 left-0 h-[125px] w-[43%] bg-[#a78653] overflow-hidden rounded-[18px] border-[5px] border-[#f8f5ee] shadow-[0_12px_32px_rgba(49,37,23,0.18)] sm:h-[165px] sm:rounded-[22px] sm:border-[7px]"
           >
             <Image
               src={content.secondaryImage}

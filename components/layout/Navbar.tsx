@@ -43,7 +43,7 @@ export default function Navbar() {
       transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
       className="absolute top-0 left-0 z-50 w-full bg-[#f8f3eb]/95 backdrop-blur-md"
     >
-      <div className="mx-auto flex h-[82px] max-w-[1600px] items-center justify-between px-5 sm:px-8 lg:px-16 xl:px-20">
+      <div className="mx-auto flex h-[82px] max-w-[1600px] items-center justify-between px-5 sm:px-8 lg:px-12 xl:px-12">
 
         {/* LOGO */}
         <Link

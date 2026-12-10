@@ -22,8 +22,8 @@ export default function WhyChooseUsSec() {
   const content = spaContentData.whyChooseUs;
 
   return (
-    <section className="relative overflow-hidden bg-[#faf7f0] py-12 sm:py-16 lg:py-20 w-full">
-      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-16">
+    <section className="relative overflow-hidden bg-[#faf7f0] py-8 sm:py-12 lg:py-12 w-full">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-12">
 
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
 
