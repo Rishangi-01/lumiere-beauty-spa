@@ -60,7 +60,7 @@ export default function Footer() {
       <div className="pointer-events-none absolute -right-32 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#bd9860]/10 blur-[130px]" />
 
       <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-12 xl:px-16">
-        <div className="grid grid-cols-1 gap-10 py-14 sm:grid-cols-2 sm:gap-12 lg:grid-cols-[1.35fr_0.8fr_1fr_1.15fr] lg:gap-10 lg:py-16">
+        <div className="grid grid-cols-1 gap-10 pt-14 sm:grid-cols-2 sm:gap-12 lg:grid-cols-[1.35fr_0.8fr_1fr_1.15fr] lg:gap-10 lg:pt-16">
           <motion.div
             variants={fadeUp}
             initial="hidden"
