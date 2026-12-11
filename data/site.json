@@ -2496,8 +2496,9 @@
             { "name": "Testimonials", "href": "/testimonials" },
             { "name": "FAQs", "href": "/faqs" },
             { "name": "Get A Quote", "href": "/get-a-quote" },
-            { "name": "Cancellation Policy", "href": "/cancellation-policy" },
             { "name": "Career", "href": "/career" },
+            { "name": "Privacy Policy", "href": "/privacy-policy" },
+            { "name": "Terms & Condition", "href": "/terms-and-condition" },
             { "name": "Why Choose Us", "href": "/why-choose-us" }
           ]
         }

@@ -103,8 +103,7 @@ export default function TeamDetailsSec() {
                 {/* Social Bar */}
                 <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between rounded-2xl bg-[#29231f]/80 px-5 py-3.5 text-white backdrop-blur-md">
                   <div className="flex items-center gap-1.5 text-[12px] text-[#e6dfd5]">
-                    <Star size={14} className="fill-[#ad8954] text-[#ad8954]" />
-                    <span>4.9 (180+ Reviews)</span>
+                    <span>Cody Fisher</span>
                   </div>
                   <div className="flex items-center gap-3">
                     {[
@@ -175,11 +174,6 @@ export default function TeamDetailsSec() {
                   value: "+1 (555) 234-8910",
                 },
                 {
-                  icon: Clock,
-                  label: "Availability",
-                  value: "Tue – Sun, 9:00 AM – 7:00 PM",
-                },
-                {
                   icon: MapPin,
                   label: "Sanctuary Suite",
                   value: "Serenity Wing, Room 04",
@@ -209,7 +203,7 @@ export default function TeamDetailsSec() {
 
             <div className="mt-8">
               <a
-                href="#book-therapist"
+                href="/contact"
                 className="inline-flex items-center gap-2.5 rounded-full bg-[#ad8954] px-8 py-3.5 text-[12px] font-semibold uppercase tracking-[1.5px] text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#957343] hover:shadow-lg"
               >
                 <Sparkles size={15} />
@@ -219,45 +213,10 @@ export default function TeamDetailsSec() {
           </motion.div>
         </div>
 
-        {/* Skills & Certifications */}
-        <div className="mt-16 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
-          {/* Skills Progress */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="rounded-[20px] border border-[#eae5dd] bg-white p-7 shadow-sm sm:p-9 lg:col-span-6"
-          >
-            <span className="text-[11px] font-semibold uppercase tracking-[2px] text-[#ad8954]">
-              Expertise
-            </span>
-            <h2 className="mt-1.5 font-serif text-[26px] font-semibold text-[#29231f]">
-              Therapeutic Specialties
-            </h2>
+      
+        <div className="mt-16 grid grid-cols-1 gap-10 lg:grid-cols-1 lg:gap-12">
 
-            <div className="mt-6 space-y-5">
-              {skills.map((skill, index) => (
-                <div key={index}>
-                  <div className="flex items-center justify-between text-[13.5px] font-medium text-[#29231f]">
-                    <span>{skill.name}</span>
-                    <span className="text-[#ad8954]">{skill.level}%</span>
-                  </div>
-                  <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-[#f4ebde]">
-                    <motion.div
-                      initial={{ width: 0 }}
-                      whileInView={{ width: `${skill.level}%` }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 0.9, delay: index * 0.1 }}
-                      className="h-full rounded-full bg-gradient-to-r from-[#ad8954] to-[#c9a66b]"
-                    />
-                  </div>
-                </div>
-              ))}
-            </div>
-          </motion.div>
-
-          {/* Certifications */}
+     
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -300,124 +259,6 @@ export default function TeamDetailsSec() {
             </div>
           </motion.div>
         </div>
-
-        {/* Book Consultation Form */}
-        <motion.div
-          id="book-therapist"
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.65 }}
-          className="mt-14 rounded-[24px] border border-[#eae5dd] bg-[#f4ebde]/70 p-7 sm:p-10 lg:p-12"
-        >
-          <div className="mx-auto max-w-3xl text-center">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[2px] text-[#ad8954]">
-              <Calendar size={14} />
-              Private Appointment
-            </span>
-            <h2 className="mt-2 font-serif text-[28px] font-semibold text-[#29231f] sm:text-[34px]">
-              Schedule a Session With Cody
-            </h2>
-            <p className="mt-2 text-[14px] text-[#766c60]">
-              Select your preferred treatment and date, and our concierge will
-              confirm your reservation shortly.
-            </p>
-          </div>
-
-          {booked ? (
-            <div className="mx-auto mt-8 max-w-xl rounded-2xl border border-[#ad8954]/40 bg-white p-6 text-center shadow-sm">
-              <CheckCircle2
-                size={36}
-                className="mx-auto text-[#ad8954]"
-              />
-              <h3 className="mt-3 font-serif text-[22px] font-semibold text-[#29231f]">
-                Request Received!
-              </h3>
-              <p className="mt-1.5 text-[13.5px] text-[#6d655d]">
-                Thank you for booking with Cody Fisher. Our spa concierge will
-                reach out to confirm your exact time slot.
-              </p>
-              <button
-                type="button"
-                onClick={() => setBooked(false)}
-                className="mt-5 rounded-full border border-[#ad8954] px-6 py-2 text-[12px] font-semibold text-[#ad8954] transition-colors hover:bg-[#ad8954] hover:text-white"
-              >
-                Book Another Session
-              </button>
-            </div>
-          ) : (
-            <form
-              onSubmit={handleSubmit}
-              className="mx-auto mt-8 max-w-3xl space-y-4"
-            >
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <input
-                  type="text"
-                  required
-                  placeholder="Your Full Name *"
-                  value={formData.name}
-                  onChange={(e) =>
-                    setFormData({ ...formData, name: e.target.value })
-                  }
-                  className="w-full rounded-xl border border-[#dfd5c7] bg-white px-4 py-3 text-[13.5px] text-[#29231f] outline-none transition-colors focus:border-[#ad8954]"
-                />
-                <input
-                  type="email"
-                  required
-                  placeholder="Your Email Address *"
-                  value={formData.email}
-                  onChange={(e) =>
-                    setFormData({ ...formData, email: e.target.value })
-                  }
-                  className="w-full rounded-xl border border-[#dfd5c7] bg-white px-4 py-3 text-[13.5px] text-[#29231f] outline-none transition-colors focus:border-[#ad8954]"
-                />
-              </div>
-
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <select
-                  value={formData.service}
-                  onChange={(e) =>
-                    setFormData({ ...formData, service: e.target.value })
-                  }
-                  className="w-full rounded-xl border border-[#dfd5c7] bg-white px-4 py-3 text-[13.5px] text-[#29231f] outline-none transition-colors focus:border-[#ad8954]"
-                >
-                  <option>Signature Deep Tissue Massage</option>
-                  <option>Hot Volcanic Stone Ritual</option>
-                  <option>Aromatherapy Relaxation Session</option>
-                  <option>Holistic Lymphatic Drainage</option>
-                </select>
-                <input
-                  type="date"
-                  value={formData.date}
-                  onChange={(e) =>
-                    setFormData({ ...formData, date: e.target.value })
-                  }
-                  className="w-full rounded-xl border border-[#dfd5c7] bg-white px-4 py-3 text-[13.5px] text-[#29231f] outline-none transition-colors focus:border-[#ad8954]"
-                />
-              </div>
-
-              <textarea
-                rows={3}
-                placeholder="Any specific preferences or focus areas..."
-                value={formData.notes}
-                onChange={(e) =>
-                  setFormData({ ...formData, notes: e.target.value })
-                }
-                className="w-full rounded-xl border border-[#dfd5c7] bg-white px-4 py-3 text-[13.5px] text-[#29231f] outline-none transition-colors focus:border-[#ad8954]"
-              />
-
-              <div className="pt-2 text-center">
-                <button
-                  type="submit"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#ad8954] px-8 py-3.5 text-[12px] font-semibold uppercase tracking-[1.5px] text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#957343] hover:shadow-lg"
-                >
-                  Confirm Appointment
-                  <Send size={14} />
-                </button>
-              </div>
-            </form>
-          )}
-        </motion.div>
       </div>
     </section>
   );

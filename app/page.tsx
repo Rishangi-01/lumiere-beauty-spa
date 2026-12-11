@@ -4,7 +4,6 @@ import ServicesSection from "@/components/home/ServicesSection";
 import AboutSection from "@/components/home/AboutSection";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import TeamSection from "@/components/home/TeamSection";
-import AppointmentSection from "@/components/home/AppointmentSection";
 import BlogSection from "@/components/home/BlogSection";
 
 export default function Home() {
@@ -15,7 +14,6 @@ export default function Home() {
       <ServicesSection />
       <WhyChooseUs />
       <TeamSection />
-      <AppointmentSection />
       <BlogSection />
     </div>
   );

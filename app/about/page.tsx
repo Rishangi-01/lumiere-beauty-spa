@@ -1,6 +1,5 @@
 import AboutHero from "@/components/about/AboutHero";
 import AboutSection from "@/components/about/AboutSection";
-import PricingSection from "@/components/about/PricingSection";
 import QualityServices from "@/components/about/QualityServices";
 
 
@@ -10,7 +9,6 @@ export default function About() {
       <AboutHero />
       <AboutSection />
       <QualityServices />
-      <PricingSection />
     </div>
   );
 }

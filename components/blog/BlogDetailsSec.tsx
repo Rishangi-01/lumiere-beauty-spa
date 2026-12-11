@@ -122,26 +122,6 @@ export default function BlogDetailsSec() {
             </div>
 
 
-            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 border-b border-[#eae5dd] pb-5 text-[12px] text-[#817970]">
-              <span className="inline-flex items-center gap-2 transition-colors hover:text-[#ad8954]">
-                <User size={14} className="text-[#ad8954]" />
-                By <strong className="font-medium text-[#29231f]">Ismail</strong>
-              </span>
-              <span className="inline-flex items-center gap-2 transition-colors hover:text-[#ad8954]">
-                <FolderOpen size={14} className="text-[#ad8954]" />
-                Holistic Wellness
-              </span>
-              <span className="inline-flex items-center gap-2">
-                <Clock size={14} className="text-[#ad8954]" />
-                5 Min Read
-              </span>
-              <span className="inline-flex items-center gap-2">
-                <MessageCircle size={14} className="text-[#ad8954]" />
-                {comments.length} Comments
-              </span>
-            </div>
-
-
             <h1 className="mt-6 font-serif text-[28px] font-semibold leading-[1.3] tracking-[-0.4px] text-[#29231f] sm:text-[34px] lg:text-[40px]">
               Spring is in the Air and So Are These Amazing Spa Offers
             </h1>
@@ -212,118 +192,10 @@ export default function BlogDetailsSec() {
                 </li>
               ))}
             </ul>
-
-
-            <div className="my-9 grid grid-cols-1 gap-5 sm:grid-cols-2">
-              <div className="group relative h-[220px] overflow-hidden rounded-[14px] bg-[#eee7dd] sm:h-[250px]">
-                <Image
-                  src="/images/blog-2.webp"
-                  alt="Luxury aromatherapy treatment"
-                  fill
-                  sizes="(max-width: 640px) 100vw, 33vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
-                />
-              </div>
-              <div className="group relative h-[220px] overflow-hidden rounded-[14px] bg-[#eee7dd] sm:h-[250px]">
-                <Image
-                  src="/images/blog-3.webp"
-                  alt="VIP spa massage ritual"
-                  fill
-                  sizes="(max-width: 640px) 100vw, 33vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
-                />
-              </div>
-            </div>
-
-
-            <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-y border-[#eae5dd] py-5">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 text-[12px] font-semibold uppercase tracking-wider text-[#29231f]">
-                  <Tag size={14} className="text-[#ad8954]" />
-                  Tags:
-                </span>
-                {["Wellness", "Luxury Spa", "Spring Offers"].map((tag, index) => (
-                  <span
-                    key={index}
-                    className="cursor-pointer rounded-full border border-[#dfd5c7] bg-white px-3.5 py-1 text-[12px] text-[#6d655d] transition-all duration-300 hover:border-[#ad8954] hover:bg-[#ad8954] hover:text-white"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-
-            <div className="mt-8 flex flex-col items-start gap-5 rounded-[16px] border border-[#eae5dd] bg-[#f4ebde]/70 p-6 sm:flex-row sm:items-center">
-              <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border-2 border-[#ad8954]">
-                <Image
-                  src="/images/blog-1.webp"
-                  alt="Ismail"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div>
-                <span className="text-[11px] font-semibold uppercase tracking-[1.5px] text-[#ad8954]">
-                  Written By
-                </span>
-                <h3 className="mt-0.5 font-serif text-[20px] font-semibold text-[#29231f]">
-                  Ismail — Lead Wellness Editor
-                </h3>
-                <p className="mt-1.5 text-[13.5px] leading-[1.7] text-[#766c60]">
-                  Passionate about holistic skincare, botanical aromatherapy,
-                  and mindful living. Sharing curated rituals to help you feel
-                  restored every day.
-                </p>
-              </div>
-            </div>
           </motion.article>
 
 
           <aside className="space-y-8 lg:col-span-4 lg:sticky lg:top-24 lg:self-start">
-
-            <div className="rounded-[18px] border border-[#eae5dd] bg-white p-6 shadow-sm">
-              <h3 className="font-serif text-[20px] font-semibold text-[#29231f]">
-                Search Articles
-              </h3>
-              <div className="relative mt-4">
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search wellness topics..."
-                  className="w-full rounded-full border border-[#dfd5c7] bg-[#faf7f0] py-2.5 pl-4 pr-11 text-[13px] text-[#29231f] outline-none transition-colors focus:border-[#ad8954]"
-                />
-                <Search
-                  size={16}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 text-[#ad8954]"
-                />
-              </div>
-            </div>
-
-
-            <div className="rounded-[18px] border border-[#eae5dd] bg-white p-6 shadow-sm">
-              <h3 className="font-serif text-[20px] font-semibold text-[#29231f]">
-                Categories
-              </h3>
-              <ul className="mt-4 divide-y divide-[#f0ebe3]">
-                {categories.map((cat, index) => (
-                  <li key={index}>
-                    <Link
-                      href="/blog"
-                      className="group flex items-center justify-between py-3 text-[13.5px] text-[#6d655d] transition-colors hover:text-[#ad8954]"
-                    >
-                      <span className="transition-transform duration-300 group-hover:translate-x-1.5">
-                        {cat.name}
-                      </span>
-                      <span className="rounded-full bg-[#faf7f0] px-2.5 py-0.5 text-[11px] font-medium text-[#ad8954] transition-colors group-hover:bg-[#ad8954] group-hover:text-white">
-                        {cat.count}
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
 
 
             <div className="rounded-[18px] border border-[#eae5dd] bg-white p-6 shadow-sm">
@@ -359,24 +231,6 @@ export default function BlogDetailsSec() {
             </div>
 
 
-            <div className="rounded-[18px] border border-[#eae5dd] bg-white p-6 shadow-sm">
-              <h3 className="font-serif text-[20px] font-semibold text-[#29231f]">
-                Popular Tags
-              </h3>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {tags.map((tag, index) => (
-                  <Link
-                    key={index}
-                    href="/blog"
-                    className="rounded-full border border-[#dfd5c7] bg-[#faf7f0] px-3.5 py-1.5 text-[12px] text-[#6d655d] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#ad8954] hover:bg-[#ad8954] hover:text-white"
-                  >
-                    {tag}
-                  </Link>
-                ))}
-              </div>
-            </div>
-
-
             <div className="relative overflow-hidden rounded-[18px] bg-[#29231f] p-7 text-white shadow-lg">
               <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-[#ad8954]/20 blur-2xl" />
               <Sparkles size={26} className="text-[#ad8954]" />
@@ -388,10 +242,10 @@ export default function BlogDetailsSec() {
                 ritual with our therapists today.
               </p>
               <Link
-                href="/services"
+                href="/contact"
                 className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#ad8954] px-6 py-2.5 text-[11px] font-semibold uppercase tracking-[1.4px] text-white transition-all duration-300 hover:bg-[#957343]"
               >
-                Explore Services
+                Contact US
                 <ArrowRight size={14} />
               </Link>
             </div>

@@ -45,7 +45,7 @@ export default function Navbar() {
     >
       <div className="mx-auto flex h-[82px] max-w-[1600px] items-center justify-between px-5 sm:px-8 lg:px-12 xl:px-12">
 
-        {/* LOGO */}
+        
         <Link
           href="/"
           className="relative z-50 flex shrink-0 items-center"
@@ -61,7 +61,7 @@ export default function Navbar() {
           />
         </Link>
 
-        {/* DESKTOP NAVIGATION */}
+
         <nav aria-label={navigation.ariaLabel} className="hidden items-center gap-7 xl:flex">
           {navLinks.map((link, index) => {
             const active = isLinkActive(link);
@@ -100,7 +100,7 @@ export default function Navbar() {
                 />
               </Link>
 
-              {/* DROPDOWN */}
+              
               <AnimatePresence>
                 {link.dropdown && activeDropdown === link.name && (
                   <motion.div
@@ -136,10 +136,10 @@ export default function Navbar() {
           })}
         </nav>
 
-        {/* RIGHT ACTIONS */}
+        
         <div className="hidden items-center gap-6 xl:flex">
 
-          {/* CONTACT BUTTON */}
+        
           <Link
             href={navigation.contactHref}
             aria-current={isRouteActive(navigation.contactHref) ? "page" : undefined}
@@ -157,7 +157,7 @@ export default function Navbar() {
           </Link>
         </div>
 
-        {/* MOBILE ACTIONS */}
+        
         <div className="flex items-center gap-3 xl:hidden">
 
           <button
@@ -175,7 +175,7 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* MOBILE MENU */}
+      
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
@@ -272,7 +272,7 @@ export default function Navbar() {
                 );
               })}
 
-              {/* MOBILE CONTACT BUTTON */}
+      
               <motion.div
                 initial={{ opacity: 0, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}

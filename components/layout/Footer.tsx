@@ -241,24 +241,6 @@ export default function Footer() {
                   </a>
                 </div>
               </div>
-
-              <div className="group flex items-start gap-4">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#bd9860]/40 text-[#d0aa76] transition-all duration-300 group-hover:bg-[#bd9860] group-hover:text-black">
-                  <Clock size={16} />
-                </div>
-
-                <div>
-                  <h4 className="mb-1 text-[12px] font-semibold text-black">
-                    {content.hoursTitle}
-                  </h4>
-
-                  <p className="text-[12px] leading-[1.8] text-black/60">
-                    {content.hoursLines[0]}
-                    <br />
-                    {content.hoursLines[1]}
-                  </p>
-                </div>
-              </div>
             </div>
           </motion.div>
         </div>
