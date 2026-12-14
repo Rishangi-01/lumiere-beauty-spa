@@ -41,7 +41,7 @@ function PricingItem({
   return (
     <motion.div
       variants={itemVariants}
-      className="group relative flex min-w-0 items-center gap-3 border-b border-[#e9e2d8]/70 py-4 transition-all duration-500 hover:border-[#bb9356]/50 sm:gap-3.5 sm:py-5 lg:border-b-0 lg:py-4"
+      className="group relative flex min-w-0 items-center gap-3 border-b border-[#e9e2d8]/70 py-4 transition-all duration-500 hover:border-[#bb9356]/50 sm:gap-3.5 sm:py-5 lg:border-b-0 lg:py-4 w-full"
     >
       {/* IMAGE */}
       <div className="relative h-[62px] w-[62px] shrink-0 overflow-hidden rounded-[9px] bg-[#eee5d8] sm:h-[67px] sm:w-[67px]">

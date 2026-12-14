@@ -19,7 +19,7 @@ export default function BlogSection() {
   return (
     <section
       id="blog"
-      className="relative overflow-hidden bg-[#faf7f0] py-8 sm:py-12 lg:py-12"
+      className="relative overflow-hidden bg-[#faf7f0] py-8 sm:py-12 lg:py-12 w-full"
     >
        
       <div className="pointer-events-none absolute -left-20 top-10 h-64 w-64 rounded-full border border-[#d8b7a5]/20" />

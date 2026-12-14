@@ -18,7 +18,7 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden bg-[#faf6ed] py-8 sm:py-12 lg:py-12"
+      className="relative overflow-hidden bg-[#faf6ed] py-8 sm:py-12 lg:py-12 w-full"
     >
       
       <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#d9c39d]/10 blur-[100px]" />

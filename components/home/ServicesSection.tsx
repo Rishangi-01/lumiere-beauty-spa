@@ -19,7 +19,7 @@ export default function ServicesSection() {
   return (
     <section
       id="services"
-      className="relative overflow-hidden bg-[#faf7f0] py-8 sm:py-12 lg:py-12"
+      className="relative overflow-hidden bg-[#faf7f0] py-8 sm:py-12 lg:py-12 w-full"
     >
       <div className="mx-auto grid max-w-[1600px] grid-cols-1 items-center gap-10 px-5 sm:px-8 lg:px-12 xl:px-12 lg:grid-cols-[310px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[340px_minmax(0,1fr)] xl:gap-10">
 
