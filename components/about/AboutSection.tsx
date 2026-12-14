@@ -78,7 +78,7 @@ export default function AboutSection() {
               ease: "linear",
             }}
             whileHover={{ scale: 1.08 }}
-            className="absolute -right-1 top-[-18px] z-20 flex h-[112px] w-[112px] flex-col items-center justify-center rounded-full border border-[#e4d0ad] bg-[#f2e4ce] shadow-[0_8px_25px_rgba(70,49,23,0.10)] sm:right-[-5px] sm:top-[-12px] sm:h-[135px] sm:w-[135px]"
+            className="absolute -right-1 top-[-18px] z-20 flex h-[112px] w-[112px] flex-col items-center justify-center rounded-full border border-[#e4d0ad] bg-[#f2e4ce] shadow-[0_8px_25px_rgba(70,49,23,0.10)] sm:right-[-5px] sm:top-[-12px] sm:h-[135px] sm:w-[135px] p-5"
           >
             <span className="font-serif text-[29px] font-semibold leading-none text-[#33271c] sm:text-[35px]">
               {content.experienceNumber}
