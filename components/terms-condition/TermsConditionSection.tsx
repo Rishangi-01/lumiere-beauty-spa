@@ -4,80 +4,13 @@ import { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
-  ArrowRight,
-  Calendar,
-  Clock,
-  CreditCard,
-  FileText,
-  Gift,
-  HeartHandshake,
-  Mail,
-  Scale,
-  Sparkles,
+  ArrowRight, Calendar, Clock, CreditCard, FileText, Gift,
+  HeartHandshake, Mail, Scale, Sparkles,
 } from "lucide-react";
+import { termsConditionSectionData } from "@/data";
 
-const termsSections = [
-  {
-    id: "appointments-booking",
-    icon: Clock,
-    title: "1. Appointments & Arrival",
-    summary:
-      "We strive to provide every guest with an unhurried, punctual sanctuary experience.",
-    points: [
-      "Please arrive 15–20 minutes prior to your scheduled treatment to check in and unwind in our relaxation lounge.",
-      "Late arrivals may result in a shortened treatment time so that subsequent guests are not delayed, with the full service fee still applying.",
-      "All bookings are subject to therapist and suite availability at the time of confirmation.",
-    ],
-  },
-  {
-    id: "cancellations-rescheduling",
-    icon: Calendar,
-    title: "2. Cancellations & Rescheduling",
-    summary:
-      "Your reserved time is held exclusively for you and your dedicated therapist.",
-    points: [
-      "We kindly require at least 24 hours' notice for any cancellation or rescheduling request.",
-      "Cancellations made within 24 hours of the appointment may incur a 50% service charge.",
-      "No-shows without prior notice will be charged 100% of the reserved treatment value.",
-    ],
-  },
-  {
-    id: "payments-pricing",
-    icon: CreditCard,
-    title: "3. Payments & Pricing",
-    summary:
-      "Transparent pricing with flexible payment options for your convenience.",
-    points: [
-      "All listed service prices are in USD and exclude applicable local taxes or optional gratuities.",
-      "We accept major credit cards, debit cards, and Sparelax gift cards at checkout.",
-      "Seasonal packages and promotional offers cannot be combined with other discounts unless stated.",
-    ],
-  },
-  {
-    id: "gift-cards-memberships",
-    icon: Gift,
-    title: "4. Gift Cards & Memberships",
-    summary:
-      "Share the gift of serenity or enjoy ongoing monthly wellness privileges.",
-    points: [
-      "Gift cards are valid for 12 months from the date of purchase and are non-refundable and non-redeemable for cash.",
-      "Monthly Serenity Membership credits roll over for up to 60 days if unused.",
-      "Membership cancellations require 15 days' written notice prior to the next billing cycle.",
-    ],
-  },
-  {
-    id: "health-etiquette",
-    icon: HeartHandshake,
-    title: "5. Health, Safety & Spa Etiquette",
-    summary:
-      "A peaceful, respectful environment ensures complete renewal for every guest.",
-    points: [
-      "Please inform your therapist of any allergies, injuries, pregnancy, or medical conditions prior to treatment.",
-      "To preserve tranquility, we ask that mobile phones remain on silent throughout the sanctuary.",
-      "Sparelax reserves the right to refuse service to anyone behaving inappropriately toward staff or guests.",
-    ],
-  },
-];
+const termsSections = termsConditionSectionData.sections;
+const iconMap = { Clock, Calendar, CreditCard, Gift, HeartHandshake };
 
 export default function TermsConditionSection() {
   const [activeId, setActiveId] = useState(termsSections[0].id);
@@ -95,19 +28,18 @@ export default function TermsConditionSection() {
         >
           <span className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[2.5px] text-[#ad8954]">
             <Scale size={14} />
-            Sanctuary Guidelines
+            {termsConditionSectionData.eyebrow}
           </span>
           <h2 className="mt-2 font-serif text-[30px] font-semibold leading-tight text-[#29231f] sm:text-[38px]">
-            Terms &amp; Conditions
+            {termsConditionSectionData.heading}
           </h2>
           <p className="mt-3 text-[14px] leading-relaxed text-[#817970]">
-            Please review our booking policies, spa etiquette, and service terms
-            designed to ensure a harmonious experience for every guest.
+            {termsConditionSectionData.description}
           </p>
 
           <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#dfd5c7] bg-white px-4 py-1.5 text-[12px] text-[#6d655d] shadow-sm">
             <FileText size={13} className="text-[#ad8954]" />
-            Effective Date: <strong className="text-[#29231f]">December 2026</strong>
+            {termsConditionSectionData.dateLabel} <strong className="text-[#29231f]">{termsConditionSectionData.date}</strong>
           </div>
         </motion.div>
 
@@ -124,15 +56,15 @@ export default function TermsConditionSection() {
             <div className="rounded-[22px] border border-[#eae5dd] bg-white p-6 shadow-sm sm:p-7">
               <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[2px] text-[#ad8954]">
                 <Sparkles size={13} />
-                Quick Navigation
+                {termsConditionSectionData.navigationLabel}
               </span>
               <h3 className="mt-1.5 font-serif text-[22px] font-semibold text-[#29231f]">
-                Terms Overview
+                {termsConditionSectionData.navigationHeading}
               </h3>
 
               <nav className="mt-5 space-y-2">
                 {termsSections.map((sec, index) => {
-                  const Icon = sec.icon;
+                  const Icon = iconMap[sec.icon as keyof typeof iconMap];
                   const isActive = activeId === sec.id;
                   return (
                     <a
@@ -163,17 +95,16 @@ export default function TermsConditionSection() {
               <div className="mt-7 rounded-2xl bg-[#29231f] p-5 text-white">
                 <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#ad8954]">
                   <Mail size={13} />
-                  Need Clarification?
+                  {termsConditionSectionData.cta.label}
                 </div>
                 <p className="mt-2 text-[12.5px] leading-relaxed text-[#d6cec3]">
-                  Our concierge team is happy to answer any questions about our
-                  booking or membership terms.
+                  {termsConditionSectionData.cta.description}
                 </p>
                 <Link
-                  href="/contact"
+                  href={termsConditionSectionData.cta.href}
                   className="mt-4 inline-flex items-center gap-1.5 text-[12px] font-semibold text-[#ad8954] transition-colors hover:text-white"
                 >
-                  Contact Concierge
+                  {termsConditionSectionData.cta.linkLabel}
                   <ArrowRight size={13} />
                 </Link>
               </div>
@@ -183,7 +114,7 @@ export default function TermsConditionSection() {
           {/* Right Terms Cards */}
           <div className="space-y-6 lg:col-span-8">
             {termsSections.map((sec, index) => {
-              const Icon = sec.icon;
+              const Icon = iconMap[sec.icon as keyof typeof iconMap];
               return (
                 <motion.div
                   key={index}

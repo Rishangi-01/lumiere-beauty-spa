@@ -16,84 +16,12 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
+import { cancellationPolicySectionData } from "@/data";
 
-const timelineTiers = [
-  {
-    badge: "24+ Hours Prior",
-    title: "Complimentary Reschedule",
-    description:
-      "Modify or cancel your appointment with zero fees and full deposit credit.",
-    highlight: "0% Fee",
-    icon: CheckCircle2,
-  },
-  {
-    badge: "Within 24 Hours",
-    title: "Late Cancellation",
-    description:
-      "Changes within 24 hours incur a 50% service fee to compensate your therapist.",
-    highlight: "50% Fee",
-    icon: Clock,
-  },
-  {
-    badge: "No-Show",
-    title: "Missed Appointment",
-    description:
-      "Missing a reserved session without prior notice is charged at 100% of the service.",
-    highlight: "100% Fee",
-    icon: AlertCircle,
-  },
-];
-
-const policySections = [
-  {
-    id: "standard-appointments",
-    icon: CalendarClock,
-    title: "1. Standard Appointments",
-    summary:
-      "Your reserved suite and therapist are held exclusively for your visit.",
-    points: [
-      "We kindly ask for at least 24 hours' notice to cancel or reschedule any single treatment.",
-      "Rescheduling more than 24 hours in advance is completely complimentary.",
-      "You may reschedule easily by calling our concierge or replying to your confirmation email.",
-    ],
-  },
-  {
-    id: "group-couples-bookings",
-    icon: Users,
-    title: "2. Couples Suites & Group Packages",
-    summary:
-      "Multi-guest bookings require dedicated preparation and multiple therapists.",
-    points: [
-      "Couples retreats, bridal parties, and group bookings of 3+ guests require 48 hours' notice for changes.",
-      "A 50% deposit is collected at the time of booking and applied toward your final total.",
-      "Cancellations made less than 48 hours prior will forfeit the 50% booking deposit.",
-    ],
-  },
-  {
-    id: "late-arrivals",
-    icon: RefreshCw,
-    title: "3. Late Arrivals",
-    summary:
-      "Arriving on time ensures you enjoy every minute of your ritual.",
-    points: [
-      "Please arrive 15–20 minutes early to check in and unwind in our lounge.",
-      "If you arrive late, your treatment may be shortened to avoid delaying the next guest, while the full fee applies.",
-      "If you are running more than 20 minutes late, we may need to reschedule your session.",
-    ],
-  },
-  {
-    id: "refunds-credits",
-    icon: CreditCard,
-    title: "4. Refunds & Spa Credits",
-    summary:
-      "Flexible credit options when unexpected situations arise.",
-    points: [
-      "Eligible cancellations with deposits can be converted into a Sparelax credit valid for 12 months.",
-      "Approved refunds are processed back to your original payment method within 5–7 business days.",
-      "Emergency or medical exceptions are reviewed with care by our sanctuary manager.",
-    ],
-  },
-];
+const timelineTiers = cancellationPolicySectionData.timeline;
+const policySections = cancellationPolicySectionData.sections;
+const timelineIconMap = { CheckCircle2, Clock, AlertCircle };
+const sectionIconMap = { CalendarClock, Users, RefreshCw, CreditCard };
 
 export default function CancellationPolicySec() {
   const [activeId, setActiveId] = useState(policySections[0].id);
@@ -111,22 +39,20 @@ export default function CancellationPolicySec() {
         >
           <span className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[2.5px] text-[#ad8954]">
             <ShieldAlert size={14} />
-            Booking Flexibility
+            {cancellationPolicySectionData.eyebrow}
           </span>
           <h2 className="mt-2 font-serif text-[30px] font-semibold leading-tight text-[#29231f] sm:text-[38px]">
-            Cancellation &amp; Rescheduling Policy
+            {cancellationPolicySectionData.heading}
           </h2>
           <p className="mt-3 text-[14px] leading-relaxed text-[#817970]">
-            We value your time and our therapists&apos; dedication. Here is
-            everything you need to know about modifying or cancelling your
-            reservation.
+            {cancellationPolicySectionData.description}
           </p>
         </motion.div>
 
         {/* 3-Tier Visual Timeline */}
         <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
           {timelineTiers.map((tier, index) => {
-            const Icon = tier.icon;
+            const Icon = timelineIconMap[tier.icon as keyof typeof timelineIconMap];
             return (
               <motion.div
                 key={index}
@@ -175,15 +101,15 @@ export default function CancellationPolicySec() {
             <div className="rounded-[22px] border border-[#eae5dd] bg-white p-6 shadow-sm sm:p-7">
               <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[2px] text-[#ad8954]">
                 <Sparkles size={13} />
-                Quick Navigation
+                {cancellationPolicySectionData.navigationLabel}
               </span>
               <h3 className="mt-1.5 font-serif text-[22px] font-semibold text-[#29231f]">
-                Policy Details
+                {cancellationPolicySectionData.navigationHeading}
               </h3>
 
               <nav className="mt-5 space-y-2">
                 {policySections.map((sec, index) => {
-                  const Icon = sec.icon;
+                  const Icon = sectionIconMap[sec.icon as keyof typeof sectionIconMap];
                   const isActive = activeId === sec.id;
                   return (
                     <a
@@ -214,17 +140,16 @@ export default function CancellationPolicySec() {
               <div className="mt-7 rounded-2xl bg-[#29231f] p-5 text-white">
                 <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#ad8954]">
                   <Mail size={13} />
-                  Need to Reschedule?
+                  {cancellationPolicySectionData.cta.label}
                 </div>
                 <p className="mt-2 text-[12.5px] leading-relaxed text-[#d6cec3]">
-                  Reach out to our concierge at least 24 hours ahead and
-                  we&apos;ll gladly find a new time for you.
+                  {cancellationPolicySectionData.cta.description}
                 </p>
                 <Link
-                  href="/contact"
+                  href={cancellationPolicySectionData.cta.href}
                   className="mt-4 inline-flex items-center gap-1.5 text-[12px] font-semibold text-[#ad8954] transition-colors hover:text-white"
                 >
-                  Contact Concierge
+                  {cancellationPolicySectionData.cta.linkLabel}
                   <ArrowRight size={13} />
                 </Link>
               </div>
@@ -234,7 +159,7 @@ export default function CancellationPolicySec() {
           {/* Right Policy Cards */}
           <div className="space-y-6 lg:col-span-8">
             {policySections.map((sec, index) => {
-              const Icon = sec.icon;
+              const Icon = sectionIconMap[sec.icon as keyof typeof sectionIconMap];
               return (
                 <motion.div
                   key={index}

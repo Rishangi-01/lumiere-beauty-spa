@@ -41,7 +41,7 @@ export default function Navbar() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-      className="absolute top-0 left-0 z-50 w-full bg-[#f8f3eb]/95 backdrop-blur-md"
+      className="fixed top-0 left-0 z-50 w-full bg-[#f8f3eb]/95 backdrop-blur-md shadow-[0_4px_20px_rgba(65,48,25,0.05)]"
     >
       <div className="mx-auto flex h-[82px] max-w-[1600px] items-center justify-between px-5 sm:px-8 lg:px-12 xl:px-12">
 

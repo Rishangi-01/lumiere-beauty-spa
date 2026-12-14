@@ -196,6 +196,353 @@
           "rating": 4.8,
           "reviews": 24,
           "description": "A symbol of everlasting love, this exquisite diamond ring features a brilliant-cut center stone set in 18k gold, designed to shine for a lifetime. Crafted in premium white gold, this elegant piece is perfect for engagements, anniversaries or special occasions. This elegant ring showcases a brilliant round-cut diamond, carefully set in a handcrafted 18k gold band. Designed for those who appreciate fine craftsmanship and timeless beauty.",
+          "blogDetailsSection": {
+            "article": {
+              "image": "/images/blog-1.webp",
+              "imageAlt": "Spring is in the Air and So Are These Amazing Spa Offers",
+              "day": "01",
+              "month": "JUL",
+              "title": "Spring is in the Air and So Are These Amazing Spa Offers",
+              "paragraphs": [
+                "As the seasons shift, our skin and senses naturally crave renewal. Delivering the best spa service means crafting unhurried rituals that restore equilibrium from the inside out. From botanical steam infusions to deeply restorative lymphatic facials, every detail is designed to quiet the mind and awaken your natural radiance.",
+                "Whether you are stepping away from a busy week or celebrating a personal milestone, our seasonal treatments combine organic cold-pressed oils, warm volcanic stones, and gentle aromatherapy to melt away deep-seated tension."
+              ],
+              "quote": "“True luxury is not rushing through self-care—it is giving yourself permission to pause, breathe deeply, and emerge completely renewed.”",
+              "quoteFooter": "— Sparelax Wellness Philosophy",
+              "sectionHeading": "What Makes Our Seasonal Rituals Special",
+              "sectionDescription": "Each treatment is tailored to your skin type and energy levels, ensuring a bespoke experience every time you visit our sanctuary:",
+              "features": [
+                "100% organic botanical & essential oil blends",
+                "Personalized skin analysis before every facial",
+                "Heated massage tables & tranquil soundscapes",
+                "Complimentary herbal tea in our relaxation lounge"
+              ]
+            },
+            "recentPosts": [
+              {
+                "id": 1,
+                "title": "Spring is in the Air and So Are These Amazing Spa Offers",
+                "date": "July 1, 2024",
+                "image": "/images/blog-1.webp",
+                "slug": "/blog/blog-details"
+              },
+              {
+                "id": 2,
+                "title": "The Art of Aromatherapy: Essential Oils for Deep Relaxation",
+                "date": "June 24, 2024",
+                "image": "/images/blog-2.webp",
+                "slug": "/blog/blog-details"
+              },
+              {
+                "id": 3,
+                "title": "VIP Holistic Wellness Rituals for Mind & Body Renewal",
+                "date": "June 15, 2024",
+                "image": "/images/blog-3.webp",
+                "slug": "/blog/blog-details"
+              }
+            ],
+            "recentPostsHeading": "Recent Posts",
+            "cta": {
+              "title": "Ready for Your Moment of Calm?",
+              "description": "Book a personalized facial, massage, or holistic wellness ritual with our therapists today.",
+              "href": "/contact",
+              "label": "Contact US"
+            },
+            "initialComments": [
+              {
+                "id": 1,
+                "name": "Sophia Laurent",
+                "date": "July 3, 2024",
+                "avatar": "/images/blog-2.webp",
+                "text": "This guide captured the exact feeling of my last visit. The botanical facial and warm stone ritual left my skin glowing for days!"
+              },
+              {
+                "id": 2,
+                "name": "Elena Rostova",
+                "date": "July 5, 2024",
+                "avatar": "/images/blog-3.webp",
+                "text": "I love how you blend ancient holistic techniques with modern skincare. Cannot wait to book the spring renewal package."
+              }
+            ]
+          },
+          "cancellationPolicySection": {
+            "eyebrow": "Booking Flexibility",
+            "heading": "Cancellation & Rescheduling Policy",
+            "description": "We value your time and our therapists' dedication. Here is everything you need to know about modifying or cancelling your reservation.",
+            "timeline": [
+              {
+                "badge": "24+ Hours Prior",
+                "title": "Complimentary Reschedule",
+                "description": "Modify or cancel your appointment with zero fees and full deposit credit.",
+                "highlight": "0% Fee",
+                "icon": "CheckCircle2"
+              },
+              {
+                "badge": "Within 24 Hours",
+                "title": "Late Cancellation",
+                "description": "Changes within 24 hours incur a 50% service fee to compensate your therapist.",
+                "highlight": "50% Fee",
+                "icon": "Clock"
+              },
+              {
+                "badge": "No-Show",
+                "title": "Missed Appointment",
+                "description": "Missing a reserved session without prior notice is charged at 100% of the service.",
+                "highlight": "100% Fee",
+                "icon": "AlertCircle"
+              }
+            ],
+            "navigationLabel": "Quick Navigation",
+            "navigationHeading": "Policy Details",
+            "sections": [
+              {
+                "id": "standard-appointments",
+                "icon": "CalendarClock",
+                "title": "1. Standard Appointments",
+                "summary": "Your reserved suite and therapist are held exclusively for your visit.",
+                "points": [
+                  "We kindly ask for at least 24 hours' notice to cancel or reschedule any single treatment.",
+                  "Rescheduling more than 24 hours in advance is completely complimentary.",
+                  "You may reschedule easily by calling our concierge or replying to your confirmation email."
+                ]
+              },
+              {
+                "id": "group-couples-bookings",
+                "icon": "Users",
+                "title": "2. Couples Suites & Group Packages",
+                "summary": "Multi-guest bookings require dedicated preparation and multiple therapists.",
+                "points": [
+                  "Couples retreats, bridal parties, and group bookings of 3+ guests require 48 hours' notice for changes.",
+                  "A 50% deposit is collected at the time of booking and applied toward your final total.",
+                  "Cancellations made less than 48 hours prior will forfeit the 50% booking deposit."
+                ]
+              },
+              {
+                "id": "late-arrivals",
+                "icon": "RefreshCw",
+                "title": "3. Late Arrivals",
+                "summary": "Arriving on time ensures you enjoy every minute of your ritual.",
+                "points": [
+                  "Please arrive 15–20 minutes early to check in and unwind in our lounge.",
+                  "If you arrive late, your treatment may be shortened to avoid delaying the next guest, while the full fee applies.",
+                  "If you are running more than 20 minutes late, we may need to reschedule your session."
+                ]
+              },
+              {
+                "id": "refunds-credits",
+                "icon": "CreditCard",
+                "title": "4. Refunds & Spa Credits",
+                "summary": "Flexible credit options when unexpected situations arise.",
+                "points": [
+                  "Eligible cancellations with deposits can be converted into a Sparelax credit valid for 12 months.",
+                  "Approved refunds are processed back to your original payment method within 5–7 business days.",
+                  "Emergency or medical exceptions are reviewed with care by our sanctuary manager."
+                ]
+              }
+            ],
+            "cta": {
+              "label": "Need to Reschedule?",
+              "description": "Reach out to our concierge at least 24 hours ahead and we'll gladly find a new time for you.",
+              "href": "/contact",
+              "linkLabel": "Contact Concierge"
+            }
+          },
+          "privacyPolicySection": {
+            "eyebrow": "Your Trust Matters",
+            "heading": "Privacy Policy & Guest Discretion",
+            "description": "At Sparelax, your privacy is as sacred as your relaxation. Learn how we collect, safeguard, and respect your personal information.",
+            "dateLabel": "Last Updated:",
+            "date": "December 2026",
+            "navigationLabel": "Quick Navigation",
+            "navigationHeading": "Policy Overview",
+            "sections": [
+              {
+                "id": "information-we-collect",
+                "icon": "Database",
+                "title": "1. Information We Collect",
+                "summary": "We collect only the details necessary to personalize your spa experience and manage your reservations.",
+                "points": [
+                  "Personal details such as your full name, email address, and phone number when you book an appointment or request a quote.",
+                  "Treatment preferences, skin sensitivities, and wellness notes voluntarily shared during consultations.",
+                  "Technical data such as browser type and device information to ensure smooth website performance."
+                ]
+              },
+              {
+                "id": "how-we-use-data",
+                "icon": "Eye",
+                "title": "2. How We Use Your Information",
+                "summary": "Your information helps us deliver unhurried, tailored care from the moment you book.",
+                "points": [
+                  "Confirming, rescheduling, and personalizing your spa appointments and wellness rituals.",
+                  "Communicating important updates, seasonal offers, or responses to your concierge inquiries.",
+                  "Improving our treatments, website experience, and guest hospitality."
+                ]
+              },
+              {
+                "id": "data-protection",
+                "icon": "Lock",
+                "title": "3. Data Security & Confidentiality",
+                "summary": "We treat your personal and wellness records with the highest level of discretion and security.",
+                "points": [
+                  "All online bookings and form submissions are protected using industry-standard encryption.",
+                  "Access to guest consultation records is strictly limited to authorized therapists and concierge staff.",
+                  "We never sell, rent, or trade your personal information to third-party marketers."
+                ]
+              },
+              {
+                "id": "cookies-tracking",
+                "icon": "Cookie",
+                "title": "4. Cookies & Preferences",
+                "summary": "Essential cookies help remember your preferences and keep our booking experience seamless.",
+                "points": [
+                  "Essential cookies support core site navigation and form functionality.",
+                  "Analytics cookies help us understand which spa services and articles guests find most helpful.",
+                  "You may adjust or disable cookies at any time through your browser settings."
+                ]
+              },
+              {
+                "id": "your-rights",
+                "icon": "UserCheck",
+                "title": "5. Your Privacy Rights",
+                "summary": "You remain in full control of your personal information at every stage.",
+                "points": [
+                  "Request a copy of the personal data we hold about you.",
+                  "Ask us to update, correct, or delete your contact and consultation records.",
+                  "Opt out of promotional emails or seasonal newsletters with a single click."
+                ]
+              }
+            ],
+            "cta": {
+              "label": "Privacy Inquiries",
+              "description": "Have questions about your data or want to update your preferences?",
+              "href": "/contact",
+              "linkLabel": "Contact Our Team"
+            }
+          },
+          "teamDetailsSection": {
+            "portrait": {
+              "src": "/images/team-1.webp",
+              "alt": "Cody Fisher - Senior Spa Therapist",
+              "name": "Cody Fisher",
+              "experience": "8+ Years Experience"
+            },
+            "socials": [
+              { "icon": "FaFacebook", "href": "https://facebook.com/", "label": "Facebook" },
+              { "icon": "FaInstagram", "href": "https://instagram.com/", "label": "Instagram" },
+              { "icon": "FaLinkedin", "href": "#", "label": "LinkedIn" }
+            ],
+            "role": "Senior Spa & Massage Therapist",
+            "name": "Cody Fisher",
+            "quote": "“Healing begins the moment the mind feels safe enough to rest.”",
+            "bio": "With over eight years of dedicated practice in luxury wellness sanctuaries, Cody specializes in restorative deep-tissue bodywork, warm volcanic stone rituals, and bespoke aromatherapy. Every session is thoughtfully tailored to release chronic tension, improve circulation, and restore your body’s natural rhythm.",
+            "contact": [
+              { "icon": "Mail", "label": "Email", "value": "cody.fisher@sparelax.com" },
+              { "icon": "Phone", "label": "Phone", "value": "+1 (555) 234-8910" },
+              { "icon": "MapPin", "label": "Sanctuary Suite", "value": "Serenity Wing, Room 04" }
+            ],
+            "book": {
+              "href": "/contact",
+              "label": "Book Session With Cody"
+            },
+            "credentialsHeading": "Credentials",
+            "certificationsHeading": "Certifications & Awards",
+            "certifications": [
+              {
+                "title": "CIDESCO International Diploma",
+                "subtitle": "Beauty & Spa Therapy Excellence",
+                "year": "2018"
+              },
+              {
+                "title": "Certified Holistic Aromatherapist",
+                "subtitle": "Botanical & Essential Oil Blending",
+                "year": "2020"
+              },
+              {
+                "title": "Master Stone & Thermal Specialist",
+                "subtitle": "Volcanic & Cryo-Thermal Rituals",
+                "year": "2022"
+              }
+            ],
+            "bookingDefaults": {
+              "name": "",
+              "email": "",
+              "service": "Signature Deep Tissue Massage",
+              "date": "",
+              "notes": ""
+            }
+          },
+          "termsConditionSection": {
+            "eyebrow": "Sanctuary Guidelines",
+            "heading": "Terms & Conditions",
+            "description": "Please review our booking policies, spa etiquette, and service terms designed to ensure a harmonious experience for every guest.",
+            "dateLabel": "Effective Date:",
+            "date": "December 2026",
+            "navigationLabel": "Quick Navigation",
+            "navigationHeading": "Terms Overview",
+            "sections": [
+              {
+                "id": "appointments-booking",
+                "icon": "Clock",
+                "title": "1. Appointments & Arrival",
+                "summary": "We strive to provide every guest with an unhurried, punctual sanctuary experience.",
+                "points": [
+                  "Please arrive 15–20 minutes prior to your scheduled treatment to check in and unwind in our relaxation lounge.",
+                  "Late arrivals may result in a shortened treatment time so that subsequent guests are not delayed, with the full service fee still applying.",
+                  "All bookings are subject to therapist and suite availability at the time of confirmation."
+                ]
+              },
+              {
+                "id": "cancellations-rescheduling",
+                "icon": "Calendar",
+                "title": "2. Cancellations & Rescheduling",
+                "summary": "Your reserved time is held exclusively for you and your dedicated therapist.",
+                "points": [
+                  "We kindly require at least 24 hours' notice for any cancellation or rescheduling request.",
+                  "Cancellations made within 24 hours of the appointment may incur a 50% service charge.",
+                  "No-shows without prior notice will be charged 100% of the reserved treatment value."
+                ]
+              },
+              {
+                "id": "payments-pricing",
+                "icon": "CreditCard",
+                "title": "3. Payments & Pricing",
+                "summary": "Transparent pricing with flexible payment options for your convenience.",
+                "points": [
+                  "All listed service prices are in USD and exclude applicable local taxes or optional gratuities.",
+                  "We accept major credit cards, debit cards, and Sparelax gift cards at checkout.",
+                  "Seasonal packages and promotional offers cannot be combined with other discounts unless stated."
+                ]
+              },
+              {
+                "id": "gift-cards-memberships",
+                "icon": "Gift",
+                "title": "4. Gift Cards & Memberships",
+                "summary": "Share the gift of serenity or enjoy ongoing monthly wellness privileges.",
+                "points": [
+                  "Gift cards are valid for 12 months from the date of purchase and are non-refundable and non-redeemable for cash.",
+                  "Monthly Serenity Membership credits roll over for up to 60 days if unused.",
+                  "Membership cancellations require 15 days' written notice prior to the next billing cycle."
+                ]
+              },
+              {
+                "id": "health-etiquette",
+                "icon": "HeartHandshake",
+                "title": "5. Health, Safety & Spa Etiquette",
+                "summary": "A peaceful, respectful environment ensures complete renewal for every guest.",
+                "points": [
+                  "Please inform your therapist of any allergies, injuries, pregnancy, or medical conditions prior to treatment.",
+                  "To preserve tranquility, we ask that mobile phones remain on silent throughout the sanctuary.",
+                  "Sparelax reserves the right to refuse service to anyone behaving inappropriately toward staff or guests."
+                ]
+              }
+            ],
+            "cta": {
+              "label": "Need Clarification?",
+              "description": "Our concierge team is happy to answer any questions about our booking or membership terms.",
+              "href": "/contact",
+              "linkLabel": "Contact Concierge"
+            }
+          },
           "enquiryNow": {
             "label": "Enquiry Now",
             "href": "/enquiry-now"

@@ -15,69 +15,10 @@ import {
   Sparkles,
   UserCheck,
 } from "lucide-react";
+import { privacyPolicySectionData } from "@/data";
 
-const policySections = [
-  {
-    id: "information-we-collect",
-    icon: Database,
-    title: "1. Information We Collect",
-    summary:
-      "We collect only the details necessary to personalize your spa experience and manage your reservations.",
-    points: [
-      "Personal details such as your full name, email address, and phone number when you book an appointment or request a quote.",
-      "Treatment preferences, skin sensitivities, and wellness notes voluntarily shared during consultations.",
-      "Technical data such as browser type and device information to ensure smooth website performance.",
-    ],
-  },
-  {
-    id: "how-we-use-data",
-    icon: Eye,
-    title: "2. How We Use Your Information",
-    summary:
-      "Your information helps us deliver unhurried, tailored care from the moment you book.",
-    points: [
-      "Confirming, rescheduling, and personalizing your spa appointments and wellness rituals.",
-      "Communicating important updates, seasonal offers, or responses to your concierge inquiries.",
-      "Improving our treatments, website experience, and guest hospitality.",
-    ],
-  },
-  {
-    id: "data-protection",
-    icon: Lock,
-    title: "3. Data Security & Confidentiality",
-    summary:
-      "We treat your personal and wellness records with the highest level of discretion and security.",
-    points: [
-      "All online bookings and form submissions are protected using industry-standard encryption.",
-      "Access to guest consultation records is strictly limited to authorized therapists and concierge staff.",
-      "We never sell, rent, or trade your personal information to third-party marketers.",
-    ],
-  },
-  {
-    id: "cookies-tracking",
-    icon: Cookie,
-    title: "4. Cookies & Preferences",
-    summary:
-      "Essential cookies help remember your preferences and keep our booking experience seamless.",
-    points: [
-      "Essential cookies support core site navigation and form functionality.",
-      "Analytics cookies help us understand which spa services and articles guests find most helpful.",
-      "You may adjust or disable cookies at any time through your browser settings.",
-    ],
-  },
-  {
-    id: "your-rights",
-    icon: UserCheck,
-    title: "5. Your Privacy Rights",
-    summary:
-      "You remain in full control of your personal information at every stage.",
-    points: [
-      "Request a copy of the personal data we hold about you.",
-      "Ask us to update, correct, or delete your contact and consultation records.",
-      "Opt out of promotional emails or seasonal newsletters with a single click.",
-    ],
-  },
-];
+const policySections = privacyPolicySectionData.sections;
+const iconMap = { Database, Eye, Lock, Cookie, UserCheck };
 
 export default function PrivacyPolicySection() {
   const [activeId, setActiveId] = useState(policySections[0].id);
@@ -95,19 +36,18 @@ export default function PrivacyPolicySection() {
         >
           <span className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[2.5px] text-[#ad8954]">
             <ShieldCheck size={14} />
-            Your Trust Matters
+            {privacyPolicySectionData.eyebrow}
           </span>
           <h2 className="mt-2 font-serif text-[30px] font-semibold leading-tight text-[#29231f] sm:text-[38px]">
-            Privacy Policy &amp; Guest Discretion
+            {privacyPolicySectionData.heading}
           </h2>
           <p className="mt-3 text-[14px] leading-relaxed text-[#817970]">
-            At Sparelax, your privacy is as sacred as your relaxation. Learn how
-            we collect, safeguard, and respect your personal information.
+            {privacyPolicySectionData.description}
           </p>
 
           <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#dfd5c7] bg-white px-4 py-1.5 text-[12px] text-[#6d655d] shadow-sm">
             <Calendar size={13} className="text-[#ad8954]" />
-            Last Updated: <strong className="text-[#29231f]">December 2026</strong>
+            {privacyPolicySectionData.dateLabel} <strong className="text-[#29231f]">{privacyPolicySectionData.date}</strong>
           </div>
         </motion.div>
 
@@ -124,15 +64,15 @@ export default function PrivacyPolicySection() {
             <div className="rounded-[22px] border border-[#eae5dd] bg-white p-6 shadow-sm sm:p-7">
               <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[2px] text-[#ad8954]">
                 <Sparkles size={13} />
-                Quick Navigation
+                {privacyPolicySectionData.navigationLabel}
               </span>
               <h3 className="mt-1.5 font-serif text-[22px] font-semibold text-[#29231f]">
-                Policy Overview
+                {privacyPolicySectionData.navigationHeading}
               </h3>
 
               <nav className="mt-5 space-y-2">
                 {policySections.map((sec, index) => {
-                  const Icon = sec.icon;
+                  const Icon = iconMap[sec.icon as keyof typeof iconMap];
                   const isActive = activeId === sec.id;
                   return (
                     <a
@@ -163,17 +103,16 @@ export default function PrivacyPolicySection() {
               <div className="mt-7 rounded-2xl bg-[#29231f] p-5 text-white">
                 <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-[#ad8954]">
                   <Mail size={13} />
-                  Privacy Inquiries
+                  {privacyPolicySectionData.cta.label}
                 </div>
                 <p className="mt-2 text-[12.5px] leading-relaxed text-[#d6cec3]">
-                  Have questions about your data or want to update your
-                  preferences?
+                  {privacyPolicySectionData.cta.description}
                 </p>
                 <Link
-                  href="/contact"
+                  href={privacyPolicySectionData.cta.href}
                   className="mt-4 inline-flex items-center gap-1.5 text-[12px] font-semibold text-[#ad8954] transition-colors hover:text-white"
                 >
-                  Contact Our Team
+                  {privacyPolicySectionData.cta.linkLabel}
                   <ArrowRight size={13} />
                 </Link>
               </div>
@@ -183,7 +122,7 @@ export default function PrivacyPolicySection() {
           {/* Right Policy Content Cards */}
           <div className="space-y-6 lg:col-span-8">
             {policySections.map((sec, index) => {
-              const Icon = sec.icon;
+              const Icon = iconMap[sec.icon as keyof typeof iconMap];
               return (
                 <motion.div
                   key={index}

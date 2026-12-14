@@ -5,65 +5,28 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   Award,
-  Calendar,
   CheckCircle2,
-  Clock,
   Flower2,
   Mail,
   MapPin,
   Phone,
-  Send,
   Sparkles,
-  Star,
 } from "lucide-react";
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
+import { teamDetailsSectionData } from "@/data";
 
-const skills = [
-  { name: "Swedish & Deep Tissue Massage", level: 96 },
-  { name: "Aromatherapy & Essential Oils", level: 92 },
-  { name: "Hot Volcanic Stone Therapy", level: 90 },
-  { name: "Holistic Lymphatic Drainage", level: 88 },
-];
-
-const certifications = [
-  {
-    title: "CIDESCO International Diploma",
-    subtitle: "Beauty & Spa Therapy Excellence",
-    year: "2018",
-  },
-  {
-    title: "Certified Holistic Aromatherapist",
-    subtitle: "Botanical & Essential Oil Blending",
-    year: "2020",
-  },
-  {
-    title: "Master Stone & Thermal Specialist",
-    subtitle: "Volcanic & Cryo-Thermal Rituals",
-    year: "2022",
-  },
-];
+const contactIconMap = { Mail, Phone, MapPin };
+const socialIconMap = { FaFacebook, FaInstagram, FaLinkedin };
 
 export default function TeamDetailsSec() {
   const [booked, setBooked] = useState(false);
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    service: "Signature Deep Tissue Massage",
-    date: "",
-    notes: "",
-  });
+  const [formData, setFormData] = useState(teamDetailsSectionData.bookingDefaults);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.name.trim() || !formData.email.trim()) return;
     setBooked(true);
-    setFormData({
-      name: "",
-      email: "",
-      service: "Signature Deep Tissue Massage",
-      date: "",
-      notes: "",
-    });
+    setFormData(teamDetailsSectionData.bookingDefaults);
   };
 
   return (
@@ -85,8 +48,8 @@ export default function TeamDetailsSec() {
 
               <div className="relative h-[440px] w-full overflow-hidden rounded-[24px] bg-[#e9e5e1] shadow-[0_18px_45px_rgba(41,35,31,0.12)] sm:h-[500px]">
                 <Image
-                  src="/images/team-1.webp"
-                  alt="Cody Fisher - Senior Spa Therapist"
+                  src={teamDetailsSectionData.portrait.src}
+                  alt={teamDetailsSectionData.portrait.alt}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 40vw"
@@ -97,28 +60,24 @@ export default function TeamDetailsSec() {
                 {/* Floating Experience Badge */}
                 <div className="absolute left-5 top-5 flex items-center gap-2 rounded-full bg-white/95 px-4 py-2 text-[12px] font-semibold text-[#29231f] shadow-md backdrop-blur-sm">
                   <Award size={15} className="text-[#ad8954]" />
-                  8+ Years Experience
+                  {teamDetailsSectionData.portrait.experience}
                 </div>
 
                 {/* Social Bar */}
                 <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between rounded-2xl bg-[#29231f]/80 px-5 py-3.5 text-white backdrop-blur-md">
                   <div className="flex items-center gap-1.5 text-[12px] text-[#e6dfd5]">
-                    <span>Cody Fisher</span>
+                    <span>{teamDetailsSectionData.portrait.name}</span>
                   </div>
                   <div className="flex items-center gap-3">
-                    {[
-                      { icon: FaFacebook, href: "https://facebook.com/" },
-                      { icon: FaInstagram, href: "https://instagram.com/" },
-                      { icon: FaLinkedin, href: "#" },
-                    ].map((social, index) => {
-                      const Icon = social.icon;
+                    {teamDetailsSectionData.socials.map((social, index) => {
+                      const Icon = socialIconMap[social.icon as keyof typeof socialIconMap];
                       return (
                         <a
                           key={index}
                           href={social.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          aria-label="Social profile"
+                          aria-label={social.label}
                           className="flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#ad8954]"
                         >
                           <Icon size={14} />
@@ -141,45 +100,25 @@ export default function TeamDetailsSec() {
           >
             <span className="inline-flex items-center gap-2 rounded-full border border-[#ad8954]/30 bg-[#f4ebde] px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[2px] text-[#ad8954]">
               <Flower2 size={14} />
-              Senior Spa & Massage Therapist
+              {teamDetailsSectionData.role}
             </span>
 
             <h1 className="mt-4 font-serif text-[34px] font-semibold leading-tight text-[#29231f] sm:text-[42px]">
-              Cody Fisher
+              {teamDetailsSectionData.name}
             </h1>
 
             <p className="mt-3 font-serif text-[18px] italic text-[#ad8954]">
-              “Healing begins the moment the mind feels safe enough to rest.”
+              {teamDetailsSectionData.quote}
             </p>
 
             <p className="mt-5 text-[15px] leading-[1.9] text-[#6d655d]">
-              With over eight years of dedicated practice in luxury wellness
-              sanctuaries, Cody specializes in restorative deep-tissue bodywork,
-              warm volcanic stone rituals, and bespoke aromatherapy. Every
-              session is thoughtfully tailored to release chronic tension,
-              improve circulation, and restore your body’s natural rhythm.
+              {teamDetailsSectionData.bio}
             </p>
 
             {/* Quick Info Grid */}
             <div className="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2">
-              {[
-                {
-                  icon: Mail,
-                  label: "Email",
-                  value: "cody.fisher@sparelax.com",
-                },
-                {
-                  icon: Phone,
-                  label: "Phone",
-                  value: "+1 (555) 234-8910",
-                },
-                {
-                  icon: MapPin,
-                  label: "Sanctuary Suite",
-                  value: "Serenity Wing, Room 04",
-                },
-              ].map((item, index) => {
-                const Icon = item.icon;
+              {teamDetailsSectionData.contact.map((item, index) => {
+                const Icon = contactIconMap[item.icon as keyof typeof contactIconMap];
                 return (
                   <div
                     key={index}
@@ -203,11 +142,11 @@ export default function TeamDetailsSec() {
 
             <div className="mt-8">
               <a
-                href="/contact"
+                href={teamDetailsSectionData.book.href}
                 className="inline-flex items-center gap-2.5 rounded-full bg-[#ad8954] px-8 py-3.5 text-[12px] font-semibold uppercase tracking-[1.5px] text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#957343] hover:shadow-lg"
               >
                 <Sparkles size={15} />
-                Book Session With Cody
+                {teamDetailsSectionData.book.label}
               </a>
             </div>
           </motion.div>
@@ -225,14 +164,14 @@ export default function TeamDetailsSec() {
             className="rounded-[20px] border border-[#eae5dd] bg-white p-7 shadow-sm sm:p-9 lg:col-span-6"
           >
             <span className="text-[11px] font-semibold uppercase tracking-[2px] text-[#ad8954]">
-              Credentials
+              {teamDetailsSectionData.credentialsHeading}
             </span>
             <h2 className="mt-1.5 font-serif text-[26px] font-semibold text-[#29231f]">
-              Certifications & Awards
+              {teamDetailsSectionData.certificationsHeading}
             </h2>
 
             <div className="mt-6 space-y-4">
-              {certifications.map((cert, index) => (
+              {teamDetailsSectionData.certifications.map((cert, index) => (
                 <div
                   key={index}
                   className="group flex items-start justify-between gap-4 rounded-2xl border border-[#f0ebe3] bg-[#faf7f0]/70 p-4 transition-all duration-300 hover:border-[#ad8954]/60 hover:bg-white hover:shadow-sm"
